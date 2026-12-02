@@ -15,6 +15,8 @@
   <p>
     <a href="https://lumaemusic.app/beta/"><strong>Join the beta</strong></a>
     ·
+    <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lumae.music%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frendyhd%2Flumae%22%2C%22author%22%3A%22rendyhd%22%2C%22name%22%3A%22Lumae%20Music%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22lumae-.*-universal%5C%5C%5C%5C.apk%5C%22%7D%22%7D">Android via Obtainium</a>
+    ·
     <a href="https://lumaemusic.app">lumaemusic.app</a>
     ·
     <a href="#what-you-need">What you need</a>
@@ -160,8 +162,12 @@ through one.
 1. **Install Lumae Analysis.** In AudioMuse-AI, open **Plugins** and install
    **Lumae Analysis** from the catalog. Turn on its collection manager if you want
    Collections, shelves, Vibes and covers to sync between phones.
-2. **Join the beta.** Install Lumae with TestFlight on iPhone, or from Google
-   Play on Android after joining the beta group:
+2. **Join the beta.** Install Lumae with TestFlight on iPhone, or on Android
+   from Google Play after joining the beta group — or grab the Play-signed
+   universal APK from [GitHub Releases](https://github.com/rendyhd/lumae/releases)
+   ([add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lumae.music%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frendyhd%2Flumae%22%2C%22author%22%3A%22rendyhd%22%2C%22name%22%3A%22Lumae%20Music%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22lumae-.*-universal%5C%5C%5C%5C.apk%5C%22%7D%22%7D)).
+   The GitHub APK uses Google Play's signing key, so switching between Google
+   Play and Obtainium keeps your library and settings.
    [lumaemusic.app/beta](https://lumaemusic.app/beta/) shows how. No server
    yet? Demo Mode lets you look around first.
 3. **Connect.** Lumae asks for your AudioMuse-AI and music server, and checks
@@ -193,9 +199,9 @@ of them. A blocked path answers with the proxy's sign-in page, and Lumae says
 | `/api/recording_search/warmup` | POST | Loading the recording model before a search |
 | `/plugins/lumae_analysis/api/*` | GET, POST | Lumae Analysis: catalog, profiles, collections, covers, shelves, Vibes and journeys |
 
-**Updating the beta:** install the newest build from TestFlight or Google Play
-when it appears. Smaller fixes arrive by themselves: open Lumae, leave it open
-for about 20 seconds, then close and reopen it.
+**Updating the beta:** install the newest build from TestFlight, Google Play or
+Obtainium when it appears. Smaller fixes arrive by themselves: open Lumae, leave
+it open for about 20 seconds, then close and reopen it.
 
 ## Lumae Radio
 
