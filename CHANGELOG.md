@@ -1,6 +1,6 @@
 # What's new in Lumae
 
-What changed in each Lumae beta build and update, and in each Lumae Radio release. Newest first. An update reaches the build it names by itself; a new build comes through TestFlight on iPhone and Google Play on Android ([how to join the beta](https://lumaemusic.app/beta/)).
+What changed in each Lumae build and update, and in each Lumae Radio release. Newest first. An update reaches the build it names by itself; a new build comes through the App Store on iPhone and Google Play or GitHub on Android ([how to get Lumae](https://lumaemusic.app/download/)).
 
 Each build and update is listed from late October 2026. Before that, each month has a short summary of what came into Lumae, back to its first build in April 2026.
 

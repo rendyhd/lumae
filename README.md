@@ -10,10 +10,12 @@
     music server sounds.
   </p>
 
-  <p>Android and iPhone beta · Navidrome or Jellyfin 12 · AudioMuse-AI</p>
+  <p>iPhone and Android · Navidrome or Jellyfin 12 · AudioMuse-AI</p>
 
   <p>
-    <a href="https://lumaemusic.app/beta/"><strong>Join the beta</strong></a>
+    <a href="https://apps.apple.com/us/app/lumae-music/id6781763855"><strong>App Store</strong></a>
+    ·
+    <a href="https://lumaemusic.app/download/"><strong>Android</strong></a>
     ·
     <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lumae.music%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frendyhd%2Flumae%22%2C%22author%22%3A%22rendyhd%22%2C%22name%22%3A%22Lumae%20Music%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22lumae-.*-universal%5C%5C%5C%5C.apk%5C%22%7D%22%7D">Android via Obtainium</a>
     ·
@@ -111,8 +113,8 @@ leads into the next.
 
 ## What's new
 
-In the current builds, 1.0.0 (46) on Android and 1.0.0 (39) on iPhone from
-Google Play and TestFlight, with their latest automatic update:
+In Lumae 1.0.0, on the App Store for iPhone and on Google Play and GitHub for
+Android:
 
 - **Exclude from Keep playing** (Settings → Libraries): songs Lumae never picks
   on its own, for The Pulse, vibes, mixes or Keep playing. They still play when
@@ -133,7 +135,7 @@ Google Play and TestFlight, with their latest automatic update:
 - **Ease loud starts** (Settings → Sound): a loud song comes in gently after a
   quiet ending.
 
-Smaller fixes arrive by themselves; see [Updating the beta](#setup). Every
+Smaller fixes arrive by themselves; see [Updating Lumae](#setup). Every
 build and update is on [What's new](https://lumaemusic.app/changelog/).
 
 Not there yet: a sleep timer for your library (Undertone has its own),
@@ -162,14 +164,16 @@ through one.
 1. **Install Lumae Analysis.** In AudioMuse-AI, open **Plugins** and install
    **Lumae Analysis** from the catalog. Turn on its collection manager if you want
    Collections, shelves, Vibes and covers to sync between phones.
-2. **Join the beta.** Install Lumae with TestFlight on iPhone, or on Android
-   from Google Play after joining the beta group — or grab the Play-signed
-   universal APK from [GitHub Releases](https://github.com/rendyhd/lumae/releases)
+2. **Install Lumae.** Get it from the
+   [App Store](https://apps.apple.com/us/app/lumae-music/id6781763855) on iPhone. On Android, install it
+   from Google Play after joining the tester group (until Lumae's public page on
+   Google Play opens), or grab the Play-signed universal APK from
+   [GitHub Releases](https://github.com/rendyhd/lumae/releases)
    ([add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lumae.music%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frendyhd%2Flumae%22%2C%22author%22%3A%22rendyhd%22%2C%22name%22%3A%22Lumae%20Music%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22lumae-.*-universal%5C%5C%5C%5C.apk%5C%22%7D%22%7D)).
    The GitHub APK uses Google Play's signing key, so switching between Google
    Play and Obtainium keeps your library and settings.
-   [lumaemusic.app/beta](https://lumaemusic.app/beta/) shows how. No server
-   yet? Demo Mode lets you look around first.
+   [lumaemusic.app/download](https://lumaemusic.app/download/) shows how. No
+   server yet? Demo Mode lets you look around first.
 3. **Connect.** Lumae asks for your AudioMuse-AI and music server, and checks
    both before it changes anything on your phone.
 4. **Listen.** Your library is ready to browse as it arrives. A short guide shows
@@ -199,9 +203,9 @@ of them. A blocked path answers with the proxy's sign-in page, and Lumae says
 | `/api/recording_search/warmup` | POST | Loading the recording model before a search |
 | `/plugins/lumae_analysis/api/*` | GET, POST | Lumae Analysis: catalog, profiles, collections, covers, shelves, Vibes and journeys |
 
-**Updating the beta:** install the newest build from TestFlight, Google Play or
-Obtainium when it appears. Smaller fixes arrive by themselves: open Lumae, leave
-it open for about 20 seconds, then close and reopen it.
+**Updating Lumae:** the App Store and Google Play update it like any other app,
+and Obtainium picks up each new APK. Smaller fixes arrive by themselves: open
+Lumae, leave it open for about 20 seconds, then close and reopen it.
 
 ## Lumae Radio
 
@@ -229,7 +233,8 @@ Analysis versions, your library's rough size, and what you were doing. In the ap
 saves a log with names, sign-ins
 and addresses removed; please email it rather than posting it in a public issue.
 
-**[Join the beta](https://lumaemusic.app/beta/)** ·
+**[Get it on the App Store](https://apps.apple.com/us/app/lumae-music/id6781763855)** ·
+**[Android](https://lumaemusic.app/download/#android)** ·
 **[Open an issue](https://github.com/rendyhd/lumae/issues)** ·
 **[Support on Ko-fi](https://ko-fi.com/rendyhd)** ·
 **[apps@rendyjansen.com](mailto:apps@rendyjansen.com)**

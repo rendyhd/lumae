@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Get Lumae · iPhone and Android</title>
+    <meta
+      name="description"
+      content="Get Lumae: the App Store on iPhone, Google Play or GitHub on Android, and Demo Mode if you don't have a server yet."
+    />
+    <link rel="canonical" href="https://lumaemusic.app/download/" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0d0d0f" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f7f7f4" media="(prefers-color-scheme: light)" />
+    <link rel="icon" href="../assets/img/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../assets/img/brand/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="../assets/img/brand/apple-touch-icon.png" />
+    <link rel="manifest" href="../site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lumae" />
+    <meta property="og:title" content="Get Lumae · iPhone and Android" />
+    <meta
+      property="og:description"
+      content="Lumae is on the App Store for iPhone, and on Google Play and GitHub for Android. Play your own music library."
+    />
+    <meta property="og:url" content="https://lumaemusic.app/download/" />
+    <meta property="og:image" content="https://lumaemusic.app/assets/img/og/og-music.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Lumae Music on a phone." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../assets/fonts/geist-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/geist-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/css/site.css" />
+    <script>
+      (function () {
+        var d = document.documentElement;
+        d.className = d.className.replace('no-js', 'js');
+        try {
+          var t = localStorage.getItem('lumae-site-theme');
+          if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script>
+    <script src="../assets/js/site.js" defer></script>
+  </head>
+  <body class="page-doc">
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" /></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- site-header:start -->
+    <header class="p-header">
+      <div class="wrap">
+        <a class="brand" href="../">
+          <img class="only-dark" src="../assets/img/brand/mark.svg" alt="" width="30" height="30" />
+          <img class="only-light" src="../assets/img/brand/mark-light.svg" alt="" width="30" height="30" />
+          <span>Lumae</span>
+        </a>
+        <nav class="p-nav" aria-label="Lumae">
+          <a href="../" data-nav="music">Music</a>
+          <a href="../radio/" data-nav="radio">Radio</a>
+          <a href="../guide/" data-nav="guide">Guide</a>
+          <a href="../changelog/" data-nav="changelog">What’s new</a>
+        </nav>
+        <div class="p-header-actions">
+          <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+            <svg class="icon-moon" aria-hidden="true"><use href="#i-moon" /></svg>
+            <svg class="icon-sun" aria-hidden="true"><use href="#i-sun" /></svg>
+          </button>
+          <a class="p-cta" href="../download/">Get Lumae</a>
+        </div>
+      </div>
+    </header>
+    <!-- site-header:end -->
+
+    <main id="main">
+      <section class="section section--doc">
+        <header class="wrap doc-head">
+          <p class="kicker">Lumae Music</p>
+          <h1>Get Lumae</h1>
+          <p class="doc-meta">iPhone and Android · Updated December 8, 2026</p>
+        </header>
+        <div class="wrap doc">
+          <nav class="doc-toc" data-toc aria-label="On this page">
+            <details open>
+              <summary>On this page</summary>
+              <ol role="list">
+                <li><a href="#before-you-start">Before you start</a></li>
+                <li><a href="#iphone">iPhone</a></li>
+                <li><a href="#android">Android</a></li>
+                <li><a href="#demo-mode">No server yet?</a></li>
+                <li><a href="#updates">Updates and feedback</a></li>
+                <li><a href="#from-the-beta">Coming from the beta</a></li>
+              </ol>
+            </details>
+          </nav>
+          <article class="prose">
+            <p>
+              Lumae is free for anyone who runs their own music. On iPhone, get it from the App Store. On Android, install it
+              from Google Play, or install the Play-signed APK from GitHub with Obtainium.
+            </p>
+
+            <h2 id="before-you-start">Before you start</h2>
+            <ul>
+              <li><strong>A music server:</strong> Navidrome, or Jellyfin 12.0 or newer.</li>
+              <li>
+                <strong>Sound analysis:</strong> AudioMuse-AI 3.2 or newer with the Lumae Analysis plugin (1.6.0 or newer for
+                Jellyfin).
+              </li>
+              <li><strong>A phone:</strong> an iPhone on iOS 16.4 or newer, or Android 7.0 or newer.</li>
+            </ul>
+
+            <h2 id="iphone">iPhone</h2>
+            <ol class="install-steps" role="list">
+              <li>
+                <h3>Install from the App Store</h3>
+                <p>
+                  Open <a href="https://apps.apple.com/us/app/lumae-music/id6781763855" rel="noopener">Lumae Music on the App Store</a>
+                  on your iPhone and tap <strong>Get</strong>.
+                </p>
+              </li>
+              <li>
+                <h3>Connect your servers</h3>
+                <p>Open Lumae and follow the setup; the <a href="../guide/#set-up">guide</a> walks through it. The App Store updates Lumae like any other app.</p>
+              </li>
+            </ol>
+
+            <h2 id="android">Android</h2>
+            <p>
+              Until Lumae's public page on Google Play opens, Google Play installs it for testers. Joining takes a minute and
+              needs no invite.
+            </p>
+            <ol class="install-steps" role="list">
+              <li>
+                <h3>Join the tester group</h3>
+                <p>
+                  Open <a href="https://groups.google.com/g/lumae-beta" rel="noopener">groups.google.com/g/lumae-beta</a>
+                  and tap <strong>Join group</strong>. Use the Google account you use for Google Play on your phone.
+                </p>
+              </li>
+              <li>
+                <h3>Become a tester</h3>
+                <p>
+                  With the same account, open
+                  <a href="https://play.google.com/apps/testing/com.lumae.music" rel="noopener">play.google.com/apps/testing/com.lumae.music</a>
+                  and tap <strong>Become a tester</strong>.
+                </p>
+              </li>
+              <li>
+                <h3>Install from Google Play</h3>
+                <p>
+                  Open <a href="https://play.google.com/store/apps/details?id=com.lumae.music" rel="noopener">Lumae on Google Play</a>
+                  on your phone and tap <strong>Install</strong>. If Google Play doesn't offer it yet, wait a few minutes and
+                  try again.
+                </p>
+              </li>
+              <li>
+                <h3>Connect your servers</h3>
+                <p>Open Lumae and follow the setup; the <a href="../guide/#set-up">guide</a> walks through it. Google Play updates Lumae like any other app.</p>
+              </li>
+            </ol>
+
+            <h3 id="android-obtainium">Without Google Play (Obtainium or direct APK)</h3>
+            <p>
+              You can also install the universal APK directly from
+              <a href="https://github.com/rendyhd/lumae/releases" rel="noopener">GitHub Releases</a>, or
+              <a
+                href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lumae.music%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frendyhd%2Flumae%22%2C%22author%22%3A%22rendyhd%22%2C%22name%22%3A%22Lumae%20Music%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22lumae-.*-universal%5C%5C%5C%5C.apk%5C%22%7D%22%7D"
+                rel="noopener"
+                >add Lumae to Obtainium</a
+              >
+              to get new builds automatically. The GitHub APK is exported from Google Play with the same signing key, so
+              switching between Google Play and Obtainium updates in place and keeps your library, downloads and settings.
+            </p>
+
+            <h2 id="demo-mode">No server yet?</h2>
+            <p>
+              Try Lumae in Demo Mode: on the first screen, pull down, tap <strong>⋮</strong> at the top right, then
+              <strong>Enter Demo Mode</strong>. Five royalty-free songs show you around. When you're ready,
+              <strong>Exit Demo Mode</strong> in Settings takes you back to setup.
+            </p>
+
+            <h2 id="updates">Updates and feedback</h2>
+            <p>
+              New builds arrive through the App Store, Google Play or Obtainium. Smaller fixes arrive by themselves: open Lumae,
+              leave it open for about 20 seconds, then close and reopen it. <a href="../changelog/">What's new</a> lists every
+              build and update.
+            </p>
+            <p>
+              Tell me what Lumae got right and what felt slow, repetitive or confusing. For a problem, go to
+              <strong>Library ≡ → Settings → About &amp; help → Export diagnostic log</strong> and email the log to
+              <a href="mailto:apps@rendyjansen.com">apps@rendyjansen.com</a>.
+            </p>
+
+            <h2 id="from-the-beta">Coming from the beta</h2>
+            <p>
+              On iPhone, install Lumae from the App Store: it replaces the TestFlight build and keeps your library, downloads and
+              settings. Then open TestFlight, choose Lumae and tap <strong>Stop Testing</strong>. On Android there is nothing to
+              do; Google Play keeps updating Lumae.
+            </p>
+            <p>
+              On Android, the tester group shows me the email address you join with. See
+              <a href="../privacy/#this-website">the privacy policy</a>.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- site-footer:start -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="../">
+              <img class="only-dark" src="../assets/img/brand/mark.svg" alt="" width="30" height="30" />
+              <img class="only-light" src="../assets/img/brand/mark-light.svg" alt="" width="30" height="30" />
+              <span>Lumae</span>
+            </a>
+            <p class="footer-tag">For people who listen. A music player for the library you already own.</p>
+          </div>
+          <nav aria-labelledby="footer-music">
+            <h2 id="footer-music">Lumae Music</h2>
+            <ul role="list">
+              <li><a href="../#features">Features</a></li>
+              <li><a href="../#library">Album Shelf</a></li>
+              <li><a href="../#need">What you need</a></li>
+              <li><a href="../#setup">Set up</a></li>
+              <li><a href="../guide/">Guide</a></li>
+              <li><a href="../changelog/">What’s new</a></li>
+              <li><a href="../download/">Get Lumae</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-radio">
+            <h2 id="footer-radio">Lumae Radio</h2>
+            <ul role="list">
+              <li><a href="../radio/">Overview</a></li>
+              <li><a href="../radio/docs/#install">Install guide</a></li>
+              <li><a href="../radio/docs/#home-assistant">Home Assistant</a></li>
+              <li><a href="../radio/docs/#api">API</a></li>
+              <li><a href="../changelog/#lumae-radio">What’s new</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-about">
+            <h2 id="footer-about">About</h2>
+            <ul role="list">
+              <li><a href="../privacy/">Privacy</a></li>
+              <li><a href="https://github.com/rendyhd/lumae">GitHub</a></li>
+              <li><a href="https://github.com/rendyhd/lumae/issues">Report an issue</a></li>
+              <li><a href="mailto:apps@rendyjansen.com">Email</a></li>
+              <li><a href="https://ko-fi.com/rendyhd">Support on Ko-fi</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer-note">
+          <span>Lumae is an independent project, not affiliated with AudioMuse-AI, Navidrome or Jellyfin.</span>
+          <span>lumaemusic.app</span>
+        </div>
+      </div>
+    </footer>
+    <!-- site-footer:end -->
+  </body>
+</html>

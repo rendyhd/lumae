@@ -46,8 +46,6 @@ function localize(block, { prefix, current }) {
       '$1 aria-current="page"',
     );
   }
-  // The beta is for the app; say so where the page is about the radio.
-  if (current === 'radio') out = out.replace('>Join the beta</a>', '>Join the app beta</a>');
   return out;
 }
 
@@ -450,7 +448,7 @@ ${indent(relative(body), '            ')}
       prefix: '../',
       title: 'What’s new · Lumae',
       description:
-        'What changed in each Lumae beta build and update for Android and iPhone, and in each Lumae Radio release.',
+        'What changed in each Lumae build and update for Android and iPhone, and in each Lumae Radio release.',
       path: '/changelog/',
       feed: 'What’s new in Lumae',
     }) + shell({ prefix: '../', main, bodyClass: 'page-doc' })
@@ -482,7 +480,7 @@ function changelogFeed() {
   return `<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>${escapeXml(title.replace(/'/g, '’'))}</title>
-  <subtitle>Lumae beta builds and updates, and Lumae Radio releases.</subtitle>
+  <subtitle>Lumae builds and updates, and Lumae Radio releases.</subtitle>
   <id>${page}</id>
   <link rel="self" type="application/atom+xml" href="${page}feed.xml" />
   <link rel="alternate" type="text/html" href="${page}" />
@@ -527,7 +525,7 @@ const pages = [
   { file: 'radio/docs/index.html', prefix: '../../', current: 'radio' },
   { file: 'guide/index.html', prefix: '../', current: 'guide' },
   { file: 'guide/undertone/index.html', prefix: '../../', current: 'guide' },
-  { file: 'beta/index.html', prefix: '../', current: null },
+  { file: 'download/index.html', prefix: '../', current: null },
   { file: 'privacy/index.html', prefix: '../', current: null, render: privacyPage },
   { file: 'changelog/index.html', prefix: '../', current: 'changelog', render: changelogPage },
   { file: 'changelog/feed.xml', render: changelogFeed, raw: true },
