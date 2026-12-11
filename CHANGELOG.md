@@ -329,6 +329,13 @@ Android got these with 1.0.0 (38).
 
 Radios on 0.5.1 or later update themselves within a day. The [Lumae Radio guide](https://lumaemusic.app/radio/docs/#upgrade) shows how to upgrade by hand.
 
+### 0.7.0 {#radio-0-7-0}
+
+> December 11, 2026 · [Files on GitHub](https://github.com/rendyhd/lumae/releases/tag/radio-v0.7.0)
+
+- **Offline clock holdover.** After about nine hours without reaching a time server, Linux stops marking the Pi's clock as network-synced. Before, that paused new songs and skipped daily schedules even when the radio still had hours of cached music and a steady clock. Once synchronized, the radio now trusts its clock across an outage for up to seven days unless the clock jumps.
+- **Wi-Fi watch recovers a dropped connection.** When the Pi's Wi-Fi disconnects or loses its address or default route for two minutes, the Wi-Fi watch asks NetworkManager (or `wpa_supplicant`) to bring the connection back, backing off to 30 minutes between retries. Wired Ethernet and radio-disabled devices are left alone.
+
 ### 0.6.18 {#radio-0-6-18}
 
 > November 28, 2026 · [Files on GitHub](https://github.com/rendyhd/lumae/releases/tag/radio-v0.6.18)

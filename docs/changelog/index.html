@@ -80,7 +80,7 @@
         <header class="wrap doc-head">
           <p class="kicker">Changelog</p>
           <h1>What’s new in Lumae</h1>
-          <p class="doc-meta">Updated November 28, 2026 · <a href="feed.xml">Atom feed</a></p>
+          <p class="doc-meta">Updated December 11, 2026 · <a href="feed.xml">Atom feed</a></p>
         </header>
         <div class="wrap doc">
           <nav class="doc-toc doc-toc--nested" data-toc aria-label="On this page">
@@ -111,6 +111,7 @@
                 <li>
                   <a href="#lumae-radio">Lumae Radio</a>
                   <ol role="list">
+                    <li><a href="#radio-0-7-0">0.7.0</a></li>
                     <li><a href="#radio-0-6-18">0.6.18</a></li>
                     <li><a href="#radio-0-6-17">0.6.17</a></li>
                     <li><a href="#radio-0-6-16">0.6.16</a></li>
@@ -486,6 +487,16 @@
             </section>
             <h2 id="lumae-radio">Lumae Radio</h2>
             <p>Radios on 0.5.1 or later update themselves within a day. The <a href="../radio/docs/#upgrade" rel="noopener">Lumae Radio guide</a> shows how to upgrade by hand.</p>
+            <section class="change" aria-labelledby="radio-0-7-0">
+              <header class="change-head">
+                <h3 id="radio-0-7-0">0.7.0</h3>
+                <p class="change-meta"><time datetime="2026-12-11">December 11, 2026</time> · <a href="https://github.com/rendyhd/lumae/releases/tag/radio-v0.7.0" rel="noopener">Files on GitHub</a></p>
+              </header>
+              <ul>
+              <li><strong>Offline clock holdover.</strong> After about nine hours without reaching a time server, Linux stops marking the Pi’s clock as network-synced. Before, that paused new songs and skipped daily schedules even when the radio still had hours of cached music and a steady clock. Once synchronized, the radio now trusts its clock across an outage for up to seven days unless the clock jumps.</li>
+              <li><strong>Wi-Fi watch recovers a dropped connection.</strong> When the Pi’s Wi-Fi disconnects or loses its address or default route for two minutes, the Wi-Fi watch asks NetworkManager (or <code>wpa_supplicant</code>) to bring the connection back, backing off to 30 minutes between retries. Wired Ethernet and radio-disabled devices are left alone.</li>
+              </ul>
+            </section>
             <section class="change" aria-labelledby="radio-0-6-18">
               <header class="change-head">
                 <h3 id="radio-0-6-18">0.6.18</h3>
