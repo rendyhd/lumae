@@ -2,9 +2,91 @@
 
 What changed in each Lumae build and update, and in each Lumae Radio release. Newest first. An update reaches the build it names by itself; a new build comes through the App Store on iPhone and Google Play or GitHub on Android ([how to get Lumae](https://lumaemusic.app/download/)).
 
+This list follows the changes that went into each build and update. A new build reaches you only after the App Store's or Google Play's review, so some changes listed here may not be on your phone yet.
+
 Each build and update is listed from late October 2026. Before that, each month has a short summary of what came into Lumae, back to its first build in April 2026.
 
 ## Lumae Music
+
+### December 8, 2026 {#music-2026-12-08}
+
+> Updates for Android 1.0.0 (47) and (50) and iPhone 1.0.0 (40)
+
+#### Better
+
+- **On iPhone, swipe down to close Now Playing.** The player follows your finger and shows the screen you came from underneath.
+
+#### Fixed
+
+- A second account on the same music server no longer gets Comfort Mixes, taste and automatic picks built on the first account's stars. Lumae forgets the ratings AudioMuse-AI once passed on from the account it signs in with; your own ratings stay.
+
+### December 4, 2026 {#music-2026-12-04}
+
+> Updates on December 3 and 4 for Android 1.0.0 (47) and (50) and iPhone 1.0.0 (40)
+
+#### New
+
+- **Queues in Play history.** Next to Tracks, a Queues tab keeps the last 50 queues you played. Pick one up where you left off or from any song in it, play it from the start, save it as a playlist, or remove it. Home's Recently played shows five songs, with Play history a tap away.
+
+#### Better
+
+- **The progress bar waits for the music.** When a song is loading or its clock stops, the bar no longer runs ahead of what you hear. Its unplayed part takes the color of the theme.
+
+#### Fixed
+
+- Now Playing's sharp cover fades in over the small one without a flash.
+- On iPhone, Restart now waits while downloads run, and Lumae says it will restart when they finish. Restarting in the middle of a download batch could close Lumae.
+- On iPhone and Android 47, the Sonos fixes from Android 50 below.
+
+### December 2, 2026 {#music-2026-12-02}
+
+> Android 1.0.0 (50) on Google Play
+
+**Lumae 1.0.0 is out of beta.** Android 1.0.0 (50) became the first build on Lumae's public page on Google Play, and iPhone 1.0.0 (40), from November 29 below, the first on the App Store ([get Lumae](https://lumaemusic.app/download/)).
+
+#### Fixed
+
+- On Sonos, a queue of one song no longer skips at the start, and a song you search for while casting starts sooner.
+- On Android, the heart on the lock screen and in the notification shows the playing song's rating while you play to a speaker on your network.
+
+### November 29, 2026 {#music-2026-11-29}
+
+> Android 1.0.0 (47) on Google Play, iPhone 1.0.0 (40) on TestFlight
+
+This build also brings the November 26 updates below.
+
+#### New
+
+- **Fade length.** A slider in Settings → Sound, under SmoothFade, makes every fade shorter or longer. The middle is the fade Lumae chooses, as before. Party mode keeps its own lengths.
+- **Save queue as playlist**, in Now Playing's ⋯ menu: the whole queue in order, as a new playlist or at the end of one you have.
+- **On iPhone, Lumae follows the phone's dark or light mode.** Settings → Appearance → Theme offers System, and alerts, the keyboard and pickers match the theme. A theme you chose is kept.
+
+#### Better
+
+- **Fewer loud endings into a quiet start.** Every queue Lumae orders, from a song you start to a vibe, a shuffle or the song after an album, steers away from following a song that ends at full level with one that opens far quieter. Lumae measures your library in the background once, then each week.
+- **Lumae's mark** is the icon of Android's notifications and widgets, and stands in for a missing cover on the player.
+- **Now Playing's cover sharpens** to full resolution once it loads, and Now Playing rises gently on Android.
+- **Speakers.** Favorite UPnP/DLNA speakers are found as Lumae opens, and one that moved to a new address connects when you tap it.
+- **AI services.** Gemini says why it refused a key, and a pasted key is cleaned of spaces and quotes. Show the key to check it.
+- **On Android, Lumae follows the phone's dark or light mode** until you choose a theme.
+
+#### Fixed
+
+- Chromecast keeps playing past the end of its queue, also with the phone locked.
+- Changing what's up next while casting no longer interrupts the song that plays.
+- Resuming a queue while a speaker is connected plays it on the speaker.
+- An AI DJ set with no end keeps going, and a set that lands hands over to Keep playing without losing its first songs.
+- An Undertone session no longer shows up under Pick up where you left off.
+- The queue reaches the bottom of the screen.
+
+### November 26, 2026 {#music-2026-11-26}
+
+> Updates on November 25 and 26 for Android 1.0.0 (46) and iPhone 1.0.0 (39)
+
+#### Fixed
+
+- Importing a long Koito listening history no longer ends Lumae. If an import ever does, setup finishes without it and says how to import from Settings.
+- The Lumae Radio remote no longer shows a song that has ended as playing: it says "Checking what's playing…" until the radio answers. A radio job that waits says which job it waits for.
 
 ### November 23, 2026 {#music-2026-11-23}
 

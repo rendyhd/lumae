@@ -90,6 +90,11 @@
                 <li>
                   <a href="#lumae-music">Lumae Music</a>
                   <ol role="list">
+                    <li><a href="#music-2026-12-08">December 8, 2026</a></li>
+                    <li><a href="#music-2026-12-04">December 4, 2026</a></li>
+                    <li><a href="#music-2026-12-02">December 2, 2026</a></li>
+                    <li><a href="#music-2026-11-29">November 29, 2026</a></li>
+                    <li><a href="#music-2026-11-26">November 26, 2026</a></li>
                     <li><a href="#music-2026-11-23">November 23, 2026</a></li>
                     <li><a href="#music-2026-11-20">November 20, 2026</a></li>
                     <li><a href="#music-2026-11-19">November 19, 2026</a></li>
@@ -131,8 +136,97 @@
           </nav>
           <article class="prose changelog">
             <p>What changed in each Lumae build and update, and in each Lumae Radio release. Newest first. An update reaches the build it names by itself; a new build comes through the App Store on iPhone and Google Play or GitHub on Android (<a href="../download/" rel="noopener">how to get Lumae</a>).</p>
+            <p>This list follows the changes that went into each build and update. A new build reaches you only after the App Store’s or Google Play’s review, so some changes listed here may not be on your phone yet.</p>
             <p>Each build and update is listed from late October 2026. Before that, each month has a short summary of what came into Lumae, back to its first build in April 2026.</p>
             <h2 id="lumae-music">Lumae Music</h2>
+            <section class="change" aria-labelledby="music-2026-12-08">
+              <header class="change-head">
+                <h3 id="music-2026-12-08"><time datetime="2026-12-08">December 8, 2026</time></h3>
+                <p class="change-meta">Updates for Android 1.0.0 (47) and (50) and iPhone 1.0.0 (40)</p>
+              </header>
+              <h4 id="music-2026-12-08-better">Better</h4>
+              <ul>
+              <li><strong>On iPhone, swipe down to close Now Playing.</strong> The player follows your finger and shows the screen you came from underneath.</li>
+              </ul>
+              <h4 id="music-2026-12-08-fixed">Fixed</h4>
+              <ul>
+              <li>A second account on the same music server no longer gets Comfort Mixes, taste and automatic picks built on the first account’s stars. Lumae forgets the ratings AudioMuse-AI once passed on from the account it signs in with; your own ratings stay.</li>
+              </ul>
+            </section>
+            <section class="change" aria-labelledby="music-2026-12-04">
+              <header class="change-head">
+                <h3 id="music-2026-12-04"><time datetime="2026-12-04">December 4, 2026</time></h3>
+                <p class="change-meta">Updates on December 3 and 4 for Android 1.0.0 (47) and (50) and iPhone 1.0.0 (40)</p>
+              </header>
+              <h4 id="music-2026-12-04-new">New</h4>
+              <ul>
+              <li><strong>Queues in Play history.</strong> Next to Tracks, a Queues tab keeps the last 50 queues you played. Pick one up where you left off or from any song in it, play it from the start, save it as a playlist, or remove it. Home’s Recently played shows five songs, with Play history a tap away.</li>
+              </ul>
+              <h4 id="music-2026-12-04-better">Better</h4>
+              <ul>
+              <li><strong>The progress bar waits for the music.</strong> When a song is loading or its clock stops, the bar no longer runs ahead of what you hear. Its unplayed part takes the color of the theme.</li>
+              </ul>
+              <h4 id="music-2026-12-04-fixed">Fixed</h4>
+              <ul>
+              <li>Now Playing’s sharp cover fades in over the small one without a flash.</li>
+              <li>On iPhone, Restart now waits while downloads run, and Lumae says it will restart when they finish. Restarting in the middle of a download batch could close Lumae.</li>
+              <li>On iPhone and Android 47, the Sonos fixes from Android 50 below.</li>
+              </ul>
+            </section>
+            <section class="change" aria-labelledby="music-2026-12-02">
+              <header class="change-head">
+                <h3 id="music-2026-12-02"><time datetime="2026-12-02">December 2, 2026</time></h3>
+                <p class="change-meta">Android 1.0.0 (50) on Google Play</p>
+              </header>
+              <p><strong>Lumae 1.0.0 is out of beta.</strong> Android 1.0.0 (50) became the first build on Lumae’s public page on Google Play, and iPhone 1.0.0 (40), from November 29 below, the first on the App Store (<a href="../download/" rel="noopener">get Lumae</a>).</p>
+              <h4 id="music-2026-12-02-fixed">Fixed</h4>
+              <ul>
+              <li>On Sonos, a queue of one song no longer skips at the start, and a song you search for while casting starts sooner.</li>
+              <li>On Android, the heart on the lock screen and in the notification shows the playing song’s rating while you play to a speaker on your network.</li>
+              </ul>
+            </section>
+            <section class="change" aria-labelledby="music-2026-11-29">
+              <header class="change-head">
+                <h3 id="music-2026-11-29"><time datetime="2026-11-29">November 29, 2026</time></h3>
+                <p class="change-meta">Android 1.0.0 (47) on Google Play, iPhone 1.0.0 (40) on TestFlight</p>
+              </header>
+              <p>This build also brings the November 26 updates below.</p>
+              <h4 id="music-2026-11-29-new">New</h4>
+              <ul>
+              <li><strong>Fade length.</strong> A slider in Settings → Sound, under SmoothFade, makes every fade shorter or longer. The middle is the fade Lumae chooses, as before. Party mode keeps its own lengths.</li>
+              <li><strong>Save queue as playlist</strong>, in Now Playing’s ⋯ menu: the whole queue in order, as a new playlist or at the end of one you have.</li>
+              <li><strong>On iPhone, Lumae follows the phone’s dark or light mode.</strong> Settings → Appearance → Theme offers System, and alerts, the keyboard and pickers match the theme. A theme you chose is kept.</li>
+              </ul>
+              <h4 id="music-2026-11-29-better">Better</h4>
+              <ul>
+              <li><strong>Fewer loud endings into a quiet start.</strong> Every queue Lumae orders, from a song you start to a vibe, a shuffle or the song after an album, steers away from following a song that ends at full level with one that opens far quieter. Lumae measures your library in the background once, then each week.</li>
+              <li><strong>Lumae’s mark</strong> is the icon of Android’s notifications and widgets, and stands in for a missing cover on the player.</li>
+              <li><strong>Now Playing’s cover sharpens</strong> to full resolution once it loads, and Now Playing rises gently on Android.</li>
+              <li><strong>Speakers.</strong> Favorite UPnP/DLNA speakers are found as Lumae opens, and one that moved to a new address connects when you tap it.</li>
+              <li><strong>AI services.</strong> Gemini says why it refused a key, and a pasted key is cleaned of spaces and quotes. Show the key to check it.</li>
+              <li><strong>On Android, Lumae follows the phone’s dark or light mode</strong> until you choose a theme.</li>
+              </ul>
+              <h4 id="music-2026-11-29-fixed">Fixed</h4>
+              <ul>
+              <li>Chromecast keeps playing past the end of its queue, also with the phone locked.</li>
+              <li>Changing what’s up next while casting no longer interrupts the song that plays.</li>
+              <li>Resuming a queue while a speaker is connected plays it on the speaker.</li>
+              <li>An AI DJ set with no end keeps going, and a set that lands hands over to Keep playing without losing its first songs.</li>
+              <li>An Undertone session no longer shows up under Pick up where you left off.</li>
+              <li>The queue reaches the bottom of the screen.</li>
+              </ul>
+            </section>
+            <section class="change" aria-labelledby="music-2026-11-26">
+              <header class="change-head">
+                <h3 id="music-2026-11-26"><time datetime="2026-11-26">November 26, 2026</time></h3>
+                <p class="change-meta">Updates on November 25 and 26 for Android 1.0.0 (46) and iPhone 1.0.0 (39)</p>
+              </header>
+              <h4 id="music-2026-11-26-fixed">Fixed</h4>
+              <ul>
+              <li>Importing a long Koito listening history no longer ends Lumae. If an import ever does, setup finishes without it and says how to import from Settings.</li>
+              <li>The Lumae Radio remote no longer shows a song that has ended as playing: it says "Checking what’s playing…" until the radio answers. A radio job that waits says which job it waits for.</li>
+              </ul>
+            </section>
             <section class="change" aria-labelledby="music-2026-11-23">
               <header class="change-head">
                 <h3 id="music-2026-11-23"><time datetime="2026-11-23">November 23, 2026</time></h3>

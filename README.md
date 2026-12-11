@@ -166,8 +166,8 @@ through one.
    Collections, shelves, Vibes and covers to sync between phones.
 2. **Install Lumae.** Get it from the
    [App Store](https://apps.apple.com/us/app/lumae-music/id6781763855) on iPhone. On Android, install it
-   from Google Play after joining the tester group (until Lumae's public page on
-   Google Play opens), or grab the Play-signed universal APK from
+   from [Google Play](https://play.google.com/store/apps/details?id=com.lumae.music),
+   or grab the Play-signed universal APK from
    [GitHub Releases](https://github.com/rendyhd/lumae/releases)
    ([add to Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lumae.music%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frendyhd%2Flumae%22%2C%22author%22%3A%22rendyhd%22%2C%22name%22%3A%22Lumae%20Music%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22lumae-.*-universal%5C%5C%5C%5C.apk%5C%22%7D%22%7D)).
    The GitHub APK uses Google Play's signing key, so switching between Google

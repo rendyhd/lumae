@@ -1,6 +1,6 @@
 # Lumae Privacy Policy
 
-Last updated: December 8, 2026
+Last updated: December 11, 2026
 
 This policy covers Lumae, the music player for Android phones and iPhone; Lumae
 Radio, the radio you run on your own Raspberry Pi; and this website,
@@ -473,9 +473,9 @@ Android, not from this site. The App Store works under
 under [Google's privacy policy](https://policies.google.com/privacy); they give
 the developer crash reports and install statistics as your phone's settings
 allow, and the feedback you choose to send. GitHub's release pages fall under GitHub's statement above.
-Until Lumae's public page on Google Play opens, Android installs go through
-Google Play's testing program: you join a Google Group, which shows the developer
-the email address you join with. If you tested Lumae with TestFlight on iPhone,
+If you tested Lumae on Android through Google Play's testing program, the
+Google Group you joined shows the developer the email address you joined with;
+leave the group to end that. If you tested Lumae with TestFlight on iPhone,
 TestFlight shared details such as your name or email address, the builds you
 installed and the feedback you sent; tap Stop Testing in TestFlight to end
 that. The developer uses these only to run and support Lumae. To have your
