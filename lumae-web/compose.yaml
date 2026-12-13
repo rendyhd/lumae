@@ -1,0 +1,76 @@
+# Lumae Web: Lumae in a browser, one container next to your Navidrome or Jellyfin and
+# AudioMuse-AI (with the Lumae Analysis plugin). It serves plain HTTP on port 8080; put your
+# reverse proxy (Traefik, Caddy, nginx) in front of it for HTTPS.
+#
+#   cp .env.example .env                       # then set PUBLIC_ORIGIN and TRUSTED_PROXIES
+#   mkdir -p secrets && openssl rand -hex 32 > secrets/lumae_web_key
+#   sudo chown 10001 secrets/lumae_web_key && sudo chmod 400 secrets/lumae_web_key
+#   docker compose up -d
+#   docker compose logs lumae-web              # the setupCode for the first sign-in
+#
+# Open PUBLIC_ORIGIN, enter the setup code and choose your password. Everything Lumae Web keeps
+# is in the lumae-web-data volume: never delete it to "fix" something.
+name: ${COMPOSE_PROJECT_NAME:-lumae-web}
+
+services:
+  lumae-web:
+    image: ${LUMAE_WEB_IMAGE:-ghcr.io/rendyhd/lumae-web:0.1.0}
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop: [ALL]
+    security_opt: ['no-new-privileges:true']
+    restart: unless-stopped
+    mem_limit: ${LUMAE_WEB_MEMORY:-1g}
+    pids_limit: 256
+    environment:
+      # The exact address your browser opens, e.g. https://music.example.com.
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:-http://localhost:8080}
+      # Your reverse proxy's address or network (e.g. 172.18.0.0/16); only its forwarded
+      # headers are believed. Empty when you open Lumae Web directly on localhost.
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES:-}
+      # Seals the music-server, AudioMuse and AI sign-ins. Keep a copy apart from backups of /data.
+      LUMAE_WEB_KEY_FILE: /run/secrets/lumae_web_key
+      # Optional reverse-proxy forward-auth SSO (needs TRUSTED_PROXIES and an https PUBLIC_ORIGIN).
+      TRUSTED_AUTH_HEADER: ${TRUSTED_AUTH_HEADER:-}
+      TRUSTED_AUTH_USER: ${TRUSTED_AUTH_USER:-}
+      # Optional LAN speaker relay (UPnP/DLNA, Sonos, Marantz/Denon HEOS). Publish the matching
+      # port on your LAN below, never through your public reverse proxy.
+      CAST_RELAY_PORT: ${CAST_RELAY_PORT:-}
+      CAST_RELAY_ORIGIN: ${CAST_RELAY_ORIGIN:-}
+      CAST_DISCOVERY: ${CAST_DISCOVERY:-}
+    secrets: [lumae_web_key]
+    volumes:
+      - lumae-web-data:/data
+    ports:
+      # Only this machine by default: the reverse proxy in front reaches it here. Set
+      # LUMAE_WEB_BIND (e.g. 0.0.0.0) only if the proxy runs on another machine.
+      - '${LUMAE_WEB_BIND:-127.0.0.1}:${LUMAE_WEB_PORT:-8080}:8080'
+      # Uncomment to publish the LAN speaker relay (match CAST_RELAY_PORT, LAN only):
+      # - '28780:28780'
+    # For automatic speaker discovery on Linux, use `network_mode: host` instead of `ports:`
+    # (SSDP and mDNS don't cross Docker's bridge). Speakers added by address work either way.
+    #
+    # With Traefik on the same Docker host: remove `ports:`, join Traefik's network, set
+    # TRUSTED_PROXIES to that network's range and use labels like these (names are examples):
+    # networks: [traefik]
+    # labels:
+    #   traefik.enable: 'true'
+    #   traefik.docker.network: traefik
+    #   traefik.http.routers.lumae-web.rule: Host(`music.example.com`)
+    #   traefik.http.routers.lumae-web.entrypoints: websecure
+    #   traefik.http.routers.lumae-web.tls: 'true'
+    #   traefik.http.routers.lumae-web.tls.certresolver: letsencrypt
+    #   traefik.http.services.lumae-web.loadbalancer.server.port: '8080'
+
+# networks:
+#   traefik:
+#     external: true
+
+volumes:
+  lumae-web-data:
+
+secrets:
+  lumae_web_key:
+    # Must be readable by the container's user (uid 10001).
+    file: ${LUMAE_WEB_KEY_PATH:-./secrets/lumae_web_key}
