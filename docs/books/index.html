@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Lumae Books · Never lose your place</title>
+    <meta
+      name="description"
+      content="Lumae Books is an audiobook player and ebook reader for your own Audiobookshelf or Grimmory. It keeps your place on the phone the moment it moves, and picks up the same sentence whether you listen or read. In testing."
+    />
+    <link rel="canonical" href="https://lumaemusic.app/books/" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0d0d0f" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f7f7f4" media="(prefers-color-scheme: light)" />
+    <link rel="icon" href="../assets/img/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../assets/img/brand/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="../assets/img/brand/apple-touch-icon.png" />
+    <link rel="manifest" href="../site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lumae" />
+    <meta property="og:title" content="Lumae Books · Never lose your place" />
+    <meta
+      property="og:description"
+      content="Audiobooks, ebooks and podcasts from your own Audiobookshelf or Grimmory. Your place is kept on the phone, and the same sentence waits whether you listen or read. In testing."
+    />
+    <meta property="og:url" content="https://lumaemusic.app/books/" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preload" href="../assets/fonts/geist-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/geist-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/css/site.css" />
+    <script>
+      (function () {
+        var d = document.documentElement;
+        d.className = d.className.replace('no-js', 'js');
+        try {
+          var t = localStorage.getItem('lumae-site-theme');
+          if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script>
+    <script src="../assets/js/site.js" defer></script>
+  </head>
+  <body class="page-books">
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" /></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- site-header:start -->
+    <header class="p-header">
+      <div class="wrap">
+        <a class="brand" href="../">
+          <img class="only-dark" src="../assets/img/brand/mark.svg" alt="" width="30" height="30" />
+          <img class="only-light" src="../assets/img/brand/mark-light.svg" alt="" width="30" height="30" />
+          <span>Lumae</span>
+        </a>
+        <nav class="p-nav" aria-label="Lumae">
+          <a href="../" data-nav="music">Music</a>
+          <a href="../radio/" data-nav="radio">Radio</a>
+          <a href="../books/" data-nav="books" aria-current="page">Books</a>
+          <a href="../guide/" data-nav="guide">Guide</a>
+          <a href="../changelog/" data-nav="changelog">What’s new</a>
+        </nav>
+        <div class="p-header-actions">
+          <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+            <svg class="icon-moon" aria-hidden="true"><use href="#i-moon" /></svg>
+            <svg class="icon-sun" aria-hidden="true"><use href="#i-sun" /></svg>
+          </button>
+          <a class="p-cta" href="../download/">Get Lumae</a>
+        </div>
+      </div>
+    </header>
+    <!-- site-header:end -->
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="wrap p-hero" aria-labelledby="hero-title">
+        <h1 id="hero-title" class="p-title">Never lose your place.</h1>
+        <div class="p-hero-row">
+          <p class="p-lead">
+            Lumae Books is an audiobook player and ebook reader for your own Audiobookshelf or Grimmory. It keeps your place
+            on the phone the moment it moves, and the same sentence waits for you whether you listen or read.
+          </p>
+          <div class="p-actions">
+            <a class="p-link" href="#listen-read">See how it works</a>
+            <a class="p-link" href="#status">When can I get it?</a>
+          </div>
+        </div>
+        <p class="p-needs">
+          Lumae Books is in testing for Android and iPhone, and isn't in the stores yet. It plays the books on your own
+          <a href="https://www.audiobookshelf.org">Audiobookshelf</a> or
+          <a href="https://github.com/grimmory-tools/grimmory">Grimmory</a> server, or in a folder on your phone.
+          <a href="#need">What you need</a>
+        </p>
+      </section>
+
+      <!-- Listen and read: the same sentence -->
+      <section class="wrap p-fig p-sync" id="listen-read" data-demo="sync" data-mode="read" aria-labelledby="sync-title">
+        <div class="p-fig-head">
+          <h2 id="sync-title" class="p-fig-title">Stop listening. Start reading at the same sentence.</h2>
+          <div class="p-seg" role="group" aria-label="Show the book while you">
+            <button type="button" data-mode="listen" aria-pressed="false">Listen</button>
+            <button type="button" data-mode="read" aria-pressed="true">Read</button>
+            <button type="button" data-mode="aloud" aria-pressed="false">Read aloud</button>
+          </div>
+        </div>
+        <div class="p-sync-body">
+          <div class="p-page">
+            <p class="p-page-head"><span>The Far Shore</span><span>Chapter 12</span></p>
+            <p class="p-page-text">
+              <span data-start="0">The ferry left at six, as it always had.</span>
+              <span data-start="4">Ines watched it go from the harbor wall, the letter still folded in her coat.</span>
+              <span data-start="10.5" class="is-here">By the time the lights came on along the far shore, she had read it twice and decided nothing.</span>
+              <span data-start="18.5">The gulls settled.</span>
+              <span data-start="20.8">Somewhere behind her, a radio played a song she almost knew.</span>
+              <span data-start="25.7">She stayed until it ended, and a little longer, as if the next one might be for her.</span>
+            </p>
+          </div>
+          <div class="p-sync-side">
+            <svg
+              class="p-wave"
+              viewBox="0 0 640 96"
+              preserveAspectRatio="none"
+              tabindex="0"
+              role="slider"
+              aria-label="Where you are in the audiobook"
+              aria-valuemin="0"
+              aria-valuemax="32"
+              aria-valuenow="13"
+              aria-valuetext="2:14:13, the third sentence"
+            >
+              <defs>
+                <clipPath id="sync-played"><rect class="played-clip" x="0" y="0" width="256.8" height="96" /></clipPath>
+              </defs>
+              <rect class="band" x="207.4" y="6" width="140.3" height="84" rx="6" />
+              <path class="wave" d="M2 45.3V50.8M6 29.5V66.5M10 36.8V59.3M14 38.5V57.5M18 32.3V63.8M22 37.0V59.0M26 41.5V54.5M30 35.8V60.3M34 35.0V61.0M38 36.8V59.3M42 32.8V63.3M46 32.0V64.0M50 28.8V67.3M54 38.0V58.0M58 37.5V58.5M62 36.5V59.5M66 42.5V53.5M70 47.3V48.8M74 47.3V48.8M78 47.3V48.8M82 44.5V51.5M86 31.3V64.8M90 34.0V62.0M94 27.8V68.3M98 31.0V65.0M102 43.0V53.0M106 38.8V57.3M110 33.3V62.8M114 36.3V59.8M118 35.3V60.8M122 34.5V61.5M126 28.0V68.0M130 27.5V68.5M134 36.0V60.0M138 38.0V58.0M142 32.3V63.8M146 41.5V54.5M150 44.8V51.3M154 42.0V54.0M158 38.5V57.5M162 38.8V57.3M166 27.5V68.5M170 32.8V63.3M174 30.5V65.5M178 29.8V66.3M182 44.0V52.0M186 42.3V53.8M190 41.5V54.5M194 47.3V48.8M198 47.3V48.8M202 47.3V48.8M206 47.3V48.8M210 39.3V56.8M214 35.5V60.5M218 40.0V56.0M222 31.3V64.8M226 45.5V50.5M230 41.5V54.5M234 41.3V54.8M238 35.0V61.0M242 29.3V66.8M246 34.0V62.0M250 38.5V57.5M254 35.5V60.5M258 38.8V57.3M262 39.3V56.8M266 40.0V56.0M270 42.0V54.0M274 38.5V57.5M278 35.8V60.3M282 39.8V56.3M286 28.0V68.0M290 34.3V61.8M294 28.5V67.5M298 33.5V62.5M302 35.3V60.8M306 38.5V57.5M310 39.5V56.5M314 36.3V59.8M318 31.0V65.0M322 37.3V58.8M326 31.0V65.0M330 37.3V58.8M334 32.8V63.3M338 37.8V58.3M342 40.8V55.3M346 44.3V51.8M350 47.3V48.8M354 47.3V48.8M358 47.3V48.8M362 47.3V48.8M366 40.8V55.3M370 32.3V63.8M374 39.8V56.3M378 30.8V65.3M382 43.5V52.5M386 40.3V55.8M390 45.3V50.8M394 46.8V49.3M398 47.3V48.8M402 47.3V48.8M406 47.3V48.8M410 47.3V48.8M414 34.3V61.8M418 39.5V56.5M422 35.3V60.8M426 44.3V51.8M430 40.3V55.8M434 37.8V58.3M438 43.0V53.0M442 29.5V66.5M446 28.5V67.5M450 27.8V68.3M454 28.3V67.8M458 29.3V66.8M462 33.3V62.8M466 42.3V53.8M470 46.8V49.3M474 42.8V53.3M478 44.0V52.0M482 43.3V52.8M486 32.5V63.5M490 40.5V55.5M494 47.3V48.8M498 47.3V48.8M502 47.3V48.8M506 47.3V48.8M510 41.0V55.0M514 39.8V56.3M518 34.8V61.3M522 39.8V56.3M526 28.5V67.5M530 37.5V58.5M534 35.8V60.3M538 29.5V66.5M542 43.0V53.0M546 39.0V57.0M550 47.0V49.0M554 32.8V63.3M558 35.5V60.5M562 29.5V66.5M566 41.5V54.5M570 27.5V68.5M574 38.5V57.5M578 28.3V67.8M582 36.3V59.8M586 36.0V60.0M590 43.0V53.0M594 43.3V52.8M598 42.0V54.0M602 34.8V61.3M606 41.0V55.0M610 29.5V66.5M614 31.0V65.0M618 32.0V64.0M622 37.3V58.8M626 46.0V50.0M630 46.5V49.5M634 47.3V48.8M638 47.3V48.8" />
+              <path class="wave wave--played" clip-path="url(#sync-played)" d="M2 45.3V50.8M6 29.5V66.5M10 36.8V59.3M14 38.5V57.5M18 32.3V63.8M22 37.0V59.0M26 41.5V54.5M30 35.8V60.3M34 35.0V61.0M38 36.8V59.3M42 32.8V63.3M46 32.0V64.0M50 28.8V67.3M54 38.0V58.0M58 37.5V58.5M62 36.5V59.5M66 42.5V53.5M70 47.3V48.8M74 47.3V48.8M78 47.3V48.8M82 44.5V51.5M86 31.3V64.8M90 34.0V62.0M94 27.8V68.3M98 31.0V65.0M102 43.0V53.0M106 38.8V57.3M110 33.3V62.8M114 36.3V59.8M118 35.3V60.8M122 34.5V61.5M126 28.0V68.0M130 27.5V68.5M134 36.0V60.0M138 38.0V58.0M142 32.3V63.8M146 41.5V54.5M150 44.8V51.3M154 42.0V54.0M158 38.5V57.5M162 38.8V57.3M166 27.5V68.5M170 32.8V63.3M174 30.5V65.5M178 29.8V66.3M182 44.0V52.0M186 42.3V53.8M190 41.5V54.5M194 47.3V48.8M198 47.3V48.8M202 47.3V48.8M206 47.3V48.8M210 39.3V56.8M214 35.5V60.5M218 40.0V56.0M222 31.3V64.8M226 45.5V50.5M230 41.5V54.5M234 41.3V54.8M238 35.0V61.0M242 29.3V66.8M246 34.0V62.0M250 38.5V57.5M254 35.5V60.5M258 38.8V57.3M262 39.3V56.8M266 40.0V56.0M270 42.0V54.0M274 38.5V57.5M278 35.8V60.3M282 39.8V56.3M286 28.0V68.0M290 34.3V61.8M294 28.5V67.5M298 33.5V62.5M302 35.3V60.8M306 38.5V57.5M310 39.5V56.5M314 36.3V59.8M318 31.0V65.0M322 37.3V58.8M326 31.0V65.0M330 37.3V58.8M334 32.8V63.3M338 37.8V58.3M342 40.8V55.3M346 44.3V51.8M350 47.3V48.8M354 47.3V48.8M358 47.3V48.8M362 47.3V48.8M366 40.8V55.3M370 32.3V63.8M374 39.8V56.3M378 30.8V65.3M382 43.5V52.5M386 40.3V55.8M390 45.3V50.8M394 46.8V49.3M398 47.3V48.8M402 47.3V48.8M406 47.3V48.8M410 47.3V48.8M414 34.3V61.8M418 39.5V56.5M422 35.3V60.8M426 44.3V51.8M430 40.3V55.8M434 37.8V58.3M438 43.0V53.0M442 29.5V66.5M446 28.5V67.5M450 27.8V68.3M454 28.3V67.8M458 29.3V66.8M462 33.3V62.8M466 42.3V53.8M470 46.8V49.3M474 42.8V53.3M478 44.0V52.0M482 43.3V52.8M486 32.5V63.5M490 40.5V55.5M494 47.3V48.8M498 47.3V48.8M502 47.3V48.8M506 47.3V48.8M510 41.0V55.0M514 39.8V56.3M518 34.8V61.3M522 39.8V56.3M526 28.5V67.5M530 37.5V58.5M534 35.8V60.3M538 29.5V66.5M542 43.0V53.0M546 39.0V57.0M550 47.0V49.0M554 32.8V63.3M558 35.5V60.5M562 29.5V66.5M566 41.5V54.5M570 27.5V68.5M574 38.5V57.5M578 28.3V67.8M582 36.3V59.8M586 36.0V60.0M590 43.0V53.0M594 43.3V52.8M598 42.0V54.0M602 34.8V61.3M606 41.0V55.0M610 29.5V66.5M614 31.0V65.0M618 32.0V64.0M622 37.3V58.8M626 46.0V50.0M630 46.5V49.5M634 47.3V48.8M638 47.3V48.8" />
+              <line class="head" x1="256.8" y1="2" x2="256.8" y2="94" />
+            </svg>
+            <p class="p-wave-clock"><span class="clock">2:14:13</span><span>Chapter 12</span></p>
+            <p class="p-sync-readout">You stopped listening at 2:14:13. The ebook opens at the sentence the voice reached.</p>
+            <p class="p-cap">
+              Keep an audiobook and its ebook offline and link them. When you switch, Lumae Books listens to a few seconds of
+              the audiobook on your phone and finds the sentence it matches, or the reverse. Nothing leaves the phone.
+            </p>
+            <p class="p-note">An illustration with a made-up book.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- What it is -->
+      <section class="wrap p-books-intro" id="how" aria-labelledby="how-title">
+        <div class="p-split">
+          <div>
+            <h2 id="how-title" class="p-big">One app for a book in every form.</h2>
+            <p class="p-sub">
+              Listen to the audiobook, read the ebook, or both at once with Read aloud. A book on both of your servers shows
+              once, and your place follows it from one form to the other.
+            </p>
+          </div>
+          <dl class="p-rows">
+            <div>
+              <dt>Audiobooks</dt>
+              <dd>From Audiobookshelf, Grimmory or a folder on your phone, streamed or kept offline.</dd>
+            </div>
+            <div>
+              <dt>Ebooks</dt>
+              <dd>EPUBs in your choice of reading fonts, in dark, light or E-ink.</dd>
+            </div>
+            <div>
+              <dt>Podcasts</dt>
+              <dd>Followed straight from their feeds, with no account, in the same Up next as your books.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- The path: what Lumae Books does -->
+      <section class="wrap" id="features" aria-labelledby="features-title">
+        <h2 id="features-title" class="visually-hidden">What Lumae Books does</h2>
+        <div class="p-rail">
+          <div class="p-stop p-stop--now" id="place">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 35 60 30 57 55 C54 78 36 70 36 100" /></svg>
+            <details open>
+              <summary>
+                <h3 class="p-stop-title">Your place is kept on your phone first.</h3>
+                <span class="p-stop-lead">Every move is written on the phone the moment it happens, before any server hears of it. Lumae Books then saves your place to your server and reads it back to be sure.</span>
+              </summary>
+              <div class="p-open">
+                <figure class="p-vis p-history">
+                  <div class="p-morning">
+                    <p class="p-morning-title">Fell asleep around 11:04 PM?</p>
+                    <p class="p-morning-body">
+                      A shake, in Chapter 14 at 18:22. It played 30 min more, into Chapter 15, until the sleep timer ended.
+                    </p>
+                    <p class="p-morning-actions"><span class="p-fake-btn">Go back to 11:04 PM</span><span>Hear this place</span></p>
+                  </div>
+                  <p class="p-history-day">Last night</p>
+                  <dl class="p-rows p-rows--pairs p-history-rows">
+                    <div>
+                      <dt>Sleep timer ended<span>Chapter 15, 4:51</span></dt>
+                      <dd>11:34 PM</dd>
+                    </div>
+                    <div>
+                      <dt>Shake · timer reset<span>Chapter 14, 18:22</span></dt>
+                      <dd>11:04 PM</dd>
+                    </div>
+                    <div>
+                      <dt>Sleep timer set<span>Chapter 14, 1:10</span></dt>
+                      <dd>10:47 PM</dd>
+                    </div>
+                    <div>
+                      <dt>Started listening<span>Chapter 14, 0:00</span></dt>
+                      <dd>10:46 PM</dd>
+                    </div>
+                  </dl>
+                  <figcaption>The morning after, and History, with a made-up evening.</figcaption>
+                </figure>
+                <dl class="p-rows">
+                  <div>
+                    <dt>History</dt>
+                    <dd>Every place you've been in a book, with the time: started, paused, skipped, moved, and the sleep timer.</dd>
+                  </div>
+                  <div>
+                    <dt>Fell asleep?</dt>
+                    <dd>The next morning, Lumae Books shows where you last touched the phone, and takes you back there in one tap.</dd>
+                  </div>
+                  <div>
+                    <dt>Two places</dt>
+                    <dd>
+                      When your server holds a different place than your phone, Lumae Books asks where you want to be. The other
+                      place stays in History.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Offline</dt>
+                    <dd>Listen on a plane or in a tunnel. Your place goes to your server once you're back.</dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop" id="reader">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 30 14 35 16 55 C18 76 36 72 36 100" /></svg>
+            <details>
+              <summary>
+                <h3 class="p-stop-title">A reader that listens too.</h3>
+                <span class="p-stop-lead">Read aloud plays the audiobook inside the ebook and marks each sentence as it's spoken. Close the book and the place is kept for both.</span>
+              </summary>
+              <div class="p-open">
+                <dl class="p-rows">
+                  <div>
+                    <dt>Read aloud</dt>
+                    <dd>
+                      An EPUB with narration, such as one made by Storyteller, plays as it is. A linked audiobook and ebook play
+                      that way too: the phone hears a little ahead of the voice and lines the words up as it goes.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Marks and notes</dt>
+                    <dd>Mark a passage, add a note, or record a voice note. Export a book's marks when you're done.</dd>
+                  </div>
+                  <div>
+                    <dt>Unfolded</dt>
+                    <dd>Two pages side by side when your foldable opens.</dd>
+                  </div>
+                  <div>
+                    <dt>E-ink</dt>
+                    <dd>
+                      A black-on-white theme that turns the page in one step. Lumae Books suggests it when it sees an e-ink
+                      screen.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop" id="sleep">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 45 52 30 54 52 C56 74 36 60 36 100" /></svg>
+            <details>
+              <summary>
+                <h3 class="p-stop-title">Falls asleep when you do.</h3>
+                <span class="p-stop-lead">A sleep timer that fades out, after a set time or at the end of a chapter. Still awake? Shake the phone to put its time back.</span>
+              </summary>
+              <div class="p-open">
+                <dl class="p-rows">
+                  <div>
+                    <dt>Shake to add time</dt>
+                    <dd>Off, Light, Normal or Firm. In the minute after the timer ends, a shake plays on.</dd>
+                  </div>
+                  <div>
+                    <dt>A buzz or a chime</dt>
+                    <dd>So you know the shake worked, without opening your eyes.</dd>
+                  </div>
+                  <div>
+                    <dt>In the morning</dt>
+                    <dd>The timer's start, every shake and its end are in History, so you can go back to the last part you heard.</dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop" id="podcasts">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 32 10 28 13 50 C16 75 36 68 36 100" /></svg>
+            <details>
+              <summary>
+                <h3 class="p-stop-title">Podcasts, without an account.</h3>
+                <span class="p-stop-lead">Follow any show by its address, by name, or from another app's OPML file. New episodes arrive every few hours, even with the app closed.</span>
+              </summary>
+              <div class="p-open">
+                <dl class="p-rows">
+                  <div>
+                    <dt>Each show its own way</dt>
+                    <dd>Its own speed, and the first and last seconds of each episode skipped, if you like.</dd>
+                  </div>
+                  <div>
+                    <dt>Kept offline</dt>
+                    <dd>The newest episodes of a show, on your phone, if you ask. Tell me lets you know when one is out.</dd>
+                  </div>
+                  <div>
+                    <dt>Up next</dt>
+                    <dd>Books and episodes in one list, in the car too. One ends, the next begins.</dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop" id="everywhere">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 35 60 30 57 55 C54 78 36 70 36 100" /></svg>
+            <details>
+              <summary>
+                <h3 class="p-stop-title">In the car, and on your Home Screen.</h3>
+                <span class="p-stop-lead">Android Auto and CarPlay pick up where you left off. Widgets keep your book a glance away.</span>
+              </summary>
+              <div class="p-open">
+                <figure class="p-vis p-ring">
+                  <svg viewBox="0 0 160 160" role="img" aria-label="The Ring widget: a circle made of one segment for each of fourteen chapters, eight of them heard and the ninth under way, around the book's title.">
+                    <g class="ring-done">
+                      <path d="M81.30 18.01A62 62 0 0 1 101.65 21.90" />
+                      <path d="M104.07 22.86A62 62 0 0 1 128.14 40.92" />
+                      <path d="M129.73 42.97A62 62 0 0 1 137.74 57.41" />
+                      <path d="M138.63 59.85A62 62 0 0 1 141.75 85.61" />
+                      <path d="M141.46 88.19A62 62 0 0 1 133.81 110.80" />
+                      <path d="M132.47 113.02A62 62 0 0 1 107.93 135.35" />
+                      <path d="M105.59 136.47A62 62 0 0 1 87.67 141.52" />
+                      <path d="M85.08 141.79A62 62 0 0 1 57.35 137.72" />
+                    </g>
+                    <g class="ring-left">
+                      <path d="M54.96 136.72A62 62 0 0 1 36.14 123.82" />
+                      <path d="M34.34 121.94A62 62 0 0 1 19.47 93.43" />
+                      <path d="M18.96 90.88A62 62 0 0 1 18.36 73.33" />
+                      <path d="M18.69 70.75A62 62 0 0 1 28.43 45.58" />
+                      <path d="M29.92 43.45A62 62 0 0 1 48.34 26.69" />
+                      <path d="M50.60 25.41A62 62 0 0 1 78.70 18.01" />
+                    </g>
+                    <path class="ring-now" d="M54.96 136.72A62 62 0 0 1 46.87 132.40" />
+                    <text x="80" y="76" text-anchor="middle">The Far Shore</text>
+                    <text class="sub" x="80" y="94" text-anchor="middle">Chapter 9</text>
+                  </svg>
+                  <figcaption>The Ring widget: a segment for each chapter.</figcaption>
+                </figure>
+                <dl class="p-rows">
+                  <div>
+                    <dt>In the car</dt>
+                    <dd>Continue, Up next, your library by author and series, and what's kept offline. Start at any chapter.</dd>
+                  </div>
+                  <div>
+                    <dt>Widgets</dt>
+                    <dd>
+                      Now playing and Up next, each as Full cover, Ring or Last line: the sentence where you stopped. On
+                      Android and iPhone.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Kept offline</dt>
+                    <dd>Keep a book on your phone for a flight or a drive. Your place still reaches your server afterwards.</dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop" id="privacy">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 30 14 35 16 55 C18 76 36 72 36 100" /></svg>
+            <details>
+              <summary>
+                <h3 class="p-stop-title">Between you and your own servers.</h3>
+                <span class="p-stop-lead">No account, no analytics, no ads. Lumae Books talks to your servers and to nothing else, with two exceptions you can see coming.</span>
+              </summary>
+              <div class="p-open">
+                <dl class="p-rows">
+                  <div>
+                    <dt>Podcasts</dt>
+                    <dd>
+                      Feeds, pictures and episodes come from each show's own hosts, as in any podcast app. A private feed's
+                      address stays on your phone.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Finding a show</dt>
+                    <dd>A search by name asks Apple's public podcast directory, with nothing but what you typed.</dd>
+                  </div>
+                  <div>
+                    <dt>On your phone</dt>
+                    <dd>
+                      The listening that links an audiobook to its ebook runs on the phone, and the audio never leaves it.
+                      Sign-ins are kept in the phone's secure storage, never your password.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>When something goes wrong</dt>
+                    <dd>A diagnostics file is made only when you ask for one, and you choose whom to send it to.</dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop p-stop--end">
+            <img class="p-mark only-dark" src="../assets/img/brand/mark.svg" alt="" width="48" height="48" loading="lazy" />
+            <img class="p-mark only-light" src="../assets/img/brand/mark-light.svg" alt="" width="48" height="48" loading="lazy" />
+            <h3 class="p-stop-title">Made the way Lumae Music is.</h3>
+            <p class="p-stop-lead p-text">
+              Your own server, your own library, covers large and never badged, and nothing in between.
+              <a href="../">See Lumae Music</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- What you need -->
+      <section class="wrap p-sec" id="need" aria-labelledby="need-title">
+        <h2 id="need-title" class="p-mid">What you need</h2>
+        <dl class="p-cols">
+          <div>
+            <dt>Your books</dt>
+            <dd>
+              <strong>Audiobookshelf</strong> 2.38.0 or newer, <strong>Grimmory</strong>, or both: a book on both shows once.
+              Or audiobook files and EPUBs in a folder on your phone, on Android also on an SD card. Or just podcasts.
+            </dd>
+          </div>
+          <div>
+            <dt>Your phone</dt>
+            <dd>
+              An <strong>Android</strong> phone, foldable or e-ink device, or an <strong>iPhone</strong>. Not tablets or iPad.
+            </dd>
+          </div>
+          <div>
+            <dt>For Read aloud</dt>
+            <dd>
+              An EPUB with narration, or an audiobook and its EPUB kept offline and linked. Lining up a linked pair as it plays
+              takes a phone fast enough to hear ahead of the voice.
+            </dd>
+          </div>
+        </dl>
+        <div class="p-split p-status" id="status">
+          <h3 class="p-setup-title">Lumae Books is in testing.</h3>
+          <div>
+            <p class="p-text">
+              It's being tested on Android and iPhone, and isn't in the App Store or on Google Play yet. When it is, it'll be
+              here and in <a href="../changelog/">What's new</a>.
+            </p>
+            <p class="p-note">
+              It's a separate app from Lumae Music, with its own library. You don't need one for the other.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Questions -->
+      <section class="wrap p-sec" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title" class="p-mid">Good to know</h2>
+        <div class="p-faq">
+          <details>
+            <summary>Do I need Lumae Music, AudioMuse-AI or a music server?</summary>
+            <div>
+              <p>No. Lumae Books needs only your books: on Audiobookshelf, on Grimmory, or in a folder on your phone.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Will my other apps see where I am?</summary>
+            <div>
+              <p>
+                Yes. Lumae Books saves your place to Audiobookshelf or Grimmory, so the server's own player and your other apps
+                pick up there too.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>Does it play the podcasts on my Audiobookshelf?</summary>
+            <div>
+              <p>No. Lumae Books follows shows straight from their own feeds, so it plays podcasts without a server at all.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Does it work without the internet?</summary>
+            <div>
+              <p>
+                Books and episodes kept offline play and open without it. Your place goes to your server once you're back
+                online.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>Is there an iPad or tablet version?</summary>
+            <div>
+              <p>No. It's made for phones: Android phones, foldables and e-ink devices, and iPhone.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Closing call -->
+      <section class="wrap p-end" aria-labelledby="cta-title">
+        <div class="p-split">
+          <div>
+            <h2 id="cta-title" class="p-big">Until then, there's music.</h2>
+            <p class="p-sub">
+              Lumae Music is out on iPhone and Android: a player for your own music server that knows how every song sounds.
+            </p>
+          </div>
+          <div class="p-actions">
+            <a class="p-btn" href="../download/">Get Lumae Music</a>
+            <a class="p-link" href="../">Discover Lumae Music</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- site-footer:start -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="../">
+              <img class="only-dark" src="../assets/img/brand/mark.svg" alt="" width="30" height="30" />
+              <img class="only-light" src="../assets/img/brand/mark-light.svg" alt="" width="30" height="30" />
+              <span>Lumae</span>
+            </a>
+            <p class="footer-tag">For people who listen. A music player for the library you already own.</p>
+          </div>
+          <nav aria-labelledby="footer-music">
+            <h2 id="footer-music">Lumae Music</h2>
+            <ul role="list">
+              <li><a href="../#features">Features</a></li>
+              <li><a href="../#library">Album Shelf</a></li>
+              <li><a href="../#need">What you need</a></li>
+              <li><a href="../#setup">Set up</a></li>
+              <li><a href="../guide/">Guide</a></li>
+              <li><a href="../changelog/">What’s new</a></li>
+              <li><a href="../download/">Get Lumae</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-radio">
+            <h2 id="footer-radio">Lumae Radio</h2>
+            <ul role="list">
+              <li><a href="../radio/">Overview</a></li>
+              <li><a href="../radio/docs/#install">Install guide</a></li>
+              <li><a href="../radio/docs/#home-assistant">Home Assistant</a></li>
+              <li><a href="../radio/docs/#api">API</a></li>
+              <li><a href="../changelog/#lumae-radio">What’s new</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-books">
+            <h2 id="footer-books">Lumae Books</h2>
+            <ul role="list">
+              <li><a href="../books/">Overview</a></li>
+              <li><a href="../books/#listen-read">Listen and read</a></li>
+              <li><a href="../books/#need">What you need</a></li>
+              <li><a href="../books/#status">When it’s out</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-about">
+            <h2 id="footer-about">About</h2>
+            <ul role="list">
+              <li><a href="../privacy/">Privacy</a></li>
+              <li><a href="https://github.com/rendyhd/lumae">GitHub</a></li>
+              <li><a href="https://github.com/rendyhd/lumae/issues">Report an issue</a></li>
+              <li><a href="mailto:apps@rendyjansen.com">Email</a></li>
+              <li><a href="https://ko-fi.com/rendyhd">Support on Ko-fi</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer-note">
+          <span>
+            Lumae is an independent project, not affiliated with AudioMuse-AI, Navidrome, Jellyfin, Audiobookshelf or
+            Grimmory.
+          </span>
+          <span>lumaemusic.app</span>
+        </div>
+      </div>
+    </footer>
+    <!-- site-footer:end -->
+  </body>
+</html>

@@ -747,6 +747,193 @@
     });
   }
 
+  // Lumae Books: one made-up passage, heard and read. Listen plays the
+  // audiobook, Read marks the sentence the voice reached, Read aloud marks
+  // each sentence as it's spoken. Times are seconds into the passage.
+  function initSync(fig) {
+    var svg = $('svg.p-wave', fig);
+    var clip = $('.played-clip', svg);
+    var band = $('.band', svg);
+    var head = $('.head', svg);
+    var clock = $('.clock', fig);
+    var readout = $('.p-sync-readout', fig);
+    var spans = $all('.p-page-text [data-start]', fig);
+    var buttons = $all('button[data-mode]', fig);
+    var W = 640;
+    var LENGTH = 32.4;
+    var BOOK_AT = 2 * 3600 + 14 * 60;
+    var ENDS = [3.4, 9.8, 17.6, 20, 25, 32];
+    var ORDINAL = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'];
+    var ORDER = ['listen', 'read', 'aloud'];
+    var STAY = { listen: 7000, read: 6000, aloud: 9000 };
+    var starts = spans.map(function (s) {
+      return parseFloat(s.getAttribute('data-start'));
+    });
+    var t = 13;
+    var mode = fig.getAttribute('data-mode') || 'read';
+    var userPicked = false;
+    var held = false;
+    var visible = false;
+    var dragging = false;
+    var raf = 0;
+    var last = 0;
+    var cycleTimer = 0;
+
+    function bookClock(sec) {
+      var s = Math.floor(BOOK_AT + sec);
+      var m = Math.floor((s % 3600) / 60);
+      var r = s % 60;
+      return Math.floor(s / 3600) + ':' + (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r;
+    }
+    function sentenceAt(sec) {
+      var at = 0;
+      for (var k = 0; k < starts.length; k++) if (starts[k] <= sec) at = k;
+      return at;
+    }
+    function xOf(sec) {
+      return (sec / LENGTH) * W;
+    }
+    function render() {
+      var i = sentenceAt(t);
+      var x = xOf(t).toFixed(1);
+      clip.setAttribute('width', x);
+      head.setAttribute('x1', x);
+      head.setAttribute('x2', x);
+      band.setAttribute('x', xOf(starts[i]).toFixed(1));
+      band.setAttribute('width', (xOf(ENDS[i]) - xOf(starts[i])).toFixed(1));
+      spans.forEach(function (s, k) {
+        s.classList.toggle('is-here', k === i);
+      });
+      var at = bookClock(t);
+      clock.textContent = at;
+      readout.textContent =
+        mode === 'listen'
+          ? 'Listening, ' + at + ' into the book.'
+          : mode === 'read'
+            ? 'You stopped listening at ' + at + '. The ebook opens at the sentence the voice reached.'
+            : 'Read aloud plays the audiobook in the ebook and marks each sentence as it’s spoken.';
+      svg.setAttribute('aria-valuenow', String(Math.floor(t)));
+      svg.setAttribute('aria-valuetext', at + ', the ' + ORDINAL[i] + ' sentence');
+    }
+    function tick(now) {
+      raf = 0;
+      if (mode === 'read' || !visible || reduceMotion.matches) return;
+      if (last && !dragging) {
+        t += Math.min(0.25, (now - last) / 1000);
+        if (t >= LENGTH) t = 0;
+        render();
+      }
+      last = now;
+      raf = window.requestAnimationFrame(tick);
+    }
+    function run() {
+      if (raf || mode === 'read') return;
+      last = 0;
+      raf = window.requestAnimationFrame(tick);
+    }
+    function halt() {
+      if (raf) window.cancelAnimationFrame(raf);
+      raf = 0;
+    }
+    function setMode(next) {
+      mode = next;
+      fig.setAttribute('data-mode', mode);
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.getAttribute('data-mode') === mode));
+      });
+      render();
+      if (mode === 'read') halt();
+      else run();
+    }
+    // Until the visitor picks a mode or moves the audio, the three take turns.
+    function schedule() {
+      window.clearTimeout(cycleTimer);
+      if (userPicked || held || !visible || reduceMotion.matches) return;
+      cycleTimer = window.setTimeout(function () {
+        setMode(ORDER[(ORDER.indexOf(mode) + 1) % ORDER.length]);
+        schedule();
+      }, STAY[mode]);
+    }
+    function takeOver() {
+      userPicked = true;
+      window.clearTimeout(cycleTimer);
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        takeOver();
+        setMode(btn.getAttribute('data-mode'));
+      });
+    });
+    function secFromEvent(ev) {
+      var rect = svg.getBoundingClientRect();
+      return Math.max(0, Math.min(LENGTH - 0.05, ((ev.clientX - rect.left) / rect.width) * LENGTH));
+    }
+    svg.addEventListener('pointerdown', function (ev) {
+      takeOver();
+      dragging = true;
+      if (svg.setPointerCapture) svg.setPointerCapture(ev.pointerId);
+      t = secFromEvent(ev);
+      render();
+    });
+    svg.addEventListener('pointermove', function (ev) {
+      if (!dragging) return;
+      t = secFromEvent(ev);
+      render();
+    });
+    function endDrag() {
+      dragging = false;
+    }
+    svg.addEventListener('pointerup', endDrag);
+    svg.addEventListener('pointercancel', endDrag);
+    svg.addEventListener('keydown', function (ev) {
+      var next = null;
+      if (ev.key === 'ArrowRight' || ev.key === 'ArrowUp') next = t + 1;
+      else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowDown') next = t - 1;
+      else if (ev.key === 'PageUp') next = t + 5;
+      else if (ev.key === 'PageDown') next = t - 5;
+      else if (ev.key === 'Home') next = 0;
+      else if (ev.key === 'End') next = LENGTH - 0.5;
+      if (next === null) return;
+      ev.preventDefault();
+      takeOver();
+      t = Math.max(0, Math.min(LENGTH - 0.05, next));
+      render();
+    });
+
+    // Without motion the page stays as written: Read, at the third sentence.
+    if (!reduceMotion.matches) {
+      t = 6;
+      setMode('listen');
+    } else {
+      render();
+    }
+    holdWhileUsed(
+      fig,
+      function () {
+        held = true;
+        window.clearTimeout(cycleTimer);
+      },
+      function () {
+        held = false;
+        schedule();
+      },
+    );
+    whileVisible(
+      fig,
+      function () {
+        visible = true;
+        run();
+        schedule();
+      },
+      function () {
+        visible = false;
+        halt();
+        window.clearTimeout(cycleTimer);
+      },
+    );
+  }
+
   // A link to a stop on the path (#vibe, #sound) opens that stop.
   function openTargetStop() {
     var id = window.location.hash.slice(1);
@@ -766,6 +953,7 @@
   $all('[data-demo="compass"]').forEach(initCompass);
   $all('[data-demo="radar"]').forEach(initRadar);
   $all('[data-demo="energy"]').forEach(initEnergy);
+  $all('[data-demo="sync"]').forEach(initSync);
   $all('[data-tabs]').forEach(initTabs);
   $all('[data-toc]').forEach(initToc);
 

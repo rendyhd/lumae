@@ -523,6 +523,7 @@ const source = readFileSync(join(DOCS, 'index.html'), 'utf8');
 const pages = [
   { file: 'radio/index.html', prefix: '../', current: 'radio' },
   { file: 'radio/docs/index.html', prefix: '../../', current: 'radio' },
+  { file: 'books/index.html', prefix: '../', current: 'books' },
   { file: 'guide/index.html', prefix: '../', current: 'guide' },
   { file: 'guide/undertone/index.html', prefix: '../../', current: 'guide' },
   { file: 'download/index.html', prefix: '../', current: null },

@@ -706,7 +706,7 @@ li {
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr repeat(3, 1fr);
+  grid-template-columns: 1.4fr repeat(4, 1fr);
   gap: 32px;
 }
 .footer-grid h2 {
@@ -1562,7 +1562,7 @@ figure {
   .p-nav {
     order: 3;
     flex-basis: 100%;
-    gap: 0 22px;
+    gap: 0 clamp(12px, 3.5vw, 22px);
   }
 }
 
@@ -2381,4 +2381,219 @@ figure {
   flex: 1 1 440px;
   max-width: 40em;
   color: var(--text-2);
+}
+
+/* ---------- Path: Lumae Books (WD.9) ---------- */
+
+/* Listen and read: the same passage as a page and as the audiobook. */
+.p-sync-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 1fr);
+  align-items: center;
+  gap: 36px clamp(32px, 5vw, 80px);
+}
+@media (max-width: 960px) {
+  .p-sync-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.p-page {
+  padding-block: clamp(22px, 3vw, 36px);
+  border-block: 1px solid var(--border);
+}
+.p-page-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+  font-size: 0.9375rem;
+  color: var(--text-3);
+}
+.p-page-text {
+  max-width: 32em;
+  font-size: clamp(1.125rem, 1.55vw, 1.375rem);
+  line-height: 1.65;
+  color: var(--text-2);
+  transition: opacity 0.4s var(--ease);
+}
+.p-page-text span {
+  border-radius: 4px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition:
+    color 0.3s var(--ease),
+    background-color 0.3s var(--ease),
+    box-shadow 0.3s var(--ease);
+}
+.p-sync[data-mode='read'] .p-page-text .is-here {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+.p-sync[data-mode='aloud'] .p-page-text .is-here {
+  color: var(--text);
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+.p-sync[data-mode='listen'] .p-page-text {
+  opacity: 0.4;
+}
+.p-wave {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: clamp(72px, 9vw, 100px);
+  overflow: visible;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+.p-wave:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 6px;
+  border-radius: 4px;
+}
+.p-wave .wave {
+  fill: none;
+  stroke: var(--border-strong);
+  stroke-width: 2;
+  /* A bar a little over half its spacing, at any width of the figure. */
+  stroke-width: clamp(1px, 0.36cqw, 2.6px);
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.p-wave .wave--played {
+  stroke: var(--text);
+}
+.p-wave .band {
+  fill: var(--accent-soft);
+  transition: opacity 0.3s var(--ease);
+}
+.p-sync[data-mode='listen'] .p-wave .band {
+  opacity: 0;
+}
+.p-wave .head {
+  stroke: var(--accent);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+.p-wave-clock {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 10px;
+  font-size: 0.9375rem;
+  color: var(--text-2);
+}
+.p-wave-clock .clock {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+.p-sync-side {
+  container-type: inline-size;
+}
+.p-sync-readout {
+  margin-top: 24px;
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+.p-sync .p-cap {
+  margin-top: 14px;
+}
+
+/* What it is: after the figure, without a second section gap. */
+.p-books-intro {
+  padding-bottom: clamp(80px, 10vw, 136px);
+}
+
+/* The morning after, and History. */
+.p-history {
+  flex: 1 1 320px;
+  max-width: 420px;
+}
+.p-morning {
+  padding: 2px 0 2px 20px;
+  border-left: 2px solid var(--accent);
+}
+.p-morning-title {
+  font-weight: 500;
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+}
+.p-morning-body {
+  margin-top: 6px;
+  color: var(--text-2);
+}
+.p-morning-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin-top: 14px;
+  font-size: 0.9375rem;
+  color: var(--text-2);
+}
+.p-fake-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+.p-history-day {
+  margin: 32px 0 6px;
+  font-size: 0.9375rem;
+  color: var(--text-3);
+}
+.p-history-rows dt span {
+  display: block;
+  margin-top: 2px;
+  font-weight: 400;
+  font-size: 0.9375rem;
+  color: var(--text-2);
+}
+.p-history-rows dd {
+  font-family: var(--font-mono);
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* The Ring widget: a segment for each chapter. */
+.p-ring {
+  flex: 0 1 220px;
+}
+.p-ring svg {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+}
+.p-ring path {
+  fill: none;
+  stroke-width: 9;
+}
+.p-ring .ring-done path {
+  stroke: var(--text);
+}
+.p-ring .ring-left path {
+  stroke: var(--border-strong);
+}
+.p-ring .ring-now {
+  stroke: var(--accent);
+}
+.p-ring text {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 13px;
+  fill: var(--text);
+}
+.p-ring text.sub {
+  font-weight: 400;
+  font-size: 11px;
+  fill: var(--text-2);
 }
