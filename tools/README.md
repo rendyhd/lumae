@@ -14,6 +14,7 @@ nothing from other sites.
 | Lumae Books (in testing; its figures are drawn, it has no screenshots or share image yet) | `docs/books/index.html` |
 | What's new (changelog) | `docs/changelog/index.html` and `feed.xml`, built from `CHANGELOG.md` |
 | Privacy | `docs/privacy/index.html`, built from `PRIVACY.md` |
+| Lumae Books privacy | `docs/books/privacy/index.html`, built from `BOOKS-PRIVACY.md` |
 | Not found | `docs/404.html`, built |
 
 ## Preview
@@ -29,7 +30,7 @@ Then open http://127.0.0.1:8095/. It serves `docs/` the way GitHub Pages does.
 - **The header or footer:** edit them in `docs/index.html` only, between the
   `site-header` and `site-footer` markers, then run `node tools/build-site.mjs`
   to copy them into the other pages.
-- **The privacy policy:** edit `PRIVACY.md`, then run
+- **The privacy policies:** edit `PRIVACY.md` or `BOOKS-PRIVACY.md`, then run
   `node tools/build-site.mjs`.
 - **What's new:** add a release to `CHANGELOG.md` (newest first, under its
   product), then run `node tools/build-site.mjs`. Each release is a

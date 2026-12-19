@@ -2,7 +2,8 @@
 // Builds the parts of lumaemusic.app that are derived from other files:
 //   - copies the shared header and footer from docs/index.html into every
 //     other page, adjusting relative links and the current header link;
-//   - renders docs/privacy/index.html from PRIVACY.md;
+//   - renders docs/privacy/index.html from PRIVACY.md and
+//     docs/books/privacy/index.html from BOOKS-PRIVACY.md;
 //   - renders docs/changelog/index.html and its Atom feed from CHANGELOG.md;
 //   - renders docs/404.html.
 // The site itself needs no build step: the output is committed.
@@ -257,7 +258,29 @@ ${main}
 }
 
 function privacyPage() {
-  const md = readFileSync(join(REPO, 'PRIVACY.md'), 'utf8');
+  return policyPage({
+    source: 'PRIVACY.md',
+    prefix: '../',
+    title: 'Privacy · Lumae',
+    description:
+      'How Lumae and Lumae Radio handle your data: no account, no ads, no tracking. Your library, history and taste stay on your phone and your own servers.',
+    path: '/privacy/',
+  });
+}
+
+function booksPrivacyPage() {
+  return policyPage({
+    source: 'BOOKS-PRIVACY.md',
+    prefix: '../../',
+    title: 'Privacy · Lumae Books',
+    description:
+      'How Lumae Books handles your data: no account, no ads, no tracking. Your books, places and notes stay on your phone and your own servers.',
+    path: '/books/privacy/',
+  });
+}
+
+function policyPage({ source, prefix, title: pageTitle, description, path }) {
+  const md = readFileSync(join(REPO, source), 'utf8');
   const { title, meta, html, headings } = markdown(md);
   const toc = headings.map((h) => `                <li><a href="#${h.id}">${inline(h.text)}</a></li>`).join('\n');
   const body = html
@@ -282,20 +305,14 @@ ${toc}
 ${body}
             <p class="doc-source">
               This page is generated from
-              <a href="https://github.com/rendyhd/lumae/blob/main/PRIVACY.md">PRIVACY.md on GitHub</a>, which keeps
+              <a href="https://github.com/rendyhd/lumae/blob/main/${source}">${source} on GitHub</a>, which keeps
               its full history.
             </p>
           </article>
         </div>
       </section>`;
   return (
-    head({
-      prefix: '../',
-      title: 'Privacy · Lumae',
-      description:
-        'How Lumae and Lumae Radio handle your data: no account, no ads, no tracking. Your library, history and taste stay on your phone and your own servers.',
-      path: '/privacy/',
-    }) + shell({ prefix: '../', main, bodyClass: 'page-doc' })
+    head({ prefix, title: pageTitle, description, path }) + shell({ prefix, main, bodyClass: 'page-doc' })
   );
 }
 
@@ -528,6 +545,7 @@ const pages = [
   { file: 'guide/undertone/index.html', prefix: '../../', current: 'guide' },
   { file: 'download/index.html', prefix: '../', current: null },
   { file: 'privacy/index.html', prefix: '../', current: null, render: privacyPage },
+  { file: 'books/privacy/index.html', prefix: '../../', current: 'books', render: booksPrivacyPage },
   { file: 'changelog/index.html', prefix: '../', current: 'changelog', render: changelogPage },
   { file: 'changelog/feed.xml', render: changelogFeed, raw: true },
   { file: '404.html', prefix: '/', current: null, render: notFoundPage },
