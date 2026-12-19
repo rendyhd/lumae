@@ -2391,6 +2391,12 @@ figure {
   max-width: 40em;
   color: var(--text-2);
 }
+.p-status .p-text + .p-text {
+  margin-top: 14px;
+}
+.p-status .p-actions {
+  margin-top: 24px;
+}
 
 /* ---------- Path: Lumae Books (WD.9) ---------- */
 
