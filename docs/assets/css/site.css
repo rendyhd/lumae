@@ -2503,67 +2503,6 @@ figure {
   margin-top: 14px;
 }
 
-/* What it is: after the figure, without a second section gap. */
-.p-books-intro {
-  padding-bottom: clamp(80px, 10vw, 136px);
-}
-
-/* The morning after, and History. */
-.p-history {
-  flex: 1 1 320px;
-  max-width: 420px;
-}
-.p-morning {
-  padding: 2px 0 2px 20px;
-  border-left: 2px solid var(--accent);
-}
-.p-morning-title {
-  font-weight: 500;
-  font-size: 1.25rem;
-  letter-spacing: -0.01em;
-}
-.p-morning-body {
-  margin-top: 6px;
-  color: var(--text-2);
-}
-.p-morning-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 20px;
-  margin-top: 14px;
-  font-size: 0.9375rem;
-  color: var(--text-2);
-}
-.p-fake-btn {
-  display: inline-flex;
-  align-items: center;
-  min-height: 36px;
-  padding: 0 16px;
-  border-radius: 999px;
-  background: var(--accent);
-  color: var(--on-accent);
-  font-weight: 600;
-}
-.p-history-day {
-  margin: 32px 0 6px;
-  font-size: 0.9375rem;
-  color: var(--text-3);
-}
-.p-history-rows dt span {
-  display: block;
-  margin-top: 2px;
-  font-weight: 400;
-  font-size: 0.9375rem;
-  color: var(--text-2);
-}
-.p-history-rows dd {
-  font-family: var(--font-mono);
-  font-size: 0.9375rem;
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-
 /* The Ring widget: a segment for each chapter. */
 .p-ring {
   flex: 0 1 220px;

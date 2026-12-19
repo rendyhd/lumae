@@ -11,7 +11,7 @@ nothing from other sites.
 | Preparing music for Undertone, with its blank template | `docs/guide/undertone/index.html`, `docs/assets/undertone/undertone-details-template.csv` (a copy of the app repo's `docs/templates/undertone-details-template.csv`) |
 | Lumae Radio | `docs/radio/index.html` |
 | Lumae Radio guide (install, Home Assistant, API) | `docs/radio/docs/index.html` |
-| Lumae Books (in testing; its figures are drawn, it has no screenshots or share image yet) | `docs/books/index.html` |
+| Lumae Books (in testing; screens from the Android test build, `docs/assets/img/screens/books-*.webp`, with public-domain books and made-up podcasts; no share image yet) | `docs/books/index.html` |
 | What's new (changelog) | `docs/changelog/index.html` and `feed.xml`, built from `CHANGELOG.md` |
 | Privacy | `docs/privacy/index.html`, built from `PRIVACY.md` |
 | Lumae Books privacy | `docs/books/privacy/index.html`, built from `BOOKS-PRIVACY.md` |

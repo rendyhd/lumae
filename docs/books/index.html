@@ -154,30 +154,73 @@
       </section>
 
       <!-- What it is -->
-      <section class="wrap p-books-intro" id="how" aria-labelledby="how-title">
-        <div class="p-split">
-          <div>
-            <h2 id="how-title" class="p-big">One app for a book in every form.</h2>
-            <p class="p-sub">
-              Listen to the audiobook, read the ebook, or both at once with Read aloud. A book on both of your servers shows
-              once, and your place follows it from one form to the other.
-            </p>
-          </div>
-          <dl class="p-rows">
-            <div>
-              <dt>Audiobooks</dt>
-              <dd>From Audiobookshelf, Grimmory or a folder on your phone, streamed or kept offline.</dd>
-            </div>
-            <div>
-              <dt>Ebooks</dt>
-              <dd>EPUBs in your choice of reading fonts, in dark, light or E-ink.</dd>
-            </div>
-            <div>
-              <dt>Podcasts</dt>
-              <dd>Followed straight from their feeds, with no account, in the same Up next as your books.</dd>
-            </div>
-          </dl>
+      <section class="wrap p-shelf" id="how" aria-labelledby="how-title">
+        <div class="p-shelf-head">
+          <h2 id="how-title" class="p-big">One app for a book in every form.</h2>
+          <p class="p-sub">
+            Listen to the audiobook, read the ebook, or both at once with Read aloud. A book on both of your servers shows
+            once, and your place follows it from one form to the other.
+          </p>
         </div>
+        <div class="p-shelf-screens">
+          <div class="p-screens">
+            <figure class="p-screen">
+              <img
+                class="only-dark"
+                src="../assets/img/screens/books-player.webp"
+                width="780"
+                height="1688"
+                loading="lazy"
+                decoding="async"
+                alt="Now listening in Lumae Books: the cover of Moby Dick, Chapters 17–21, 16% of the book with 20 h 40 min left, and the Speed, Sleep, Chapters, Mark and More tools."
+              />
+              <img
+                class="only-light"
+                src="../assets/img/screens/books-player-light.webp"
+                width="780"
+                height="1688"
+                loading="lazy"
+                decoding="async"
+                alt="Now listening in Lumae Books: the cover of Moby Dick, Chapters 17–21, 16% of the book with 20 h 40 min left, and the Speed, Sleep, Chapters, Mark and More tools."
+              />
+            </figure>
+            <figure class="p-screen">
+              <img
+                class="only-dark"
+                src="../assets/img/screens/books-library.webp"
+                width="780"
+                height="1688"
+                loading="lazy"
+                decoding="async"
+                alt="Library in Lumae Books, sorted by recently opened: Moby Dick, Pride and Prejudice and The Time Machine with their progress, then The Adventures of Sherlock Holmes, Alice’s Adventures in Wonderland, A Christmas Carol, Dracula, Frankenstein and The Great Gatsby."
+              />
+              <img
+                class="only-light"
+                src="../assets/img/screens/books-library-light.webp"
+                width="780"
+                height="1688"
+                loading="lazy"
+                decoding="async"
+                alt="Library in Lumae Books, sorted by recently opened: Moby Dick, Pride and Prejudice and The Time Machine with their progress, then The Adventures of Sherlock Holmes, Alice’s Adventures in Wonderland, A Christmas Carol, Dracula, Frankenstein and The Great Gatsby."
+              />
+            </figure>
+          </div>
+          <p class="p-note">Screens show the test build on Android, with public-domain books and made-up podcasts.</p>
+        </div>
+        <dl class="p-rows p-shelf-rows">
+          <div>
+            <dt>Audiobooks</dt>
+            <dd>From Audiobookshelf, Grimmory or a folder on your phone, streamed or kept offline.</dd>
+          </div>
+          <div>
+            <dt>Ebooks</dt>
+            <dd>EPUBs in your choice of reading fonts, in dark, light or E-ink.</dd>
+          </div>
+          <div>
+            <dt>Podcasts</dt>
+            <dd>Followed straight from their feeds, with no account, in the same Up next as your books.</dd>
+          </div>
+        </dl>
       </section>
 
       <!-- The path: what Lumae Books does -->
@@ -192,35 +235,48 @@
                 <span class="p-stop-lead">Every move is written on the phone the moment it happens, before any server hears of it. Lumae Books then saves your place to your server and reads it back to be sure.</span>
               </summary>
               <div class="p-open">
-                <figure class="p-vis p-history">
-                  <div class="p-morning">
-                    <p class="p-morning-title">Fell asleep around 11:04 PM?</p>
-                    <p class="p-morning-body">
-                      A shake, in Chapter 14 at 18:22. It played 30 min more, into Chapter 15, until the sleep timer ended.
-                    </p>
-                    <p class="p-morning-actions"><span class="p-fake-btn">Go back to 11:04 PM</span><span>Hear this place</span></p>
-                  </div>
-                  <p class="p-history-day">Last night</p>
-                  <dl class="p-rows p-rows--pairs p-history-rows">
-                    <div>
-                      <dt>Sleep timer ended<span>Chapter 15, 4:51</span></dt>
-                      <dd>11:34 PM</dd>
-                    </div>
-                    <div>
-                      <dt>Shake · timer reset<span>Chapter 14, 18:22</span></dt>
-                      <dd>11:04 PM</dd>
-                    </div>
-                    <div>
-                      <dt>Sleep timer set<span>Chapter 14, 1:10</span></dt>
-                      <dd>10:47 PM</dd>
-                    </div>
-                    <div>
-                      <dt>Started listening<span>Chapter 14, 0:00</span></dt>
-                      <dd>10:46 PM</dd>
-                    </div>
-                  </dl>
-                  <figcaption>The morning after, and History, with a made-up evening.</figcaption>
-                </figure>
+                <div class="p-screens">
+                  <figure class="p-screen">
+                    <img
+                      class="only-dark"
+                      src="../assets/img/screens/books-history.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="History for Moby Dick: a Last night card asks Fell asleep around 10:32 PM? with a Go back to 10:32 PM button, above the rows Sleep timer ended, Sleep timer set and Started listening, each with its chapter and time."
+                    />
+                    <img
+                      class="only-light"
+                      src="../assets/img/screens/books-history-light.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="History for Moby Dick: a Last night card asks Fell asleep around 10:32 PM? with a Go back to 10:32 PM button, above the rows Sleep timer ended, Sleep timer set and Started listening, each with its chapter and time."
+                    />
+                  </figure>
+                  <figure class="p-screen">
+                    <img
+                      class="only-dark"
+                      src="../assets/img/screens/books-home.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Home in Lumae Books on a Sunday morning: Good morning, Moby Dick playing under Continue at 16%, Pride and Prejudice also open, and two podcast episodes in Up next."
+                    />
+                    <img
+                      class="only-light"
+                      src="../assets/img/screens/books-home-light.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Home in Lumae Books on a Sunday morning: Good morning, Moby Dick playing under Continue at 16%, Pride and Prejudice also open, and two podcast episodes in Up next."
+                    />
+                  </figure>
+                </div>
                 <dl class="p-rows">
                   <div>
                     <dt>History</dt>
@@ -254,6 +310,28 @@
                 <span class="p-stop-lead">Read aloud plays the audiobook inside the ebook and marks each sentence as it's spoken. Close the book and the place is kept for both.</span>
               </summary>
               <div class="p-open">
+                <div class="p-screens p-screens--one">
+                  <figure class="p-screen">
+                    <img
+                      class="only-dark"
+                      src="../assets/img/screens/books-reader.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="The ebook reader in Lumae Books with Frankenstein open at Letter I, 4% read, and the Contents, Search, Text and More tools."
+                    />
+                    <img
+                      class="only-light"
+                      src="../assets/img/screens/books-reader-light.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="The ebook reader in Lumae Books with Frankenstein open at Letter I, 4% read, and the Contents, Search, Text and More tools."
+                    />
+                  </figure>
+                </div>
                 <dl class="p-rows">
                   <div>
                     <dt>Read aloud</dt>
@@ -290,6 +368,28 @@
                 <span class="p-stop-lead">A sleep timer that fades out, after a set time or at the end of a chapter. Still awake? Shake the phone to put its time back.</span>
               </summary>
               <div class="p-open">
+                <div class="p-screens p-screens--one">
+                  <figure class="p-screen">
+                    <img
+                      class="only-dark"
+                      src="../assets/img/screens/books-sleep.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="The sleep timer over Now listening: End of chapter in 27 min, Custom from 5 to 240 min, and 10, 20, 30, 45 or 60 min, with 30 chosen and a Start · 30 min button."
+                    />
+                    <img
+                      class="only-light"
+                      src="../assets/img/screens/books-sleep-light.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="The sleep timer over Now listening: End of chapter in 27 min, Custom from 5 to 240 min, and 10, 20, 30, 45 or 60 min, with 30 chosen and a Start · 30 min button."
+                    />
+                  </figure>
+                </div>
                 <dl class="p-rows">
                   <div>
                     <dt>Shake to add time</dt>
@@ -316,6 +416,48 @@
                 <span class="p-stop-lead">Follow any show by its address, by name, or from another app's OPML file. New episodes arrive every few hours, even with the app closed.</span>
               </summary>
               <div class="p-open">
+                <div class="p-screens">
+                  <figure class="p-screen">
+                    <img
+                      class="only-dark"
+                      src="../assets/img/screens/books-podcasts.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Podcasts in Lumae Books: The night ferry from After Lights Out to resume with 13 min left, two episodes in Up next, a new episode of Low Water, and the shows After Lights Out and Margins."
+                    />
+                    <img
+                      class="only-light"
+                      src="../assets/img/screens/books-podcasts-light.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Podcasts in Lumae Books: The night ferry from After Lights Out to resume with 13 min left, two episodes in Up next, a new episode of Low Water, and the shows After Lights Out and Margins."
+                    />
+                  </figure>
+                  <figure class="p-screen">
+                    <img
+                      class="only-dark"
+                      src="../assets/img/screens/books-show.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="The page of the podcast After Lights Out: Resume · 13 min left, then its five episodes, newest first, from The night ferry to Rain on a greenhouse."
+                    />
+                    <img
+                      class="only-light"
+                      src="../assets/img/screens/books-show-light.webp"
+                      width="780"
+                      height="1688"
+                      loading="lazy"
+                      decoding="async"
+                      alt="The page of the podcast After Lights Out: Resume · 13 min left, then its five episodes, newest first, from The night ferry to Rain on a greenhouse."
+                    />
+                  </figure>
+                </div>
                 <dl class="p-rows">
                   <div>
                     <dt>Each show its own way</dt>
