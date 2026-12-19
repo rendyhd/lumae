@@ -12,6 +12,7 @@ nothing from other sites.
 | Lumae Radio | `docs/radio/index.html` |
 | Lumae Radio guide (install, Home Assistant, API) | `docs/radio/docs/index.html` |
 | Lumae Books (in testing; screens from the Android test build, `docs/assets/img/screens/books-*.webp`, with public-domain books and made-up podcasts; no share image yet) | `docs/books/index.html` |
+| Lumae Web (screens from the dev stack's made-up library in headless Edge at 1280×800, 2×, saved as 1920×1200 WebP, `docs/assets/img/screens/web-*.webp`; no share image yet) | `docs/web/index.html` |
 | What's new (changelog) | `docs/changelog/index.html` and `feed.xml`, built from `CHANGELOG.md` |
 | Privacy | `docs/privacy/index.html`, built from `PRIVACY.md` |
 | Lumae Books privacy | `docs/books/privacy/index.html`, built from `BOOKS-PRIVACY.md` |

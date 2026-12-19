@@ -541,6 +541,7 @@ const pages = [
   { file: 'radio/index.html', prefix: '../', current: 'radio' },
   { file: 'radio/docs/index.html', prefix: '../../', current: 'radio' },
   { file: 'books/index.html', prefix: '../', current: 'books' },
+  { file: 'web/index.html', prefix: '../', current: 'web' },
   { file: 'guide/index.html', prefix: '../', current: 'guide' },
   { file: 'guide/undertone/index.html', prefix: '../../', current: 'guide' },
   { file: 'download/index.html', prefix: '../', current: null },

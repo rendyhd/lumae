@@ -14,7 +14,7 @@ name: ${COMPOSE_PROJECT_NAME:-lumae-web}
 
 services:
   lumae-web:
-    image: ${LUMAE_WEB_IMAGE:-ghcr.io/rendyhd/lumae-web:0.1.0}
+    image: ${LUMAE_WEB_IMAGE:-ghcr.io/rendyhd/lumae-web:0.1.1}
     read_only: true
     tmpfs:
       - /tmp:size=64m,mode=1777

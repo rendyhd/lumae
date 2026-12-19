@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Lumae Web · Lumae in your browser</title>
+    <meta
+      name="description"
+      content="Lumae Web is Lumae in your browser: one Docker container beside your Navidrome or Jellyfin and AudioMuse-AI, with the same mixes, crossfades and vibes as the phone app."
+    />
+    <link rel="canonical" href="https://lumaemusic.app/web/" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0d0d0f" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f7f7f4" media="(prefers-color-scheme: light)" />
+    <link rel="icon" href="../assets/img/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../assets/img/brand/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="../assets/img/brand/apple-touch-icon.png" />
+    <link rel="manifest" href="../site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lumae" />
+    <meta property="og:title" content="Lumae Web · Lumae in your browser" />
+    <meta
+      property="og:description"
+      content="Run Lumae on your own server and open it in any browser at home: SmoothFade crossfades, the Album Shelf, Discover and Undertone, synced with your phones."
+    />
+    <meta property="og:url" content="https://lumaemusic.app/web/" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preload" href="../assets/fonts/geist-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/geist-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/css/site.css" />
+    <script>
+      (function () {
+        var d = document.documentElement;
+        d.className = d.className.replace('no-js', 'js');
+        try {
+          var t = localStorage.getItem('lumae-site-theme');
+          if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script>
+    <script src="../assets/js/site.js" defer></script>
+  </head>
+  <body class="page-web">
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" /></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- site-header:start -->
+    <header class="p-header">
+      <div class="wrap">
+        <a class="brand" href="../">
+          <img class="only-dark" src="../assets/img/brand/mark.svg" alt="" width="30" height="30" />
+          <img class="only-light" src="../assets/img/brand/mark-light.svg" alt="" width="30" height="30" />
+          <span>Lumae</span>
+        </a>
+        <nav class="p-nav" aria-label="Lumae">
+          <a href="../" data-nav="music">Music</a>
+          <a href="../radio/" data-nav="radio">Radio</a>
+          <a href="../books/" data-nav="books">Books</a>
+          <a href="../web/" data-nav="web" aria-current="page">Web</a>
+          <a href="../guide/" data-nav="guide">Guide</a>
+          <a href="../changelog/" data-nav="changelog">What’s new</a>
+        </nav>
+        <div class="p-header-actions">
+          <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+            <svg class="icon-moon" aria-hidden="true"><use href="#i-moon" /></svg>
+            <svg class="icon-sun" aria-hidden="true"><use href="#i-sun" /></svg>
+          </button>
+          <a class="p-cta" href="../download/">Get Lumae</a>
+        </div>
+      </div>
+    </header>
+    <!-- site-header:end -->
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="wrap p-hero" aria-labelledby="hero-title">
+        <h1 id="hero-title" class="p-title">Lumae, in your browser.</h1>
+        <div class="p-hero-row">
+          <p class="p-lead">
+            Lumae Web runs in one Docker container beside your Navidrome or Jellyfin and AudioMuse-AI. Open its address on a
+            computer and your library is there, with the same mixes, crossfades and vibes as on your phone.
+          </p>
+          <div class="p-actions">
+            <a class="p-link" href="#features">See what it does</a>
+            <a class="p-link" href="#run">Run it</a>
+          </div>
+        </div>
+        <p class="p-needs">
+          Lumae Web is new: 0.1 is its first release. You run it yourself on your own server, and it needs the same servers as Lumae
+          Music. <a href="#need">What you need</a>
+        </p>
+      </section>
+
+      <figure class="wrap p-hero-shot">
+        <div class="p-window">
+          <img
+            class="only-dark"
+            src="../assets/img/screens/web-home.webp"
+            width="1920"
+            height="1200"
+            decoding="async"
+            alt="Home in Lumae Web: Good evening, The Pulse with 15 tracks of jazz and indie textures, mellow for your evening, Quick Vibe, Undertone's Deep sleep and Recently played, with Lagos Rain by Rafa Okonkwo in the player bar."
+          />
+          <img
+            class="only-light"
+            src="../assets/img/screens/web-home-light.webp"
+            width="1920"
+            height="1200"
+            decoding="async"
+            alt="Home in Lumae Web: Good evening, The Pulse with 15 tracks of jazz and indie textures, mellow for your evening, Quick Vibe, Undertone's Deep sleep and Recently played, with Lagos Rain by Rafa Okonkwo in the player bar."
+          />
+        </div>
+        <figcaption class="p-note">Screens show Lumae Web with a made-up library.</figcaption>
+      </figure>
+
+      <!-- What it is -->
+      <section class="wrap p-sec p-sec--lead" id="how" aria-labelledby="how-title">
+        <div class="p-split">
+          <div>
+            <h2 id="how-title" class="p-big">The same Lumae, on a bigger screen.</h2>
+            <p class="p-sub">
+              Lumae Web runs Lumae's own code on your server. It picks the same songs, plans the same fades and reads your
+              library the same way as the app on your phone. Your browser shows the pages and plays the sound.
+            </p>
+          </div>
+          <dl class="p-rows">
+            <div>
+              <dt>A second device</dt>
+              <dd>
+                Saved vibes, your taste and collections sync with your phones through Lumae Analysis. Ratings and plays go to
+                your music server.
+              </dd>
+            </div>
+            <div>
+              <dt>Any computer at home</dt>
+              <dd>Open the address in Chrome, Edge or Firefox. Play here moves the music to the browser you're in.</dd>
+            </div>
+            <div>
+              <dt>The keyboard</dt>
+              <dd>Space plays and pauses, the arrow keys seek, Ctrl K searches, and ? shows the rest.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- The path: what Lumae Web does -->
+      <section class="wrap" id="features" aria-labelledby="features-title">
+        <h2 id="features-title" class="visually-hidden">What Lumae Web does</h2>
+        <div class="p-rail">
+          <div class="p-stop p-stop--now" id="sound">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 35 60 30 57 55 C54 78 36 70 36 100" /></svg>
+            <details open>
+              <summary>
+                <h3 class="p-stop-title">Songs that flow into each other.</h3>
+                <span class="p-stop-lead">SmoothFade plans every crossfade from how each song starts and ends, and the browser plays it. The queue shows the journey, and you can steer it as it plays.</span>
+              </summary>
+              <div class="p-open">
+                <div class="p-windows">
+                  <div class="p-window">
+                    <img
+                      class="only-dark"
+                      src="../assets/img/screens/web-nowplaying.webp"
+                      width="1920"
+                      height="1200"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Now playing in Lumae Web: Lagos Rain by Rafa Okonkwo, from Sundial, rated four stars, with the Lyrics, Sonic DNA and Queue tabs."
+                    />
+                    <img
+                      class="only-light"
+                      src="../assets/img/screens/web-nowplaying-light.webp"
+                      width="1920"
+                      height="1200"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Now playing in Lumae Web: Lagos Rain by Rafa Okonkwo, from Sundial, rated four stars, with the Lyrics, Sonic DNA and Queue tabs."
+                    />
+                  </div>
+                  <div class="p-window">
+                    <img
+                      class="only-dark"
+                      src="../assets/img/screens/web-queue.webp"
+                      width="1920"
+                      height="1200"
+                      loading="lazy"
+                      decoding="async"
+                      alt="The journey: the queue drawn as a curve, the Steer buttons Brighter, Darker, Calmer and Intense, Find more music, Keep going when it ends, and Lagos Rain playing with Gasoline Halo next."
+                    />
+                    <img
+                      class="only-light"
+                      src="../assets/img/screens/web-queue-light.webp"
+                      width="1920"
+                      height="1200"
+                      loading="lazy"
+                      decoding="async"
+                      alt="The journey: the queue drawn as a curve, the Steer buttons Brighter, Darker, Calmer and Intense, Find more music, Keep going when it ends, and Lagos Rain playing with Gasoline Halo next."
+                    />
+                  </div>
+                </div>
+                <dl class="p-rows">
+                  <div>
+                    <dt>SmoothFade</dt>
+                    <dd>Crossfades planned as on the phone, with Ease loud starts and Party mode.</dd>
+                  </div>
+                  <div>
+                    <dt>Volume</dt>
+                    <dd>Volume normalization at Quiet, Normal or Loud, and a Parametric EQ with presets of your own.</dd>
+                  </div>
+                  <div>
+                    <dt>Keep playing</dt>
+                    <dd>When the queue runs low, Lumae adds songs that fit where it's going.</dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop" id="library">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 30 14 35 16 55 C18 76 36 72 36 100" /></svg>
+            <details>
+              <summary>
+                <h3 class="p-stop-title">Your albums, on a shelf.</h3>
+                <span class="p-stop-lead">The Album Shelf keeps the albums you come back to, covers large. Your playlists, collections and ratings are all there.</span>
+              </summary>
+              <div class="p-open">
+                <div class="p-window">
+                  <img
+                    class="only-dark"
+                    src="../assets/img/screens/web-shelf.webp"
+                    width="1920"
+                    height="1200"
+                    loading="lazy"
+                    decoding="async"
+                    alt="The Album Shelf in Lumae Web: Low Tide Lanterns by Mara Vellen, folk from 2021, 9 tracks in 15 minutes, with the next albums fanned out behind it, the first of 14."
+                  />
+                  <img
+                    class="only-light"
+                    src="../assets/img/screens/web-shelf-light.webp"
+                    width="1920"
+                    height="1200"
+                    loading="lazy"
+                    decoding="async"
+                    alt="The Album Shelf in Lumae Web: Low Tide Lanterns by Mara Vellen, folk from 2021, 9 tracks in 15 minutes, with the next albums fanned out behind it, the first of 14."
+                  />
+                </div>
+                <dl class="p-rows">
+                  <div>
+                    <dt>Shelves</dt>
+                    <dd>The Album Shelf and the Artist Shelf, the same as on your phone.</dd>
+                  </div>
+                  <div>
+                    <dt>Lists</dt>
+                    <dd>Playlists on your music server, collections, and smart playlists that refresh by their rules.</dd>
+                  </div>
+                  <div>
+                    <dt>Search</dt>
+                    <dd>Tracks, albums, artists, collections and vibes, and songs by a line you remember.</dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop" id="discover">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 45 52 30 54 52 C56 74 36 60 36 100" /></svg>
+            <details>
+              <summary>
+                <h3 class="p-stop-title">Find the next thing.</h3>
+                <span class="p-stop-lead">Discover and Vibe, as on the phone: tell the AI what you want to hear, wander out from a track, or build a vibe from a few songs.</span>
+              </summary>
+              <div class="p-open">
+                <div class="p-window">
+                  <img
+                    class="only-dark"
+                    src="../assets/img/screens/web-discover.webp"
+                    width="1920"
+                    height="1200"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Discover in Lumae Web: Discuss with AI, Tell me what you want to hear, and the tools Wander, Sonic Bridge, Memory Lane, Rabbit Hole, Journeys and Search the words."
+                  />
+                  <img
+                    class="only-light"
+                    src="../assets/img/screens/web-discover-light.webp"
+                    width="1920"
+                    height="1200"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Discover in Lumae Web: Discuss with AI, Tell me what you want to hear, and the tools Wander, Sonic Bridge, Memory Lane, Rabbit Hole, Journeys and Search the words."
+                  />
+                </div>
+                <dl class="p-rows">
+                  <div>
+                    <dt>Discuss with AI</dt>
+                    <dd>Describe a mood, a moment or a song. It needs an AI service of your own, cloud or self-hosted.</dd>
+                  </div>
+                  <div>
+                    <dt>Discover</dt>
+                    <dd>Wander, Sonic Bridge, Memory Lane, Rabbit Hole, Journeys and the AI DJ.</dd>
+                  </div>
+                  <div>
+                    <dt>Vibe</dt>
+                    <dd>Mood Compass, Palette Builder, DNA Vibe and Sonic Fingerprint.</dd>
+                  </div>
+                  <div>
+                    <dt>And more</dt>
+                    <dd>The Drift Player, the Obsession Loop, and Stealth for listening off the record.</dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop" id="undertone">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 32 10 28 13 50 C16 75 36 68 36 100" /></svg>
+            <details>
+              <summary>
+                <h3 class="p-stop-title">Undertone, at your desk.</h3>
+                <span class="p-stop-lead">Music for focus, study and sleep, in sessions of its own, off the record. Presets sync with your phones.</span>
+              </summary>
+              <div class="p-open">
+                <div class="p-window">
+                  <img
+                    class="only-dark"
+                    src="../assets/img/screens/web-undertone.webp"
+                    width="1920"
+                    height="1200"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Undertone in Lumae Web: This evening's Deep sleep, the categories Work and Sleep, and the preset Deep sleep: Saffron Road by Amira Haddad, Sleep, 20 minutes, then stops."
+                  />
+                  <img
+                    class="only-light"
+                    src="../assets/img/screens/web-undertone-light.webp"
+                    width="1920"
+                    height="1200"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Undertone in Lumae Web: This evening's Deep sleep, the categories Work and Sleep, and the preset Deep sleep: Saffron Road by Amira Haddad, Sleep, 20 minutes, then stops."
+                  />
+                </div>
+                <dl class="p-rows">
+                  <div>
+                    <dt>Presets in categories</dt>
+                    <dd>Pick an album, folder or track and it plays on repeat.</dd>
+                  </div>
+                  <div>
+                    <dt>Timer</dt>
+                    <dd>Fades out or finishes the track when the time is up. Alarms ring on the phone.</dd>
+                  </div>
+                  <div>
+                    <dt>Its own library</dt>
+                    <dd>A library on your music server, or another Navidrome or Jellyfin server.</dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop" id="speakers">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 38 62 36 59 58 C56 80 36 74 36 100" /></svg>
+            <details>
+              <summary>
+                <h3 class="p-stop-title">Your speakers, from the server.</h3>
+                <span class="p-stop-lead">Lumae Web plays to speakers on your home network straight from the container. Your music server's sign-in never leaves it.</span>
+              </summary>
+              <div class="p-open">
+                <dl class="p-rows">
+                  <div>
+                    <dt>Speakers</dt>
+                    <dd>UPnP and DLNA renderers, Sonos, and Marantz and Denon with HEOS. Chromecast isn't supported yet.</dd>
+                  </div>
+                  <div>
+                    <dt>Found or added</dt>
+                    <dd>On Linux with host networking, Find speakers finds them. Anywhere else, add a speaker by its address.</dd>
+                  </div>
+                  <div>
+                    <dt>Lumae Radio</dt>
+                    <dd>Add your <a href="../radio/">Lumae Radio</a> by its address and run it from Lumae Web as you would from the phone.</dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop" id="private">
+            <svg class="p-curve" aria-hidden="true" viewBox="0 0 72 100" preserveAspectRatio="none"><path d="M36 0 C36 40 22 40 22 62 C22 82 36 78 36 100" /></svg>
+            <details>
+              <summary>
+                <h3 class="p-stop-title">Yours, behind your own door.</h3>
+                <span class="p-stop-lead">No account with Lumae, no analytics, no license check. Lumae Web talks only to the servers you enter.</span>
+              </summary>
+              <div class="p-open">
+                <dl class="p-rows">
+                  <div>
+                    <dt>Signing in</dt>
+                    <dd>
+                      Your password, a passkey or two-factor authentication. Or let your reverse proxy sign you in, with Authelia,
+                      Authentik or Cloudflare Access.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Sign-ins sealed</dt>
+                    <dd>Your music server, AudioMuse-AI and AI sign-ins are sealed with a key only your server holds.</dd>
+                  </div>
+                  <div>
+                    <dt>A locked-down container</dt>
+                    <dd>A read-only file system, no Linux capabilities, and one folder for everything it keeps.</dd>
+                  </div>
+                  <div>
+                    <dt>Upgrades</dt>
+                    <dd>Before a new version opens your library, Lumae Web copies its databases, and keeps the last two copies.</dd>
+                  </div>
+                </dl>
+              </div>
+            </details>
+          </div>
+
+          <div class="p-stop p-stop--end">
+            <img class="p-mark only-dark" src="../assets/img/brand/mark.svg" alt="" width="48" height="48" loading="lazy" />
+            <img class="p-mark only-light" src="../assets/img/brand/mark-light.svg" alt="" width="48" height="48" loading="lazy" />
+            <h3 class="p-stop-title">Made the way Lumae Music is.</h3>
+            <p class="p-stop-lead p-text">
+              Your own server, your own library, covers large and never badged, and nothing in between.
+              <a href="../">See Lumae Music</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- What you need -->
+      <section class="wrap p-sec" id="need" aria-labelledby="need-title">
+        <h2 id="need-title" class="p-mid">What you need</h2>
+        <dl class="p-cols">
+          <div>
+            <dt>A server with Docker</dt>
+            <dd>
+              Any Linux machine or NAS that runs <strong>Docker</strong> with Compose, on <strong>amd64 or arm64</strong>, with
+              1 GB of memory to spare. A reverse proxy in front of it for HTTPS, such as Traefik, Caddy or nginx.
+            </dd>
+          </div>
+          <div>
+            <dt>Your music</dt>
+            <dd>
+              <strong>Navidrome</strong>, or <strong>Jellyfin 12.0</strong> or newer, and <strong>AudioMuse-AI</strong> with
+              the latest <strong>Lumae Analysis</strong> from its catalog: the same as <a href="../#need">Lumae Music</a>.
+            </dd>
+          </div>
+          <div>
+            <dt>A browser</dt>
+            <dd>
+              A current <strong>Chrome</strong>, <strong>Edge</strong> or <strong>Firefox</strong> on a computer. Safari hasn't
+              been checked yet.
+            </dd>
+          </div>
+          <div>
+            <dt>Optional</dt>
+            <dd>Your own AI service, cloud or self-hosted; Koito for your listening history; speakers on your home network.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- Run it -->
+      <section class="wrap p-sec" id="run" aria-labelledby="run-title">
+        <h2 id="run-title" class="p-mid">Run it in three steps.</h2>
+        <ol class="p-steps" role="list">
+          <li>
+            <h3>Get the compose file</h3>
+            <p>
+              Download <code>compose.yaml</code> and <code>.env.example</code> from the
+              <a href="https://github.com/rendyhd/lumae/tree/main/lumae-web">lumae-web folder</a>. Copy
+              <code>.env.example</code> to <code>.env</code> and set the address you'll open and your reverse proxy's.
+            </p>
+          </li>
+          <li>
+            <h3>Make a key and start</h3>
+            <p>The key seals your sign-ins. Keep a copy apart from your backups.</p>
+          </li>
+          <li>
+            <h3>Claim it</h3>
+            <p>
+              The log shows a setup code. Open your address, enter the code and choose a password, then connect AudioMuse-AI and
+              your music server and wait for the first sync.
+            </p>
+          </li>
+        </ol>
+        <div class="p-cmd">
+          <pre class="cmd" aria-label="The commands for steps two and three"><code>mkdir -p secrets &amp;&amp; openssl rand -hex 32 &gt; secrets/lumae_web_key
+sudo chown 10001 secrets/lumae_web_key &amp;&amp; sudo chmod 400 secrets/lumae_web_key
+docker compose up -d
+docker compose logs lumae-web    # the setupCode for the first sign-in</code></pre>
+        </div>
+        <!-- The release card: version and date change with every Lumae Web release (webplayer/docs/PUBLISHING.md). -->
+        <div class="p-release">
+          <p><strong>Lumae Web 0.1.1</strong> December 18, 2026, a Docker image for amd64 and arm64</p>
+          <p class="p-actions">
+            <a class="p-btn" href="https://github.com/rendyhd/lumae/tree/main/lumae-web">Compose file</a>
+            <a class="p-link" href="https://github.com/rendyhd/lumae/issues">Report an issue</a>
+          </p>
+        </div>
+        <p class="p-note">
+          Everything Lumae Web keeps is in one Docker volume: your library, history and settings. Back it up, and never delete
+          it to fix a problem.
+        </p>
+      </section>
+
+      <!-- Questions -->
+      <section class="wrap p-sec" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title" class="p-mid">Good to know</h2>
+        <div class="p-faq">
+          <details>
+            <summary>Do I still need the app on my phone?</summary>
+            <div>
+              <p>
+                No, but they go well together. Lumae Web is a second device: vibes and collections sync through Lumae
+                Analysis, and ratings and plays reach your music server from both.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>Can I use it away from home?</summary>
+            <div>
+              <p>
+                Yes, if your reverse proxy makes it reachable over HTTPS. Or keep it on your home network only; it works the
+                same.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>Does it work in my phone's browser?</summary>
+            <div>
+              <p class="p-text">
+                It's made for a computer's browser. On your phone, <a href="../download/">Lumae Music</a> is the app, with
+                offline music, the car and widgets.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>Can I keep music offline in Lumae Web?</summary>
+            <div>
+              <p>No. Lumae Web streams from your music server. Keep offline is on the phone.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What if I forget my password?</summary>
+            <div>
+              <p>
+                Set a new one on the server, in the folder with <code>compose.yaml</code>. It signs out every browser:
+              </p>
+              <div class="p-cmd">
+                <pre class="cmd"><code>docker compose exec -T lumae-web node server/loader.cjs front --reset-password &lt;&lt;&lt; 'your new password'</code></pre>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Closing call -->
+      <section class="wrap p-end" aria-labelledby="cta-title">
+        <div class="p-split">
+          <div>
+            <h2 id="cta-title" class="p-big">And on your phone.</h2>
+            <p class="p-sub">
+              Lumae Music is free on iPhone and Android, with offline music, Android Auto and CarPlay.
+            </p>
+          </div>
+          <div class="p-actions">
+            <a class="p-btn" href="../download/">Get Lumae Music</a>
+            <a class="p-link" href="../">Discover Lumae Music</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- site-footer:start -->
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="../">
+              <img class="only-dark" src="../assets/img/brand/mark.svg" alt="" width="30" height="30" />
+              <img class="only-light" src="../assets/img/brand/mark-light.svg" alt="" width="30" height="30" />
+              <span>Lumae</span>
+            </a>
+            <p class="footer-tag">For people who listen. A music player for the library you already own.</p>
+          </div>
+          <nav aria-labelledby="footer-music">
+            <h2 id="footer-music">Lumae Music</h2>
+            <ul role="list">
+              <li><a href="../#features">Features</a></li>
+              <li><a href="../#library">Album Shelf</a></li>
+              <li><a href="../#need">What you need</a></li>
+              <li><a href="../#setup">Set up</a></li>
+              <li><a href="../guide/">Guide</a></li>
+              <li><a href="../changelog/">What’s new</a></li>
+              <li><a href="../download/">Get Lumae</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-radio">
+            <h2 id="footer-radio">Lumae Radio</h2>
+            <ul role="list">
+              <li><a href="../radio/">Overview</a></li>
+              <li><a href="../radio/docs/#install">Install guide</a></li>
+              <li><a href="../radio/docs/#home-assistant">Home Assistant</a></li>
+              <li><a href="../radio/docs/#api">API</a></li>
+              <li><a href="../changelog/#lumae-radio">What’s new</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-books">
+            <h2 id="footer-books">Lumae Books</h2>
+            <ul role="list">
+              <li><a href="../books/">Overview</a></li>
+              <li><a href="../books/#listen-read">Listen and read</a></li>
+              <li><a href="../books/#need">What you need</a></li>
+              <li><a href="../books/#status">When it’s out</a></li>
+              <li><a href="../books/privacy/">Privacy</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-web">
+            <h2 id="footer-web">Lumae Web</h2>
+            <ul role="list">
+              <li><a href="../web/">Overview</a></li>
+              <li><a href="../web/#need">What you need</a></li>
+              <li><a href="../web/#run">Run it</a></li>
+              <li><a href="https://github.com/rendyhd/lumae/tree/main/lumae-web">Compose file</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-about">
+            <h2 id="footer-about">About</h2>
+            <ul role="list">
+              <li><a href="../privacy/">Privacy</a></li>
+              <li><a href="https://github.com/rendyhd/lumae">GitHub</a></li>
+              <li><a href="https://github.com/rendyhd/lumae/issues">Report an issue</a></li>
+              <li><a href="mailto:apps@rendyjansen.com">Email</a></li>
+              <li><a href="https://ko-fi.com/rendyhd">Support on Ko-fi</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer-note">
+          <span>
+            Lumae is an independent project, not affiliated with AudioMuse-AI, Navidrome, Jellyfin, Audiobookshelf or
+            Grimmory.
+          </span>
+          <span>lumaemusic.app</span>
+        </div>
+      </div>
+    </footer>
+    <!-- site-footer:end -->
+  </body>
+</html>

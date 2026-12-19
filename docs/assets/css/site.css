@@ -706,7 +706,7 @@ li {
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr repeat(4, 1fr);
+  grid-template-columns: 1.4fr repeat(5, 1fr);
   gap: 32px;
 }
 .footer-grid h2 {
@@ -1563,6 +1563,15 @@ figure {
     order: 3;
     flex-basis: 100%;
     gap: 0 clamp(12px, 3.5vw, 22px);
+  }
+}
+/* Six links on one line down to a 360-wide phone. */
+@media (max-width: 440px) {
+  .p-nav {
+    gap: 0 clamp(8px, 2.6vw, 12px);
+  }
+  .p-nav a {
+    font-size: 0.9375rem;
   }
 }
 
@@ -2535,4 +2544,72 @@ figure {
   font-weight: 400;
   font-size: 11px;
   fill: var(--text-2);
+}
+
+/* ---------- Path: Lumae Web ---------- */
+
+/* A browser window's screen: the phone's thin bezel, a computer's corners. */
+.p-window {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(3px, 0.5vw, 6px);
+  border-radius: clamp(10px, 1.4vw, 16px);
+  background: var(--bezel);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--text) 14%, transparent);
+}
+.p-window img {
+  width: 100%;
+  height: auto;
+  border-radius: clamp(7px, 1vw, 11px);
+}
+.p-hero-shot {
+  margin-top: clamp(40px, 5vw, 64px);
+}
+/* A section right before the rail keeps the rail's first stop clear of it, as .p-shelf does. */
+.p-sec--lead {
+  padding-bottom: clamp(80px, 10vw, 136px);
+}
+.p-hero-shot .p-window {
+  max-width: 1120px;
+}
+.p-open > .p-window,
+.p-windows {
+  flex: 1 1 100%;
+}
+.p-windows {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 24px);
+}
+@media (max-width: 760px) {
+  .p-windows {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.p-cmd {
+  max-width: 980px;
+  margin-top: 36px;
+}
+.p-faq .p-cmd {
+  margin-top: 12px;
+}
+.p-cmd .cmd {
+  margin: 0;
+  padding: 16px 18px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  overflow-x: auto;
+}
+.p-cmd .cmd-wrap .cmd {
+  padding-top: 44px;
+}
+.p-cmd .cmd code {
+  display: block;
+  padding: 0;
+  background: none;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  white-space: pre;
+  overflow-wrap: normal;
 }
