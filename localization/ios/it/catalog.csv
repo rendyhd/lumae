@@ -1,0 +1,372 @@
+key,en,it,context,section,source
+common.home,Home,Home,Tab bar label,common,screenshot
+common.discover,Discover,Scopri,Tab bar label,common,screenshot
+common.vibe,Vibe,Vibe,"Tab bar label (brand feature name,  kept in English)",common,screenshot
+common.library,Library,Libreria,Tab bar label,common,screenshot+guide
+common.search,Search,Cerca,Search button/field,common,screenshot
+common.settings,Settings,Impostazioni,Settings screen title,common,guide
+common.play,Play,Riproduci,Play button,common,guide
+common.pause,Pause,Pausa,Pause button,common,guide
+common.next,Next,Successiva,Next track,common,screenshot
+common.previous,Previous,Precedente,Previous track,common,bundle
+common.cancel,Cancel,Annulla,Cancel button,common,bundle
+common.save,Save,Salva,Save button,common,bundle
+common.done,Done,Fatto,Done button,common,bundle
+common.delete,Delete,Elimina,Delete button,common,bundle
+common.remove,Remove,Rimuovi,Remove item,common,bundle
+common.add,Add,Aggiungi,Add item,common,screenshot
+common.edit,Edit,Modifica,Edit button,common,screenshot
+common.undo,Undo,Annulla,Undo action,common,guide
+common.retry,Retry,Riprova,Retry button,common,bundle
+common.continue,Continue,Continua,Continue button,common,guide
+common.back,Back,Indietro,Back button,common,bundle
+common.close,Close,Chiudi,Close button,common,bundle
+common.share,Share,Condividi,Share button,common,bundle
+common.import,Import,Importa,Import action,common,guide
+common.export,Export,Esporta,Export action,common,guide
+common.download,Download,Scarica,Download action,common,guide
+common.downloading,Downloading,Download in corso,Download progress,common,bundle
+common.downloaded,Downloaded,Scaricato,Downloaded state,common,bundle
+common.favorites,Favorites,Preferiti,Favorites section,common,screenshot
+common.albums,Albums,Album,Albums list,common,web-screenshot
+common.artists,Artists,Artisti,Artists list,common,guide
+common.tracks,Tracks,Brani,Tracks list,common,screenshot
+common.playlists,Playlists,Playlist,Playlists label (loanword in Italian),common,guide
+common.collections,Collections,Collezioni,Collections list,common,guide
+common.ratings,Ratings,Valutazioni,Star ratings list,common,web-screenshot
+common.queue,Queue,Coda,Playback queue,common,screenshot
+common.lyrics,Lyrics,Testo,Now Playing lyrics tab,common,web-screenshot
+common.shuffle,Shuffle,Riproduci in ordine casuale,Shuffle button,common,guide
+common.repeat,Repeat,Ripeti,Repeat button,common,bundle
+common.try_again,Try again,Riprova,Try again button,common,bundle
+common.not_now,Not now,Non ora,Dismiss action,common,bundle
+common.see_all,See all,Vedi tutto,See-all link,common,bundle
+common.loading,Loading…,Caricamento…,Loading indicator,common,bundle
+common.skip,Skip,Salta,Skip button,common,screenshot
+common.customize,Customize,Personalizza,Customize button,common,screenshot
+common.sort,Sort,Ordina,Sort menu,common,bundle
+common.filter,Filter,Filtra,Filter menu,common,bundle
+common.view,View,Vedi,View label,common,screenshot
+common.tools,Tools,Strumenti,Tools section heading,common,screenshot
+common.offline,Offline,Offline,Offline state (loanword in Italian),common,guide
+home.good_morning,Good morning,Buongiorno,Greeting by time of day,home,screenshot
+home.good_afternoon,Good afternoon,Buon pomeriggio,Greeting by time of day,home,bundle
+home.good_evening,Good evening,Buonasera,Greeting by time of day,home,screenshot
+home.the_pulse,The Pulse,The Pulse,Brand feature name kept in English,home,README
+home.skip,Skip,Salta,Skip a Pulse pick,home,screenshot
+home.quick_vibe,Quick Vibe,Quick Vibe,Brand feature name kept in English,home,screenshot
+home.instant_play,Instant Play,Instant Play,Brand feature name kept in English,home,README
+home.comfort_mixes,Comfort mixes,Mix confortevoli,Comfort mixes row,home,README
+home.suggested_vibes,Suggested vibes,Vibe suggerite,Suggested vibes row,home,README
+home.shift_the_vibe,SHIFT THE VIBE,CAMBIA LA VIBE,Shift the Pulse heading (uppercase),home,screenshot
+home.calm,Calm,Calmo,Pulse shift option,home,screenshot
+home.mellow,Mellow,Morbido,Pulse shift option,home,screenshot
+home.active,Active,Attivo,Pulse shift option,home,screenshot
+home.high,High,Alto,Pulse shift option,home,screenshot
+home.picks_the_next_stretch_of_musi,Picks the next stretch of music. The track playing now keeps going.,Sceglie il prossimo tratto di musica. Il brano in riproduzione continua.,Shift the vibe explanation,home,screenshot
+home.search_tracks_albums_artists_p,"Search tracks, albums, artists, playlists…","Cerca brani, album, artisti, playlist…",Search field placeholder,home,screenshot
+home.your_twelve_favorites_one_tap,Your twelve favorites one tap away,I tuoi dodici preferiti a un tocco,Instant Play subtitle,home,README
+home.nothing_here_yet_customize_add,"Nothing here yet. Customize adds the albums, playlists and vibes you start most.","Ancora niente qui. Con «Personalizza» aggiungi gli album,  le playlist e le vibe che avvii più spesso.",Instant Play empty state,home,web-screenshot
+home.star_a_saved_vibe_to_keep_it_h,Star a saved vibe to keep it here.,Metti una stellina a una vibe salvata per tenerla qui.,Favorites empty state,home,web-screenshot
+home.recently_played,Recently played,Ascoltati di recente,Recently played row,home,web-screenshot
+home.library_up_to_date,Library up to date,Libreria aggiornata,Sync status line,home,web-screenshot
+home.welcome_back,Welcome back,Bentornato,Home greeting variant,home,bundle
+home.rediscover_the_music_you_alrea,Rediscover the music you already own,Riscopri la musica che hai già,App tagline,home,README
+discover.find_the_next_thing,FIND THE NEXT THING,TROVA LA PROSSIMA COSA,Discover section kicker (uppercase),discover,screenshot
+discover.discover,Discover.,Scopri.,Discover screen title,discover,screenshot
+discover.discuss_with_ai,DISCUSS WITH AI,PARLA CON L'AI,Discuss with AI heading (uppercase),discover,screenshot
+discover.tell_me_what_you_want_to_hear,Tell me what you want to hear…,Dimmi cosa vuoi ascoltare…,AI chat placeholder,discover,web-screenshot
+discover.tell_me_what_you_want_to_hear_2,Tell me what you want to hear,Dimmi cosa vuoi ascoltare,AI chat label,discover,screenshot
+discover.describe_a_mood_a_moment_or_a,"Describe a mood, a moment or a song, and Lumae finds what fits.","Descrivi un'atmosfera,  un momento o un brano e Lumae trova ciò che si adatta.",Discuss with AI explanation,discover,web-screenshot
+discover.keep_the_conversation_going,Keep the conversation going…,Continua la conversazione…,AI chat continuation placeholder,discover,screenshot
+discover.want_list,Want List,Lista dei desideri,Want List tool,discover,screenshot
+discover.wander,Wander,Esplora,Wander tool (walks outward from a track; kept short),discover,screenshot
+discover.walk_outward_from_any_track,Walk outward from any track,Allontanati a passi da qualsiasi brano,Wander subtitle,discover,screenshot
+discover.sonic_bridge,Sonic Bridge,Ponte Sonico,Sonic Bridge tool,discover,screenshot
+discover.get_from_one_track_to_another,Get from one track to another,Passa da un brano all'altro,Sonic Bridge subtitle,discover,screenshot
+discover.memory_lane,Memory Lane,Memory Lane,Nostalgia-playlist tool (brand name kept),discover,screenshot
+discover.rediscover_your_forgotten_obse,Rediscover your forgotten obsessions,Riscopri le tue ossessioni dimenticate,Memory Lane subtitle,discover,screenshot
+discover.rabbit_hole,Rabbit Hole,Rabbit Hole,Playlist builder tool (brand name kept),discover,screenshot
+discover.build_a_playlist_one_song_at_a,Build a playlist one song at a time,Costruisci una playlist un brano alla volta,Rabbit Hole subtitle,discover,screenshot
+discover.journeys,Journeys,Viaggi,Listening journeys tool,discover,web-screenshot
+discover.keep_your_place_across_days,Keep your place across days,Mantieni il filo tra un giorno e l'altro,Journeys subtitle,discover,web-screenshot
+discover.search_by_recording,Search by Recording,Cerca per registrazione,Find a song playing nearby,discover,README
+discover.search_the_words,Search the words,Cerca nelle parole,Find a song by a remembered line,discover,web-screenshot
+discover.find_a_song_by_a_line_you_reme,Find a song by a line you remember,Trova un brano da un verso che ricordi,Search the words subtitle,discover,web-screenshot
+discover.ai_dj,AI DJ,AI DJ,AI DJ tool (kept),discover,README
+discover.deep_listen,Deep Listen,Ascolto profondo,Deep listen tool,discover,bundle
+vibe.build_feel,Build & feel.,Crea e senti.,Vibe screen title,vibe,screenshot
+vibe.favorites,Favorites,Preferiti,Saved/favorite vibes heading,vibe,screenshot
+vibe.mood_compass,Mood Compass,Mood Compass,Brand tool name kept,vibe,screenshot
+vibe.describe_a_vibe_in_words,Describe a vibe in words,Descrivi una vibe a parole,Mood Compass subtitle,vibe,screenshot
+vibe.palette_builder,Palette Builder,Palette Builder,Brand tool name kept,vibe,screenshot
+vibe.mix_up_to_10_tracks_albums_pla,"Mix up to 10 tracks, albums & playlists","Mescola fino a 10 brani, album e playlist",Palette Builder subtitle,vibe,screenshot
+vibe.dna_vibe,DNA Vibe,DNA Vibe,Brand tool name kept,vibe,screenshot
+vibe.shape_a_vibe_by_sonic_dna,Shape a vibe by Sonic DNA,Crea una vibe con la Sonic DNA,DNA Vibe subtitle,vibe,screenshot
+vibe.sonic_fingerprint,Sonic Fingerprint,Sonic Fingerprint,Brand tool name kept,vibe,screenshot
+vibe.the_shape_of_your_last_90_days,The shape of your last 90 days,La forma dei tuoi ultimi 90 giorni,Sonic Fingerprint subtitle,vibe,screenshot
+vibe.vibe_alchemy,Vibe Alchemy,Vibe Alchemy,Brand tool name kept,vibe,screenshot
+vibe.saved_vibes,Saved Vibes,Vibe salvate,Saved vibes screen,vibe,screenshot
+vibe.import,Import,Importa,Import button on Saved Vibes,vibe,screenshot
+vibe.describe_the_vibe,Describe the vibe.,Descrivi la vibe.,Mood Compass screen title,vibe,screenshot
+vibe.a_rock_workout_or_melancholy_j,"a rock workout, or melancholy jazz…","un allenamento rock, o jazz malinconico…",Mood Compass placeholder,vibe,screenshot
+vibe.try,TRY:,PROVA:,Example prompts label,vibe,screenshot
+vibe.rock_workout,rock workout,allenamento rock,Example prompt,vibe,screenshot
+vibe.melancholy_jazz,melancholy jazz,jazz malinconico,Example prompt,vibe,screenshot
+vibe.deep_focus,deep focus,concentrazione profonda,Example prompt,vibe,screenshot
+vibe.long_drive,long drive,lungo viaggio,Example prompt,vibe,screenshot
+vibe.meaning,Meaning,Significato,Meaning match toggle,vibe,screenshot
+vibe.also_match_what_the_words_are,"Also match what the words are about, picked out by your AI","Abbina anche ciò di cui parlano le parole, scelto dalla tua AI",Meaning toggle explanation,vibe,screenshot
+vibe.save_as_vibe,Save as vibe,Salva come vibe,Save vibe button,vibe,screenshot
+vibe.play_queue,Play queue,Riproduci la coda,Play queue button,vibe,screenshot
+vibe.compass,COMPASS,BUSSOLA,Saved vibe kind label (from Mood Compass),vibe,screenshot
+vibe.palette,PALETTE,PALETTE,Saved vibe kind label,vibe,screenshot
+vibe.dna,DNA,DNA,Saved vibe kind label,vibe,screenshot
+vibe.1_word,1 WORD,1 PAROLA,Saved vibe meta,vibe,screenshot
+vibe.1_item,1 ITEM,1 ELEMENTO,Saved vibe meta,vibe,screenshot
+vibe.10_dna_sliders,10 DNA SLIDERS,10 CURSORI DNA,Saved vibe meta,vibe,screenshot
+nowplaying.sonic_dna,Sonic DNA,Sonic DNA,Track traits view (brand name kept),nowplaying,README
+nowplaying.see_the_song_s_ten_traits,See the song's ten traits,Vedi le dieci caratteristiche del brano,Sonic DNA explanation,nowplaying,README
+nowplaying.approve,Approve,Approva,Approve matches wave,nowplaying,README
+nowplaying.reject,Reject,Rifiuta,Reject matches wave,nowplaying,README
+nowplaying.save_as_palette,Save as Palette,Salva come Palette,Save matches as Palette,nowplaying,README
+nowplaying.playing,Playing,In riproduzione,Now Playing state label,nowplaying,screenshot
+nowplaying.played,played,già ascoltati,Queue played count label,nowplaying,screenshot
+nowplaying.next,next,successivi,Queue next count label,nowplaying,screenshot
+nowplaying.the_journey,The journey.,Il viaggio.,Queue screen title,nowplaying,screenshot
+nowplaying.queue_sonic_path,QUEUE - SONIC PATH,CODA - PERCORSO SONORO,Queue heading (uppercase),nowplaying,screenshot
+nowplaying.steer,STEER,STIERA,Steer the queue heading (uppercase),nowplaying,screenshot
+nowplaying.find_more_music,Find more music,Trova altra musica,Steer action,nowplaying,screenshot
+nowplaying.similar_further_rediscover_alb,"Similar, further, rediscover, album","Simili, più in là, riscopri, album",Steer options summary,nowplaying,screenshot
+nowplaying.similar_songs,Similar songs,Brani simili,Steer towards similar,nowplaying,README
+nowplaying.go_further,Go further,Vai oltre,Steer further,nowplaying,README
+nowplaying.rediscover,Rediscover,Riscopri,Steer to rediscover,nowplaying,README
+nowplaying.related_album,Related album,Album correlato,Steer to related album,nowplaying,README
+nowplaying.brighter,Brighter,Più luminoso,Queue steer direction,nowplaying,web-screenshot
+nowplaying.darker,Darker,Più scuro,Queue steer direction,nowplaying,web-screenshot
+nowplaying.calmer,Calmer,Più calmo,Queue steer direction,nowplaying,web-screenshot
+nowplaying.intense,Intense,Intenso,Queue steer direction,nowplaying,web-screenshot
+nowplaying.keep_going_when_it_ends,Keep going when it ends,Continua quando finisce,Keep Playing toggle,nowplaying,web-screenshot
+nowplaying.add_more_songs_when_the_queue,Add more songs when the queue runs low,Aggiungi altri brani quando la coda si assottiglia,Keep Playing explanation,nowplaying,web-screenshot
+nowplaying.now,Now,Ora,Now playing row label,nowplaying,screenshot
+nowplaying.up_next,Up next,Prossimi,Up next heading,nowplaying,bundle
+discover.something_warm_and_acoustic_bu,"Something warm and acoustic, but not sleepy","Qualcosa di caldo e acustico, ma non soporifero",AI example/preview text,discover,screenshot
+library.album_shelf,Album Shelf,Album Shelf,Curated shelf of whole albums (brand name kept; 'scaffale' in prose),library,README
+library.beyond_your_shelf,Beyond your shelf,Oltre il tuo scaffale,Albums owned but forgotten,library,README
+library.artist_shelf,Artist Shelf,Artist Shelf,Artists shelf (brand name kept),library,web-screenshot
+library.albums_you_own_but_forgot,Albums you own but forgot,Album che hai ma avevi dimenticato,Beyond your shelf explanation,library,README
+library.smart_playlists,Smart playlists,Playlist intelligenti,Server-saved smart playlists,library,README
+library.smart_downloads,Smart downloads,Download intelligenti,Auto-download within a budget,library,guide
+library.collections,Collections,Collezioni,Whole albums and single tracks,library,guide
+library.collection_order,Collection order,Ordine collezione,Collection ordering label,library,screenshot
+library.add_albums_or_tracks,Add albums or tracks,Aggiungi album o brani,Add to collection button,library,screenshot
+library.keep_playing,Keep playing,Keep Playing,Feature: keep picking after queue ends (brand name kept),library,screenshot
+library.journey,Journey,Viaggio,Collection as a listening journey,library,screenshot
+library.sonic_extend,Sonic Extend,Sonic Extend,Extend collection sonically (brand name kept),library,screenshot
+library.extend_with_ai,Extend with AI,Estendi con l'AI,AI extension action,library,screenshot
+library.view,VIEW,VISTA,View mode label (uppercase),library,screenshot
+library.your_year_in_stripes,Your year in stripes,Il tuo anno a strisce,Year recap title,library,bundle
+library.your_year_in_music,Your year in music,Il tuo anno in musica,Year recap title variant,library,bundle
+library.recaps,Recaps,Riepiloghi,Recaps section,library,bundle
+library.history,History,Cronologia,Listening history,library,web-screenshot
+library.recently_added,Recently added,Aggiunti di recente,Recently added albums,library,bundle
+library.top_artists,Top artists,Artisti principali,Top artists row,library,bundle
+library.made_for_you,Made for you,Creato per te,Made for you row,library,bundle
+library.similar_artists,Similar artists,Artisti simili,Artist page similar artists,library,README
+library.credits,Credits,Crediti,Artist/album credits,library,README
+library.show_credits,Show credits,Mostra crediti,Credits button,library,bundle
+library.no_albums_in_this_playlist_on,No albums in this playlist on this phone yet.,Nessun album di questa playlist è ancora su questo telefono.,Playlist empty state,library,bundle
+library.add_music_to_this_collection_o,Add music to this collection on your phone.,Aggiungi musica a questa collezione dal telefono.,Collection empty state,library,bundle
+search.search_by_meaning,Search by meaning,Cerca per significato,Lyrics/meaning search,search,README
+search.search_by_a_line_you_remember,Search by a line you remember,Cerca con un verso che ricordi,Lyrics search subtitle,search,guide
+search.clear_recent_searches,Clear recent searches,Cancella le ricerche recenti,Clear searches button,search,bundle
+search.recent_searches,Recent searches,Ricerche recenti,Recent searches heading,search,bundle
+search.no_results_found,No results found,Nessun risultato,No results state,search,bundle
+search.search_didn_t_finish_scanning,Search didn't finish scanning. Nothing was synced.,La ricerca non ha completato la scansione. Nulla è stato sincronizzato.,Search error,search,bundle
+search.only_songs_audiomuse_ai_has_an,Only songs AudioMuse-AI has analyzed can be found.,Si possono trovare solo i brani analizzati da AudioMuse-AI.,Recording search limitation,search,bundle
+search.it_may_be_too_quiet_record_aga,It may be too quiet. Record again closer to the music.,"Potrebbe essere troppo piano. Registra di nuovo, più vicino alla musica.",Recording search hint,search,bundle
+search.find_a_song_playing_nearby,Find a song playing nearby,Trova un brano che sta suonando nelle vicinanze,Search by Recording explanation,search,README
+setup.start_setup,Start setup,Inizia la configurazione,Setup start button,setup,guide
+setup.username_password,Username & password,Nome utente e password,Sign-in method,setup,guide
+setup.password,Password,Password,Password field,setup,guide
+setup.api_token,API token,Token API,API token field,setup,guide
+setup.test_connect,Test & connect,Prova e collega,Test connection button,setup,guide
+setup.quick_connect,Quick Connect,Connessione rapida,Jellyfin Quick Connect,setup,guide
+setup.skip_for_now,Skip for now,Salta per ora,Skip optional setup step,setup,guide
+setup.preparing_your_music_library,Preparing your music library,Preparazione della tua libreria musicale,Setup progress notification,setup,guide
+setup.allow_local_network_access,Allow Local Network access,Consenti l'accesso alla rete locale,iOS Local Network permission step,setup,guide
+setup.choose_your_music_server,Choose your music server,Scegli il tuo server musicale,Setup step,setup,guide
+setup.connect_audiomuse_ai,Connect AudioMuse-AI,Collega AudioMuse-AI,Setup step,setup,guide
+setup.connect_your_music_server,Connect your music server,Collega il tuo server musicale,Setup step,setup,guide
+setup.enter_its_address,Enter its address,Inserisci il suo indirizzo,Address instruction,setup,guide
+setup.demo_mode,Demo Mode,Modalità demo,Explore without a server,setup,README
+setup.no_server_yet_demo_mode_lets_y,No server yet? Demo Mode lets you look around first.,Niente server? Con la modalità demo puoi prima dare un'occhiata in giro.,Demo Mode hint,setup,README
+setup.sync_status,Sync status,Stato di sincronizzazione,Sync status screen,setup,guide
+setup.sync_now,Sync now,Sincronizza ora,Sync action,setup,guide
+setup.syncing,Syncing…,Sincronizzazione…,Sync progress,setup,bundle
+setup.import_listening_history,Import listening history,Importa la cronologia di ascolto,Optional setup step,setup,guide
+setup.discovery_ai,Discovery & AI,Discovery e AI,Setup step for AI and suggestions,setup,guide
+setup.a_short_guide_shows_you_around,A short guide shows you around while the sound analysis syncs,Una breve guida ti mostra le cose mentre l'analisi sonora si sincronizza,First-run guide text,setup,README
+setup.tap_continue_while_setup_runs,Tap Continue while setup runs to start browsing,Tocca «Continua» mentre la configurazione è in corso per iniziare a esplorare,Setup hint,setup,guide
+settings.about_help,About & help,Informazioni e aiuto,Settings section,settings,README
+settings.export_diagnostic_log,Export diagnostic log,Esporta log diagnostico,Diagnostics action,settings,README
+settings.libraries,Libraries,Librerie,Settings section,settings,README
+settings.exclude_from_keep_playing,Exclude from Keep playing,Escludi da Keep Playing,Pick-exclusion setting,settings,README
+settings.songs_lumae_never_picks_on_its,Songs Lumae never picks on its own,Brani che Lumae non sceglie mai da solo,Pick-exclusion explanation,settings,bundle
+settings.downloads,Downloads,Download,Settings section,settings,guide
+settings.manage_downloads,Manage downloads,Gestisci i download,Downloads management,settings,guide
+settings.download_over_wi_fi_only,Download over Wi-Fi only,Scarica solo via Wi-Fi,Download option,settings,guide
+settings.download_quality,Download quality,Qualità di download,Download quality setting,settings,guide
+settings.original,Original,Originale,Original quality option,settings,guide
+settings.full_library_mirror,Full library mirror,Copia completa della libreria,Offline mirror setting,settings,guide
+settings.storage_location,Storage location,Posizione di archiviazione,Downloads storage (Android; also iOS label),settings,guide
+settings.playback,Playback,Riproduzione,Settings section,settings,guide
+settings.buffer_ahead,Buffer ahead,Buffer anticipato,Pre-buffer next songs setting,settings,guide
+settings.offline_mode,Offline mode,Modalità offline,Offline mode tile,settings,guide
+settings.auto,Auto,Automatico,Automatic offline mode,settings,guide
+settings.on,On,Attivato,Toggle on state,settings,guide
+settings.off,Off,Disattivato,Toggle off state,settings,guide
+settings.sound,Sound,Audio,Settings section (Apple uses 'Audio'),settings,guide
+settings.smoothfade,SmoothFade,SmoothFade,Brand crossfade name kept,settings,README
+settings.ease_loud_starts,Ease loud starts,Attenua gli inizi forti,Loud-start easing setting,settings,README
+settings.a_loud_song_comes_in_gently_af,A loud song comes in gently after a quiet ending,Un brano forte entra dolcemente dopo una conclusione tranquilla,Ease loud starts explanation,settings,README
+settings.parametric_eq,Parametric EQ,EQ parametrico,Equalizer setting,settings,guide
+settings.volume,Volume,Volume,Volume setting,settings,guide
+settings.car_speakers,Car & speakers,Auto e diffusori,Settings section,settings,guide
+settings.network_speakers,Network speakers,Diffusori di rete,Speaker discovery setting,settings,guide
+settings.favorite_speakers,Favorite speakers,Diffusori preferiti,Favorite speakers setting,settings,README
+settings.play_on,Play on,Riproduci su,Casting/output picker,settings,guide
+settings.find_speakers,Find speakers,Trova diffusori,Speaker discovery button,settings,guide
+settings.stealth_mode,Stealth mode,Modalità invisibile,Private listening mode,settings,README
+settings.stealth,Stealth,Invisibile,Stealth short label,settings,web-screenshot
+settings.keeps_a_listen_out_of_your_his,"Keeps a listen out of your history, taste and scrobbles","Tiene un ascolto fuori da cronologia, gusti e scrobble",Stealth explanation,settings,README
+settings.last_fm,Last.fm,Last.fm,Scrobbling service name (proper noun),settings,guide
+settings.banned_from_last_fm_scrobbling,Banned from Last.fm scrobbling?,Bandito dagli scrobble Last.fm?,Scrobble state,settings,bundle
+settings.koito,Koito,Koito,Listening-history service (proper noun),settings,guide
+undertone.undertone,Undertone,Undertone,Focus/study/sleep music (brand name kept),undertone,README
+undertone.focus_study_and_sleep_music_ke,"Focus, study and sleep music kept apart from your library","Musica per concentrazione, studio e sonno, separata dalla tua libreria",Undertone explanation,undertone,README
+undertone.presets,Presets,Preset,Undertone presets,undertone,web-screenshot
+undertone.new_preset,New preset,Nuovo preset,New preset action,undertone,web-screenshot
+undertone.this_evening,This evening,Stasera,Undertone evening heading,undertone,web-screenshot
+undertone.off_the_record,Off the record,Fuori registro,Undertone off-the-record tagline,undertone,guide
+undertone.timer,Timer,Timer,Session timer,undertone,guide
+undertone.alarm,Alarm,Sveglia,Undertone alarm,undertone,README
+undertone.work,Work,Lavoro,Undertone category,undertone,web-screenshot
+undertone.sleep,Sleep,Sonno,Undertone category,undertone,web-screenshot
+undertone.nap,Nap,Pisolino,Undertone category,undertone,web-screenshot
+undertone.study,Study,Studio,Undertone category,undertone,guide
+undertone.focus,Focus,Concentrazione,Undertone category,undertone,guide
+undertone.when_the_time_is_up,When the time is up,Allo scadere del tempo,Timer end behavior,undertone,web-screenshot
+undertone.fades_out_or_finishes_the_trac,Fades out or finishes the track when the time is up,Sfuma o termina il brano allo scadere del tempo,Timer explanation,undertone,web-screenshot
+undertone.use_undertone,Use Undertone,Usa Undertone,Undertone enable setting,undertone,guide
+undertone.how_to_prepare_your_music,How to prepare your music,Come preparare la tua musica,Undertone in-app guide,undertone,guide
+undertone.export_undertone_file,Export Undertone file,Esporta file Undertone,Undertone export,undertone,guide
+undertone.read_the_library_again,Read the library again,Rileggi la libreria,Re-scan library action,undertone,guide
+undertone.spreadsheet_template,Spreadsheet template,Modello foglio di calcolo,CSV template action,undertone,guide
+undertone.loops_seamlessly,Loops seamlessly,Loop continuo,Undertone track field,undertone,guide
+radio.lumae_radio,Lumae Radio,Lumae Radio,Radio product name (proper noun),radio,README
+radio.set_up_lumae_radio_in_settings,Set up Lumae Radio in Settings.,Configura Lumae Radio nelle Impostazioni.,Radio empty state,radio,bundle
+radio.station,Station,Stazione,Radio station,radio,bundle
+radio.ban,Ban,Bandisci,Ban a song/station,radio,README
+radio.the_radio_keeps_its_saved_sche,The radio keeps its saved schedules.,La radio conserva le sue programmazioni salvate.,Radio schedules note,radio,bundle
+radio.the_radio_downloads_it_then_st,"The radio downloads it, then stops for a minute or two while it installs, and starts again by itself.","La radio lo scarica, si ferma per un minuto o due durante l'installazione e poi riparte da sola.",Radio update note,radio,bundle
+radio.add_your_lumae_radio_by_its_ad,Add your Lumae Radio by its address,Aggiungi la tua Lumae Radio con il suo indirizzo,Radio remote setup,radio,web-screenshot
+ios-native.lumae_needs_access_to_your_loc,Lumae needs access to your local network to find and connect to your music server.,Lumae ha bisogno dell'accesso alla rete locale per trovare e collegarsi al tuo server musicale.,NSLocalNetworkUsageDescription,ios-native,guide
+ios-native.lumae_uses_the_microphone_only,"Lumae uses the microphone only to find a song playing nearby, and the recording is never saved.",Lumae usa il microfono solo per trovare un brano che sta suonando nelle vicinanze; la registrazione non viene mai salvata.,NSMicrophoneUsageDescription,ios-native,bundle
+ios-native.lumae_shows_what_s_playing_and,Lumae shows what's playing and lets you control playback from the widgets and CarPlay.,Lumae mostra ciò che sta suonando e ti permette di controllare la riproduzione da widget e CarPlay.,Native controls permission/usage string,ios-native,README
+ios-native.play_pause,Play/Pause,Riproduci/Pausa,Widget & CarPlay control,ios-native,README
+ios-native.next_track,Next track,Brano successivo,CarPlay/widget label,ios-native,bundle
+ios-native.previous_track,Previous track,Brano precedente,CarPlay/widget label,ios-native,bundle
+ios-native.now_playing,Now Playing,In riproduzione,CarPlay / widget title,ios-native,README
+ios-native.lumae_radio_widget,Lumae Radio widget,Widget Lumae Radio,Home-screen widget name,ios-native,README
+ios-native.what_the_radio_is_playing,What the radio is playing,Ciò che la radio sta suonando,Widget description,ios-native,README
+ios-native.what_s_new_in_lumae,What's new in Lumae,Novità di Lumae,Changelog/notification title,ios-native,bundle
+ios-native.update_ready,Update ready,Aggiornamento pronto,OTA update notification,ios-native,bundle
+ios-native.playback_carries_on_until_it_i,Playback carries on until it installs.,La riproduzione continua finché non viene installato.,OTA update note,ios-native,bundle
+ios-native.your_music_library_is_ready,Your music library is ready,La tua libreria musicale è pronta,Setup-complete notification,ios-native,guide
+ios-native.sync_complete,Sync complete,Sincronizzazione completata,Sync notification,ios-native,bundle
+ios-native.open_lumae,Open Lumae,Apri Lumae,Notification action,ios-native,bundle
+messages.your_library_is_ready_to_brows,Your library is ready to browse as it arrives.,La tua libreria è pronta da esplorare man mano che arriva.,Setup completion text,messages,README
+messages.lumae_checks_both_servers_befo,Lumae checks both servers before it changes anything on your phone.,Lumae controlla entrambi i server prima di cambiare qualsiasi cosa sul tuo telefono.,Setup safety note,messages,guide
+messages.nothing_on_this_phone_changes,Nothing on this phone changes meanwhile.,Nel frattempo non cambia nulla su questo telefono.,Sync safety note,messages,bundle
+messages.your_details_are_safe_on_this,"Your details are safe on this phone, and Lumae tries again at the next sync.",I tuoi dati sono al sicuro su questo telefono e Lumae riprova alla prossima sincronizzazione.,Sync error reassurance,messages,bundle
+messages.streaming_and_sync_resume_when,Streaming and sync resume when it's done; downloads still play.,Streaming e sincronizzazione riprendono alla fine; i download continuano a funzionare nel frattempo.,Reconnect note,messages,bundle
+messages.update_jellyfin_downloads_stil,Update Jellyfin; downloads still play meanwhile.,Aggiorna Jellyfin; nel frattempo i download continuano a funzionare.,Server update prompt,messages,bundle
+messages.this_audiomuse_ai_uses_an_olde,"This AudioMuse-AI uses an older sync format, so sonic analysis waits until AudioMuse-AI is updated.",Questa AudioMuse-AI usa un formato di sincronizzazione più vecchio: l'analisi sonora attende l'aggiornamento di AudioMuse-AI.,Version warning,messages,bundle
+messages.sonic_analysis_follows_by_itse,Sonic analysis follows by itself once AudioMuse-AI has finished checking it.,L'analisi sonora arriva da sola appena AudioMuse-AI ha finito di controllarla.,Sync progress note,messages,bundle
+messages.sonic_analysis_is_still_being,Sonic analysis is still being prepared and syncs by itself in the background.,L'analisi sonora è ancora in preparazione e si sincronizza da sola in background.,Sync progress note,messages,bundle
+messages.only_songs_audiomuse_ai_has_an,Only songs AudioMuse-AI has analyzed can be found by recording.,Solo i brani analizzati da AudioMuse-AI si possono trovare per registrazione.,Recording search note,messages,bundle
+messages.check_that_this_account_can_op,Check that this account can open your libraries.,Verifica che questo account possa aprire le tue librerie.,Sign-in error hint,messages,bundle
+messages.at_least_one_jellyfin_library,At least one Jellyfin library is required for source verification.,Serve almeno una libreria Jellyfin per la verifica della sorgente.,Jellyfin setup error,messages,bundle
+messages.set_up_a_music_server_before_a,Set up a music server before adding a second address.,"Imposta prima un server musicale, poi aggiungi un secondo indirizzo.",Setup ordering error,messages,bundle
+messages.lumae_is_checking_your_jellyfi,Lumae is checking your Jellyfin server.,Lumae sta controllando il tuo server Jellyfin.,Server check progress,messages,bundle
+messages.the_selected_audiomuse_ai_musi,The selected AudioMuse-AI music server is no longer available.,Il server musicale AudioMuse-AI selezionato non è più disponibile.,Server unavailable error,messages,bundle
+messages.your_earlier_history_is_intact,Your earlier history is intact; try importing the file again to finish.,La tua cronologia precedente è intatta: prova a importare di nuovo il file per terminare.,Import recovery note,messages,bundle
+messages.plays_lumae_sent_to_koito_are,"Plays Lumae sent to Koito are skipped, so nothing is counted twice.","Gli ascolti che Lumae ha inviato a Koito vengono saltati, così nulla viene contato due volte.",Import note,messages,bundle
+messages.while_this_is_off_nothing_is_s,"While this is off, nothing is sent or picked up, and ratings you change are sent when you turn it back on.",Mentre è disattivato non viene inviato né ricevuto nulla; le valutazioni modificate vengono inviate quando lo riattivi.,Ratings sync explanation,messages,bundle
+messages.keep_listening_and_new_ones_ar,"Keep listening, and new ones arrive tomorrow.",Continua ad ascoltare: domani ne arrivano di nuovi.,Pulse rest-day note,messages,bundle
+messages.evens_out_songs_at_a_comfortab,Evens out songs at a comfortable listening level.,Pareggia i brani a un livello di ascolto confortevole.,Loudness explanation,messages,bundle
+messages.touch_and_hold_then_drag_to_re,"Touch and hold, then drag to reorder.",Tieni premuto e trascina per riordinare.,Reorder hint,messages,bundle
+messages.touch_an_hour_to_play_what_it,Touch an hour to play what it usually sounds like.,Tocca un'ora per ascoltare com'era di solito.,Week-hours hint,messages,bundle
+messages.the_sound_rises_over_30_second,The sound rises over 30 seconds. Snooze is 9 minutes.,Il suono sale in 30 secondi. La pausa è di 9 minuti.,Alarm behavior note,messages,bundle
+messages.it_becomes_a_new_preset_save_t,It becomes a new preset; save the EQ to keep it.,Diventa un nuovo preset: salva l'EQ per conservarlo.,EQ preset note,messages,bundle
+messages.the_model_stays_loaded_for_30,The model stays loaded for 30 minutes after use.,Il modello resta caricato per 30 minuti dopo l'uso.,On-device AI note,messages,bundle
+messages.if_the_model_was_still_loading,"If the model was still loading, try again.","Se il modello si stava ancora caricando, riprova.",AI loading hint,messages,bundle
+messages.its_model_and_configuration_de,Its model and configuration decide whether they go anywhere else.,Modello e configurazione decidono se i dati vengono inviati altrove.,AI privacy note,messages,bundle
+messages.save_it_as_a_vibe_and_come_bac,"Save it as a vibe and come back to it anytime; with Lumae Analysis, your vibes follow you to your other phones.",Salvala come vibe e ritrovala quando vuoi: con Lumae Analysis le tue vibe ti seguono sugli altri telefoni.,Vibe saving note,messages,bundle
+messages.open_the_queue_mix_music_you_c,"Open the queue, mix music you choose in Palette Builder, or start from your last 90 days with Sonic Fingerprint.","Apri la coda, mescola musica a tua scelta con Palette Builder, o parti dagli ultimi 90 giorni con Sonic Fingerprint.",Vibe hub explanation,messages,bundle
+messages.about_mood_compass_turns_words,"About Mood Compass turns words into a vibe. Palette Builder starts from music you choose, Sonic Fingerprint from your last 90 days. Everything you save is in Saved Vibes.","La sezione «Informazioni» spiega Mood Compass (parole → vibe), Palette Builder (musica a tua scelta) e Sonic Fingerprint (ultimi 90 giorni). Tutto ciò che salvi sta in Vibe salvate.",Vibe about text,messages,bundle
+messages.the_chain_builds_from_whatever,The chain builds from whatever you pick.,La catena si costruisce da ciò che scegli.,Rabbit Hole note,messages,bundle
+messages.preview_every_recommendation_b,Preview every recommendation before choosing what to add.,Anteprima di ogni raccomandazione prima di scegliere cosa aggiungere.,AI DJ note,messages,bundle
+messages.mood_compass_vibe_named_is_dup,"Mood Compass vibe named ""%@"" is duplicated",Una vibe Mood Compass chiamata «%@» esiste già,Duplicate vibe warning (%@ = name),messages,bundle
+messages.output_gain_must_be_from_0_thr,Output gain must be from 0 through +12 dB louder. Save it anyway?,Il guadagno di uscita deve essere da 0 a +12 dB più alto. Salvare comunque?,EQ gain confirmation,messages,bundle
+messages.a_preset_can_have_up_to_10_fil,A preset can have up to 10 filters; Lumae takes up to 10 or more to import,Un preset può avere fino a 10 filtri; Lumae ne importa fino a 10 o più,EQ import limit note (source truncated in bundle),messages,"bundle-fragment (reconstructed, verify against iOS source)"
+messages.downloads_are_already_using_th,Downloads are already using this storage location.,I download stanno già usando questa posizione di archiviazione.,Storage note,messages,bundle
+messages.sd_card_storage_isn_t_availabl,SD card storage isn't available in this version of Lumae.,L'archiviazione su scheda SD non è disponibile in questa versione di Lumae.,Android-only storage note,messages,bundle
+messages.a_sonos_relay_works_with_navid,A Sonos relay works with Navidrome only.,Un relay Sonos funziona solo con Navidrome.,Speaker relay note,messages,bundle
+messages.change_it_on_your_phone_and_th,Change it on your phone and the station follows; what you change here goes back to your phone.,Cambiala dal telefono e la stazione la segue; ciò che cambi qui torna sul telefono.,Radio sync note,messages,bundle
+messages.the_server_didn_t_answer_like,The server didn't answer like Jellyfin 12.,Il server non ha risposto come Jellyfin 12.,Server probe error,messages,bundle
+messages.to_forget_it_choose_a_library,"To forget it, choose a library on your music server first.","Per rimuoverla, scegli prima una libreria sul tuo server musicale.",Forget-library hint,messages,bundle
+messages.sync_audiomuse_ai_before_impor,Sync AudioMuse-AI before importing shared vibes.,Sincronizza AudioMuse-AI prima di importare vibe condivise.,Import ordering hint,messages,bundle
+messages.albums_from_the_same_year_keep,Albums from the same year keep the order you drag them in.,Gli album dello stesso anno mantengono l'ordine in cui li trascini.,Shelf ordering note,messages,bundle
+messages.lumae_suggests_albums_that_sit,Lumae suggests albums that sit close to the ones you play most and the ones you gave five stars. Play an album a few times and this page fills in.,Lumae suggerisce album vicini a quelli che ascolti di più e a quelli a cui hai dato cinque stelle. Ascolta un album qualche volta e questa pagina si riempie.,Similar albums empty state (bundle: 'Lumae suggests albums that sit close to the ones you play most and the ones you gave five stars...' — reworded from two bundle fragments),messages,"bundle-fragment (reconstructed, verify against iOS source)"
+messages.add_to_album_shelf,Add to Album Shelf,Aggiungi allo scaffale degli album,Add-to-shelf action,messages,bundle
+messages.remove_from_shelf,Remove from shelf,Rimuovi dallo scaffale,Remove-from-shelf action,messages,bundle
+messages.offline_lists_search_suggestio,"Offline, lists, search, suggestions and the Vibe tools show only songs on this phone, and plays and ratings wait to reach your server.","Offline, liste, ricerca, suggerimenti e strumenti Vibe mostrano solo i brani su questo telefono; ascolti e valutazioni attendono di raggiungere il server.",Offline mode explanation,messages,guide
+messages.what_you_keep_offline_yourself,What you keep offline yourself is never removed.,Ciò che tieni offline tu non viene mai rimosso.,Smart downloads promise,messages,guide
+messages.buffer_ahead_downloads_the_nex,"Buffer ahead downloads the next songs in the queue while you stream, so a tunnel or a dead spot doesn't stop the music.","Il buffer anticipato scarica i brani successivi della coda durante lo streaming, così tunnel e zone senza copertura non fermano la musica.",Buffer ahead explanation,messages,guide
+settings.this_phone,This phone,Questo telefono,Play-on target: phone output,settings,guide
+settings.this_iphone,This iPhone,Questo iPhone,Play-on target: iPhone output,settings,guide
+ios-native.continue_journey,Continue journey,Continua il viaggio,CarPlay/Android Auto continue,ios-native,guide
+ios-native.up_next,Up Next,Prossimi,CarPlay Up Next button,ios-native,guide
+settings.resume_last_queue,Resume last queue,Riprendi l'ultima coda,Playback resume setting,settings,guide
+settings.party_mode,Party mode,Modalità festa,Fast crossfade mode,settings,guide
+settings.loudness_normalization,Loudness normalization,Normalizzazione del volume,Loudness leveling setting,settings,guide
+settings.quiet,Quiet,Piano,Loudness level preset,settings,guide
+settings.normal,Normal,Normale,Loudness level preset,settings,guide
+settings.loud,Loud,Forte,Loudness level preset,settings,guide
+settings.album_loudness,Album loudness,Volume album,Whole-album balance setting,settings,guide
+settings.track,Track,Brano,Per-track loudness option,settings,guide
+settings.album,Album,Album,Per-album loudness option,settings,guide
+settings.taste_discovery,Taste & discovery,Gusti e scoperta,Settings section,settings,guide
+settings.ai_discovery,AI Discovery,Scoperta AI,AI service setup section,settings,guide
+settings.share_music_details,Share music details,Condividi i dettagli musicali,AI titles permission setting,settings,guide
+settings.discovery_sources,Discovery sources,Fonti di scoperta,Discovery sources setting,settings,guide
+discover.quick_picks,Quick picks,Scelte rapide,AI chat mode,discover,guide
+discover.build_the_mix,Build the mix,Crea il mix,AI DJ build action,discover,guide
+discover.lock_in,Lock in,Blocca,AI DJ lock a song,discover,guide
+discover.more_like_this,More like this,Altro così,AI DJ steer action,discover,guide
+discover.play_the_set,Play the set,Riproduci la scaletta,AI DJ start action,discover,guide
+discover.talk_to_the_dj,Talk to the DJ,Parla con il DJ,AI DJ mid-set chat,discover,guide
+settings.servers_accounts,Servers & accounts,Server e account,Settings section,settings,guide
+settings.server_health,Server health,Stato del server,Sync status row,settings,guide
+settings.sync_health,Sync health,Stato di sincronizzazione,Sync status row,settings,guide
+settings.diagnostics,Diagnostics,Diagnostica,Settings subsection,settings,guide
+settings.what_s_new,What's new,Novità,Changelog entry point,settings,guide
+settings.version,Version,Versione,Version row,settings,guide
+settings.report_an_issue,Report an issue,Segnala un problema,Help action,settings,guide
+discover.switch_from_quick_picks_to_ai,Switch from Quick picks to AI DJ for a whole set.,Passa dalle scelte rapide all'AI DJ per una scaletta completa.,AI DJ explanation,discover,guide
+discover.describe_a_moment_and_get_pick,describe a moment and get picks from your library,descrivi un momento e ricevi scelte dalla tua libreria,Discuss with AI explanation fragment,discover,guide
+messages.smaller_fixes_arrive_by_themse,"Smaller fixes arrive by themselves: open Lumae, leave it open for about 20 seconds, then close and reopen it.","Le correzioni più piccole arrivano da sole: apri Lumae, lascialo aperto per circa 20 secondi, poi chiudilo e riaprilo.",OTA updates explanation,messages,guide
+messages.settings_travel_with_your_phon,"Settings travel with your phone's own backup, but sign-ins never do: after a restore, sign in again in Settings → Servers & accounts.","Le impostazioni viaggiano con il backup del telefono, gli accessi mai: dopo un ripristino, accedi di nuovo in Impostazioni → Server e account.",Backup/restore note (Android wording adapted),messages,guide
+undertone.in_sessions_of_its_own_off_the,"in sessions of its own, off the record, and never mixes into your listening","in sessioni proprie, fuori registro, e non si mescola mai ai tuoi ascolti",Undertone privacy note,undertone,guide

@@ -1,0 +1,6684 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "common.home": {
+      "extractionState": "manual",
+      "comment": "common — Tab bar label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home"
+          }
+        }
+      }
+    },
+    "common.discover": {
+      "extractionState": "manual",
+      "comment": "common — Tab bar label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discover"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scopri"
+          }
+        }
+      }
+    },
+    "common.vibe": {
+      "extractionState": "manual",
+      "comment": "common — Tab bar label (brand feature name,  kept in English)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibe"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibe"
+          }
+        }
+      }
+    },
+    "common.library": {
+      "extractionState": "manual",
+      "comment": "common — Tab bar label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Library"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libreria"
+          }
+        }
+      }
+    },
+    "common.search": {
+      "extractionState": "manual",
+      "comment": "common — Search button/field",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca"
+          }
+        }
+      }
+    },
+    "common.settings": {
+      "extractionState": "manual",
+      "comment": "common — Settings screen title",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni"
+          }
+        }
+      }
+    },
+    "common.play": {
+      "extractionState": "manual",
+      "comment": "common — Play button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riproduci"
+          }
+        }
+      }
+    },
+    "common.pause": {
+      "extractionState": "manual",
+      "comment": "common — Pause button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausa"
+          }
+        }
+      }
+    },
+    "common.next": {
+      "extractionState": "manual",
+      "comment": "common — Next track",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Successiva"
+          }
+        }
+      }
+    },
+    "common.previous": {
+      "extractionState": "manual",
+      "comment": "common — Previous track",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Precedente"
+          }
+        }
+      }
+    },
+    "common.cancel": {
+      "extractionState": "manual",
+      "comment": "common — Cancel button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla"
+          }
+        }
+      }
+    },
+    "common.save": {
+      "extractionState": "manual",
+      "comment": "common — Save button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salva"
+          }
+        }
+      }
+    },
+    "common.done": {
+      "extractionState": "manual",
+      "comment": "common — Done button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fatto"
+          }
+        }
+      }
+    },
+    "common.delete": {
+      "extractionState": "manual",
+      "comment": "common — Delete button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina"
+          }
+        }
+      }
+    },
+    "common.remove": {
+      "extractionState": "manual",
+      "comment": "common — Remove item",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimuovi"
+          }
+        }
+      }
+    },
+    "common.add": {
+      "extractionState": "manual",
+      "comment": "common — Add item",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi"
+          }
+        }
+      }
+    },
+    "common.edit": {
+      "extractionState": "manual",
+      "comment": "common — Edit button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifica"
+          }
+        }
+      }
+    },
+    "common.undo": {
+      "extractionState": "manual",
+      "comment": "common — Undo action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla"
+          }
+        }
+      }
+    },
+    "common.retry": {
+      "extractionState": "manual",
+      "comment": "common — Retry button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retry"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riprova"
+          }
+        }
+      }
+    },
+    "common.continue": {
+      "extractionState": "manual",
+      "comment": "common — Continue button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continua"
+          }
+        }
+      }
+    },
+    "common.back": {
+      "extractionState": "manual",
+      "comment": "common — Back button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indietro"
+          }
+        }
+      }
+    },
+    "common.close": {
+      "extractionState": "manual",
+      "comment": "common — Close button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiudi"
+          }
+        }
+      }
+    },
+    "common.share": {
+      "extractionState": "manual",
+      "comment": "common — Share button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condividi"
+          }
+        }
+      }
+    },
+    "common.import": {
+      "extractionState": "manual",
+      "comment": "common — Import action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importa"
+          }
+        }
+      }
+    },
+    "common.export": {
+      "extractionState": "manual",
+      "comment": "common — Export action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esporta"
+          }
+        }
+      }
+    },
+    "common.download": {
+      "extractionState": "manual",
+      "comment": "common — Download action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scarica"
+          }
+        }
+      }
+    },
+    "common.downloading": {
+      "extractionState": "manual",
+      "comment": "common — Download progress",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloading"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download in corso"
+          }
+        }
+      }
+    },
+    "common.downloaded": {
+      "extractionState": "manual",
+      "comment": "common — Downloaded state",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloaded"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scaricato"
+          }
+        }
+      }
+    },
+    "common.favorites": {
+      "extractionState": "manual",
+      "comment": "common — Favorites section",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorites"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preferiti"
+          }
+        }
+      }
+    },
+    "common.albums": {
+      "extractionState": "manual",
+      "comment": "common — Albums list",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albums"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Album"
+          }
+        }
+      }
+    },
+    "common.artists": {
+      "extractionState": "manual",
+      "comment": "common — Artists list",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Artists"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Artisti"
+          }
+        }
+      }
+    },
+    "common.tracks": {
+      "extractionState": "manual",
+      "comment": "common — Tracks list",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracks"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brani"
+          }
+        }
+      }
+    },
+    "common.playlists": {
+      "extractionState": "manual",
+      "comment": "common — Playlists label (loanword in Italian)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Playlists"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Playlist"
+          }
+        }
+      }
+    },
+    "common.collections": {
+      "extractionState": "manual",
+      "comment": "common — Collections list",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collections"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collezioni"
+          }
+        }
+      }
+    },
+    "common.ratings": {
+      "extractionState": "manual",
+      "comment": "common — Star ratings list",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ratings"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valutazioni"
+          }
+        }
+      }
+    },
+    "common.queue": {
+      "extractionState": "manual",
+      "comment": "common — Playback queue",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Queue"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coda"
+          }
+        }
+      }
+    },
+    "common.lyrics": {
+      "extractionState": "manual",
+      "comment": "common — Now Playing lyrics tab",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lyrics"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testo"
+          }
+        }
+      }
+    },
+    "common.shuffle": {
+      "extractionState": "manual",
+      "comment": "common — Shuffle button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shuffle"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riproduci in ordine casuale"
+          }
+        }
+      }
+    },
+    "common.repeat": {
+      "extractionState": "manual",
+      "comment": "common — Repeat button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repeat"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ripeti"
+          }
+        }
+      }
+    },
+    "common.try_again": {
+      "extractionState": "manual",
+      "comment": "common — Try again button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riprova"
+          }
+        }
+      }
+    },
+    "common.not_now": {
+      "extractionState": "manual",
+      "comment": "common — Dismiss action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not now"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non ora"
+          }
+        }
+      }
+    },
+    "common.see_all": {
+      "extractionState": "manual",
+      "comment": "common — See-all link",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See all"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vedi tutto"
+          }
+        }
+      }
+    },
+    "common.loading": {
+      "extractionState": "manual",
+      "comment": "common — Loading indicator",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caricamento…"
+          }
+        }
+      }
+    },
+    "common.skip": {
+      "extractionState": "manual",
+      "comment": "common — Skip button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salta"
+          }
+        }
+      }
+    },
+    "common.customize": {
+      "extractionState": "manual",
+      "comment": "common — Customize button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Customize"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personalizza"
+          }
+        }
+      }
+    },
+    "common.sort": {
+      "extractionState": "manual",
+      "comment": "common — Sort menu",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordina"
+          }
+        }
+      }
+    },
+    "common.filter": {
+      "extractionState": "manual",
+      "comment": "common — Filter menu",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtra"
+          }
+        }
+      }
+    },
+    "common.view": {
+      "extractionState": "manual",
+      "comment": "common — View label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vedi"
+          }
+        }
+      }
+    },
+    "common.tools": {
+      "extractionState": "manual",
+      "comment": "common — Tools section heading",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tools"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strumenti"
+          }
+        }
+      }
+    },
+    "common.offline": {
+      "extractionState": "manual",
+      "comment": "common — Offline state (loanword in Italian)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline"
+          }
+        }
+      }
+    },
+    "home.good_morning": {
+      "extractionState": "manual",
+      "comment": "home — Greeting by time of day",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good morning"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buongiorno"
+          }
+        }
+      }
+    },
+    "home.good_afternoon": {
+      "extractionState": "manual",
+      "comment": "home — Greeting by time of day",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good afternoon"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buon pomeriggio"
+          }
+        }
+      }
+    },
+    "home.good_evening": {
+      "extractionState": "manual",
+      "comment": "home — Greeting by time of day",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good evening"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buonasera"
+          }
+        }
+      }
+    },
+    "home.the_pulse": {
+      "extractionState": "manual",
+      "comment": "home — Brand feature name kept in English",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Pulse"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Pulse"
+          }
+        }
+      }
+    },
+    "home.skip": {
+      "extractionState": "manual",
+      "comment": "home — Skip a Pulse pick",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salta"
+          }
+        }
+      }
+    },
+    "home.quick_vibe": {
+      "extractionState": "manual",
+      "comment": "home — Brand feature name kept in English",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick Vibe"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick Vibe"
+          }
+        }
+      }
+    },
+    "home.instant_play": {
+      "extractionState": "manual",
+      "comment": "home — Brand feature name kept in English",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instant Play"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instant Play"
+          }
+        }
+      }
+    },
+    "home.comfort_mixes": {
+      "extractionState": "manual",
+      "comment": "home — Comfort mixes row",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comfort mixes"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mix confortevoli"
+          }
+        }
+      }
+    },
+    "home.suggested_vibes": {
+      "extractionState": "manual",
+      "comment": "home — Suggested vibes row",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested vibes"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibe suggerite"
+          }
+        }
+      }
+    },
+    "home.shift_the_vibe": {
+      "extractionState": "manual",
+      "comment": "home — Shift the Pulse heading (uppercase)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SHIFT THE VIBE"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CAMBIA LA VIBE"
+          }
+        }
+      }
+    },
+    "home.calm": {
+      "extractionState": "manual",
+      "comment": "home — Pulse shift option",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calm"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calmo"
+          }
+        }
+      }
+    },
+    "home.mellow": {
+      "extractionState": "manual",
+      "comment": "home — Pulse shift option",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mellow"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Morbido"
+          }
+        }
+      }
+    },
+    "home.active": {
+      "extractionState": "manual",
+      "comment": "home — Pulse shift option",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attivo"
+          }
+        }
+      }
+    },
+    "home.high": {
+      "extractionState": "manual",
+      "comment": "home — Pulse shift option",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "High"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alto"
+          }
+        }
+      }
+    },
+    "home.picks_the_next_stretch_of_musi": {
+      "extractionState": "manual",
+      "comment": "home — Shift the vibe explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picks the next stretch of music. The track playing now keeps going."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sceglie il prossimo tratto di musica. Il brano in riproduzione continua."
+          }
+        }
+      }
+    },
+    "home.search_tracks_albums_artists_p": {
+      "extractionState": "manual",
+      "comment": "home — Search field placeholder",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search tracks, albums, artists, playlists…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca brani, album, artisti, playlist…"
+          }
+        }
+      }
+    },
+    "home.your_twelve_favorites_one_tap": {
+      "extractionState": "manual",
+      "comment": "home — Instant Play subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your twelve favorites one tap away"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I tuoi dodici preferiti a un tocco"
+          }
+        }
+      }
+    },
+    "home.nothing_here_yet_customize_add": {
+      "extractionState": "manual",
+      "comment": "home — Instant Play empty state",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing here yet. Customize adds the albums, playlists and vibes you start most."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancora niente qui. Con «Personalizza» aggiungi gli album,  le playlist e le vibe che avvii più spesso."
+          }
+        }
+      }
+    },
+    "home.star_a_saved_vibe_to_keep_it_h": {
+      "extractionState": "manual",
+      "comment": "home — Favorites empty state",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Star a saved vibe to keep it here."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metti una stellina a una vibe salvata per tenerla qui."
+          }
+        }
+      }
+    },
+    "home.recently_played": {
+      "extractionState": "manual",
+      "comment": "home — Recently played row",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recently played"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ascoltati di recente"
+          }
+        }
+      }
+    },
+    "home.library_up_to_date": {
+      "extractionState": "manual",
+      "comment": "home — Sync status line",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Library up to date"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libreria aggiornata"
+          }
+        }
+      }
+    },
+    "home.welcome_back": {
+      "extractionState": "manual",
+      "comment": "home — Home greeting variant",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome back"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bentornato"
+          }
+        }
+      }
+    },
+    "home.rediscover_the_music_you_alrea": {
+      "extractionState": "manual",
+      "comment": "home — App tagline",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediscover the music you already own"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riscopri la musica che hai già"
+          }
+        }
+      }
+    },
+    "discover.find_the_next_thing": {
+      "extractionState": "manual",
+      "comment": "discover — Discover section kicker (uppercase)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FIND THE NEXT THING"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TROVA LA PROSSIMA COSA"
+          }
+        }
+      }
+    },
+    "discover.discover": {
+      "extractionState": "manual",
+      "comment": "discover — Discover screen title",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discover."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scopri."
+          }
+        }
+      }
+    },
+    "discover.discuss_with_ai": {
+      "extractionState": "manual",
+      "comment": "discover — Discuss with AI heading (uppercase)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DISCUSS WITH AI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PARLA CON L'AI"
+          }
+        }
+      }
+    },
+    "discover.tell_me_what_you_want_to_hear": {
+      "extractionState": "manual",
+      "comment": "discover — AI chat placeholder",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tell me what you want to hear…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimmi cosa vuoi ascoltare…"
+          }
+        }
+      }
+    },
+    "discover.tell_me_what_you_want_to_hear_2": {
+      "extractionState": "manual",
+      "comment": "discover — AI chat label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tell me what you want to hear"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimmi cosa vuoi ascoltare"
+          }
+        }
+      }
+    },
+    "discover.describe_a_mood_a_moment_or_a": {
+      "extractionState": "manual",
+      "comment": "discover — Discuss with AI explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe a mood, a moment or a song, and Lumae finds what fits."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descrivi un'atmosfera,  un momento o un brano e Lumae trova ciò che si adatta."
+          }
+        }
+      }
+    },
+    "discover.keep_the_conversation_going": {
+      "extractionState": "manual",
+      "comment": "discover — AI chat continuation placeholder",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep the conversation going…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continua la conversazione…"
+          }
+        }
+      }
+    },
+    "discover.want_list": {
+      "extractionState": "manual",
+      "comment": "discover — Want List tool",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Want List"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista dei desideri"
+          }
+        }
+      }
+    },
+    "discover.wander": {
+      "extractionState": "manual",
+      "comment": "discover — Wander tool (walks outward from a track; kept short)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wander"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esplora"
+          }
+        }
+      }
+    },
+    "discover.walk_outward_from_any_track": {
+      "extractionState": "manual",
+      "comment": "discover — Wander subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Walk outward from any track"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allontanati a passi da qualsiasi brano"
+          }
+        }
+      }
+    },
+    "discover.sonic_bridge": {
+      "extractionState": "manual",
+      "comment": "discover — Sonic Bridge tool",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonic Bridge"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ponte Sonico"
+          }
+        }
+      }
+    },
+    "discover.get_from_one_track_to_another": {
+      "extractionState": "manual",
+      "comment": "discover — Sonic Bridge subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get from one track to another"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passa da un brano all'altro"
+          }
+        }
+      }
+    },
+    "discover.memory_lane": {
+      "extractionState": "manual",
+      "comment": "discover — Nostalgia-playlist tool (brand name kept)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memory Lane"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memory Lane"
+          }
+        }
+      }
+    },
+    "discover.rediscover_your_forgotten_obse": {
+      "extractionState": "manual",
+      "comment": "discover — Memory Lane subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediscover your forgotten obsessions"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riscopri le tue ossessioni dimenticate"
+          }
+        }
+      }
+    },
+    "discover.rabbit_hole": {
+      "extractionState": "manual",
+      "comment": "discover — Playlist builder tool (brand name kept)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rabbit Hole"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rabbit Hole"
+          }
+        }
+      }
+    },
+    "discover.build_a_playlist_one_song_at_a": {
+      "extractionState": "manual",
+      "comment": "discover — Rabbit Hole subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build a playlist one song at a time"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Costruisci una playlist un brano alla volta"
+          }
+        }
+      }
+    },
+    "discover.journeys": {
+      "extractionState": "manual",
+      "comment": "discover — Listening journeys tool",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journeys"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viaggi"
+          }
+        }
+      }
+    },
+    "discover.keep_your_place_across_days": {
+      "extractionState": "manual",
+      "comment": "discover — Journeys subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep your place across days"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantieni il filo tra un giorno e l'altro"
+          }
+        }
+      }
+    },
+    "discover.search_by_recording": {
+      "extractionState": "manual",
+      "comment": "discover — Find a song playing nearby",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search by Recording"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca per registrazione"
+          }
+        }
+      }
+    },
+    "discover.search_the_words": {
+      "extractionState": "manual",
+      "comment": "discover — Find a song by a remembered line",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search the words"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca nelle parole"
+          }
+        }
+      }
+    },
+    "discover.find_a_song_by_a_line_you_reme": {
+      "extractionState": "manual",
+      "comment": "discover — Search the words subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find a song by a line you remember"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trova un brano da un verso che ricordi"
+          }
+        }
+      }
+    },
+    "discover.ai_dj": {
+      "extractionState": "manual",
+      "comment": "discover — AI DJ tool (kept)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI DJ"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI DJ"
+          }
+        }
+      }
+    },
+    "discover.deep_listen": {
+      "extractionState": "manual",
+      "comment": "discover — Deep listen tool",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deep Listen"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ascolto profondo"
+          }
+        }
+      }
+    },
+    "vibe.build_feel": {
+      "extractionState": "manual",
+      "comment": "vibe — Vibe screen title",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build & feel."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea e senti."
+          }
+        }
+      }
+    },
+    "vibe.favorites": {
+      "extractionState": "manual",
+      "comment": "vibe — Saved/favorite vibes heading",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorites"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preferiti"
+          }
+        }
+      }
+    },
+    "vibe.mood_compass": {
+      "extractionState": "manual",
+      "comment": "vibe — Brand tool name kept",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mood Compass"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mood Compass"
+          }
+        }
+      }
+    },
+    "vibe.describe_a_vibe_in_words": {
+      "extractionState": "manual",
+      "comment": "vibe — Mood Compass subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe a vibe in words"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descrivi una vibe a parole"
+          }
+        }
+      }
+    },
+    "vibe.palette_builder": {
+      "extractionState": "manual",
+      "comment": "vibe — Brand tool name kept",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palette Builder"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palette Builder"
+          }
+        }
+      }
+    },
+    "vibe.mix_up_to_10_tracks_albums_pla": {
+      "extractionState": "manual",
+      "comment": "vibe — Palette Builder subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mix up to 10 tracks, albums & playlists"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mescola fino a 10 brani, album e playlist"
+          }
+        }
+      }
+    },
+    "vibe.dna_vibe": {
+      "extractionState": "manual",
+      "comment": "vibe — Brand tool name kept",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DNA Vibe"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DNA Vibe"
+          }
+        }
+      }
+    },
+    "vibe.shape_a_vibe_by_sonic_dna": {
+      "extractionState": "manual",
+      "comment": "vibe — DNA Vibe subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shape a vibe by Sonic DNA"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea una vibe con la Sonic DNA"
+          }
+        }
+      }
+    },
+    "vibe.sonic_fingerprint": {
+      "extractionState": "manual",
+      "comment": "vibe — Brand tool name kept",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonic Fingerprint"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonic Fingerprint"
+          }
+        }
+      }
+    },
+    "vibe.the_shape_of_your_last_90_days": {
+      "extractionState": "manual",
+      "comment": "vibe — Sonic Fingerprint subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The shape of your last 90 days"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La forma dei tuoi ultimi 90 giorni"
+          }
+        }
+      }
+    },
+    "vibe.vibe_alchemy": {
+      "extractionState": "manual",
+      "comment": "vibe — Brand tool name kept",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibe Alchemy"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibe Alchemy"
+          }
+        }
+      }
+    },
+    "vibe.saved_vibes": {
+      "extractionState": "manual",
+      "comment": "vibe — Saved vibes screen",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved Vibes"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibe salvate"
+          }
+        }
+      }
+    },
+    "vibe.import": {
+      "extractionState": "manual",
+      "comment": "vibe — Import button on Saved Vibes",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importa"
+          }
+        }
+      }
+    },
+    "vibe.describe_the_vibe": {
+      "extractionState": "manual",
+      "comment": "vibe — Mood Compass screen title",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Describe the vibe."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descrivi la vibe."
+          }
+        }
+      }
+    },
+    "vibe.a_rock_workout_or_melancholy_j": {
+      "extractionState": "manual",
+      "comment": "vibe — Mood Compass placeholder",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a rock workout, or melancholy jazz…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "un allenamento rock, o jazz malinconico…"
+          }
+        }
+      }
+    },
+    "vibe.try": {
+      "extractionState": "manual",
+      "comment": "vibe — Example prompts label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TRY:"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PROVA:"
+          }
+        }
+      }
+    },
+    "vibe.rock_workout": {
+      "extractionState": "manual",
+      "comment": "vibe — Example prompt",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rock workout"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "allenamento rock"
+          }
+        }
+      }
+    },
+    "vibe.melancholy_jazz": {
+      "extractionState": "manual",
+      "comment": "vibe — Example prompt",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "melancholy jazz"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jazz malinconico"
+          }
+        }
+      }
+    },
+    "vibe.deep_focus": {
+      "extractionState": "manual",
+      "comment": "vibe — Example prompt",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "deep focus"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "concentrazione profonda"
+          }
+        }
+      }
+    },
+    "vibe.long_drive": {
+      "extractionState": "manual",
+      "comment": "vibe — Example prompt",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "long drive"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "lungo viaggio"
+          }
+        }
+      }
+    },
+    "vibe.meaning": {
+      "extractionState": "manual",
+      "comment": "vibe — Meaning match toggle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meaning"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Significato"
+          }
+        }
+      }
+    },
+    "vibe.also_match_what_the_words_are": {
+      "extractionState": "manual",
+      "comment": "vibe — Meaning toggle explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Also match what the words are about, picked out by your AI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbina anche ciò di cui parlano le parole, scelto dalla tua AI"
+          }
+        }
+      }
+    },
+    "vibe.save_as_vibe": {
+      "extractionState": "manual",
+      "comment": "vibe — Save vibe button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save as vibe"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salva come vibe"
+          }
+        }
+      }
+    },
+    "vibe.play_queue": {
+      "extractionState": "manual",
+      "comment": "vibe — Play queue button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play queue"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riproduci la coda"
+          }
+        }
+      }
+    },
+    "vibe.compass": {
+      "extractionState": "manual",
+      "comment": "vibe — Saved vibe kind label (from Mood Compass)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "COMPASS"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BUSSOLA"
+          }
+        }
+      }
+    },
+    "vibe.palette": {
+      "extractionState": "manual",
+      "comment": "vibe — Saved vibe kind label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PALETTE"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PALETTE"
+          }
+        }
+      }
+    },
+    "vibe.dna": {
+      "extractionState": "manual",
+      "comment": "vibe — Saved vibe kind label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DNA"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DNA"
+          }
+        }
+      }
+    },
+    "vibe.1_word": {
+      "extractionState": "manual",
+      "comment": "vibe — Saved vibe meta",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 WORD"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 PAROLA"
+          }
+        }
+      }
+    },
+    "vibe.1_item": {
+      "extractionState": "manual",
+      "comment": "vibe — Saved vibe meta",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 ITEM"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 ELEMENTO"
+          }
+        }
+      }
+    },
+    "vibe.10_dna_sliders": {
+      "extractionState": "manual",
+      "comment": "vibe — Saved vibe meta",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 DNA SLIDERS"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 CURSORI DNA"
+          }
+        }
+      }
+    },
+    "nowplaying.sonic_dna": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Track traits view (brand name kept)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonic DNA"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonic DNA"
+          }
+        }
+      }
+    },
+    "nowplaying.see_the_song_s_ten_traits": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Sonic DNA explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See the song's ten traits"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vedi le dieci caratteristiche del brano"
+          }
+        }
+      }
+    },
+    "nowplaying.approve": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Approve matches wave",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Approve"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Approva"
+          }
+        }
+      }
+    },
+    "nowplaying.reject": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Reject matches wave",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reject"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rifiuta"
+          }
+        }
+      }
+    },
+    "nowplaying.save_as_palette": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Save matches as Palette",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save as Palette"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salva come Palette"
+          }
+        }
+      }
+    },
+    "nowplaying.playing": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Now Playing state label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Playing"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In riproduzione"
+          }
+        }
+      }
+    },
+    "nowplaying.played": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Queue played count label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "played"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "già ascoltati"
+          }
+        }
+      }
+    },
+    "nowplaying.next": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Queue next count label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "next"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "successivi"
+          }
+        }
+      }
+    },
+    "nowplaying.the_journey": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Queue screen title",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The journey."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il viaggio."
+          }
+        }
+      }
+    },
+    "nowplaying.queue_sonic_path": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Queue heading (uppercase)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QUEUE - SONIC PATH"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CODA - PERCORSO SONORO"
+          }
+        }
+      }
+    },
+    "nowplaying.steer": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Steer the queue heading (uppercase)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "STEER"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "STIERA"
+          }
+        }
+      }
+    },
+    "nowplaying.find_more_music": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Steer action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find more music"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trova altra musica"
+          }
+        }
+      }
+    },
+    "nowplaying.similar_further_rediscover_alb": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Steer options summary",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Similar, further, rediscover, album"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simili, più in là, riscopri, album"
+          }
+        }
+      }
+    },
+    "nowplaying.similar_songs": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Steer towards similar",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Similar songs"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brani simili"
+          }
+        }
+      }
+    },
+    "nowplaying.go_further": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Steer further",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go further"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vai oltre"
+          }
+        }
+      }
+    },
+    "nowplaying.rediscover": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Steer to rediscover",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediscover"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riscopri"
+          }
+        }
+      }
+    },
+    "nowplaying.related_album": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Steer to related album",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Related album"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Album correlato"
+          }
+        }
+      }
+    },
+    "nowplaying.brighter": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Queue steer direction",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brighter"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Più luminoso"
+          }
+        }
+      }
+    },
+    "nowplaying.darker": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Queue steer direction",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Darker"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Più scuro"
+          }
+        }
+      }
+    },
+    "nowplaying.calmer": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Queue steer direction",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calmer"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Più calmo"
+          }
+        }
+      }
+    },
+    "nowplaying.intense": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Queue steer direction",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intense"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intenso"
+          }
+        }
+      }
+    },
+    "nowplaying.keep_going_when_it_ends": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Keep Playing toggle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep going when it ends"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continua quando finisce"
+          }
+        }
+      }
+    },
+    "nowplaying.add_more_songs_when_the_queue": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Keep Playing explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add more songs when the queue runs low"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi altri brani quando la coda si assottiglia"
+          }
+        }
+      }
+    },
+    "nowplaying.now": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Now playing row label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Now"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ora"
+          }
+        }
+      }
+    },
+    "nowplaying.up_next": {
+      "extractionState": "manual",
+      "comment": "nowplaying — Up next heading",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up next"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prossimi"
+          }
+        }
+      }
+    },
+    "discover.something_warm_and_acoustic_bu": {
+      "extractionState": "manual",
+      "comment": "discover — AI example/preview text",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something warm and acoustic, but not sleepy"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qualcosa di caldo e acustico, ma non soporifero"
+          }
+        }
+      }
+    },
+    "library.album_shelf": {
+      "extractionState": "manual",
+      "comment": "library — Curated shelf of whole albums (brand name kept; 'scaffale' in prose)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Album Shelf"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Album Shelf"
+          }
+        }
+      }
+    },
+    "library.beyond_your_shelf": {
+      "extractionState": "manual",
+      "comment": "library — Albums owned but forgotten",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beyond your shelf"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oltre il tuo scaffale"
+          }
+        }
+      }
+    },
+    "library.artist_shelf": {
+      "extractionState": "manual",
+      "comment": "library — Artists shelf (brand name kept)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Artist Shelf"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Artist Shelf"
+          }
+        }
+      }
+    },
+    "library.albums_you_own_but_forgot": {
+      "extractionState": "manual",
+      "comment": "library — Beyond your shelf explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albums you own but forgot"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Album che hai ma avevi dimenticato"
+          }
+        }
+      }
+    },
+    "library.smart_playlists": {
+      "extractionState": "manual",
+      "comment": "library — Server-saved smart playlists",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smart playlists"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Playlist intelligenti"
+          }
+        }
+      }
+    },
+    "library.smart_downloads": {
+      "extractionState": "manual",
+      "comment": "library — Auto-download within a budget",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smart downloads"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download intelligenti"
+          }
+        }
+      }
+    },
+    "library.collections": {
+      "extractionState": "manual",
+      "comment": "library — Whole albums and single tracks",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collections"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collezioni"
+          }
+        }
+      }
+    },
+    "library.collection_order": {
+      "extractionState": "manual",
+      "comment": "library — Collection ordering label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collection order"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordine collezione"
+          }
+        }
+      }
+    },
+    "library.add_albums_or_tracks": {
+      "extractionState": "manual",
+      "comment": "library — Add to collection button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add albums or tracks"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi album o brani"
+          }
+        }
+      }
+    },
+    "library.keep_playing": {
+      "extractionState": "manual",
+      "comment": "library — Feature: keep picking after queue ends (brand name kept)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep playing"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Playing"
+          }
+        }
+      }
+    },
+    "library.journey": {
+      "extractionState": "manual",
+      "comment": "library — Collection as a listening journey",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journey"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viaggio"
+          }
+        }
+      }
+    },
+    "library.sonic_extend": {
+      "extractionState": "manual",
+      "comment": "library — Extend collection sonically (brand name kept)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonic Extend"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonic Extend"
+          }
+        }
+      }
+    },
+    "library.extend_with_ai": {
+      "extractionState": "manual",
+      "comment": "library — AI extension action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extend with AI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estendi con l'AI"
+          }
+        }
+      }
+    },
+    "library.view": {
+      "extractionState": "manual",
+      "comment": "library — View mode label (uppercase)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VIEW"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VISTA"
+          }
+        }
+      }
+    },
+    "library.your_year_in_stripes": {
+      "extractionState": "manual",
+      "comment": "library — Year recap title",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your year in stripes"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo anno a strisce"
+          }
+        }
+      }
+    },
+    "library.your_year_in_music": {
+      "extractionState": "manual",
+      "comment": "library — Year recap title variant",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your year in music"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo anno in musica"
+          }
+        }
+      }
+    },
+    "library.recaps": {
+      "extractionState": "manual",
+      "comment": "library — Recaps section",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recaps"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riepiloghi"
+          }
+        }
+      }
+    },
+    "library.history": {
+      "extractionState": "manual",
+      "comment": "library — Listening history",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cronologia"
+          }
+        }
+      }
+    },
+    "library.recently_added": {
+      "extractionState": "manual",
+      "comment": "library — Recently added albums",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recently added"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiunti di recente"
+          }
+        }
+      }
+    },
+    "library.top_artists": {
+      "extractionState": "manual",
+      "comment": "library — Top artists row",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top artists"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Artisti principali"
+          }
+        }
+      }
+    },
+    "library.made_for_you": {
+      "extractionState": "manual",
+      "comment": "library — Made for you row",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Made for you"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creato per te"
+          }
+        }
+      }
+    },
+    "library.similar_artists": {
+      "extractionState": "manual",
+      "comment": "library — Artist page similar artists",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Similar artists"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Artisti simili"
+          }
+        }
+      }
+    },
+    "library.credits": {
+      "extractionState": "manual",
+      "comment": "library — Artist/album credits",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Credits"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crediti"
+          }
+        }
+      }
+    },
+    "library.show_credits": {
+      "extractionState": "manual",
+      "comment": "library — Credits button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show credits"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra crediti"
+          }
+        }
+      }
+    },
+    "library.no_albums_in_this_playlist_on": {
+      "extractionState": "manual",
+      "comment": "library — Playlist empty state",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No albums in this playlist on this phone yet."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun album di questa playlist è ancora su questo telefono."
+          }
+        }
+      }
+    },
+    "library.add_music_to_this_collection_o": {
+      "extractionState": "manual",
+      "comment": "library — Collection empty state",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add music to this collection on your phone."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi musica a questa collezione dal telefono."
+          }
+        }
+      }
+    },
+    "search.search_by_meaning": {
+      "extractionState": "manual",
+      "comment": "search — Lyrics/meaning search",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search by meaning"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca per significato"
+          }
+        }
+      }
+    },
+    "search.search_by_a_line_you_remember": {
+      "extractionState": "manual",
+      "comment": "search — Lyrics search subtitle",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search by a line you remember"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca con un verso che ricordi"
+          }
+        }
+      }
+    },
+    "search.clear_recent_searches": {
+      "extractionState": "manual",
+      "comment": "search — Clear searches button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear recent searches"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancella le ricerche recenti"
+          }
+        }
+      }
+    },
+    "search.recent_searches": {
+      "extractionState": "manual",
+      "comment": "search — Recent searches heading",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent searches"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ricerche recenti"
+          }
+        }
+      }
+    },
+    "search.no_results_found": {
+      "extractionState": "manual",
+      "comment": "search — No results state",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No results found"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun risultato"
+          }
+        }
+      }
+    },
+    "search.search_didn_t_finish_scanning": {
+      "extractionState": "manual",
+      "comment": "search — Search error",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search didn't finish scanning. Nothing was synced."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La ricerca non ha completato la scansione. Nulla è stato sincronizzato."
+          }
+        }
+      }
+    },
+    "search.only_songs_audiomuse_ai_has_an": {
+      "extractionState": "manual",
+      "comment": "search — Recording search limitation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only songs AudioMuse-AI has analyzed can be found."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si possono trovare solo i brani analizzati da AudioMuse-AI."
+          }
+        }
+      }
+    },
+    "search.it_may_be_too_quiet_record_aga": {
+      "extractionState": "manual",
+      "comment": "search — Recording search hint",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It may be too quiet. Record again closer to the music."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potrebbe essere troppo piano. Registra di nuovo, più vicino alla musica."
+          }
+        }
+      }
+    },
+    "search.find_a_song_playing_nearby": {
+      "extractionState": "manual",
+      "comment": "search — Search by Recording explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find a song playing nearby"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trova un brano che sta suonando nelle vicinanze"
+          }
+        }
+      }
+    },
+    "setup.start_setup": {
+      "extractionState": "manual",
+      "comment": "setup — Setup start button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start setup"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inizia la configurazione"
+          }
+        }
+      }
+    },
+    "setup.username_password": {
+      "extractionState": "manual",
+      "comment": "setup — Sign-in method",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Username & password"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome utente e password"
+          }
+        }
+      }
+    },
+    "setup.password": {
+      "extractionState": "manual",
+      "comment": "setup — Password field",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password"
+          }
+        }
+      }
+    },
+    "setup.api_token": {
+      "extractionState": "manual",
+      "comment": "setup — API token field",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API token"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token API"
+          }
+        }
+      }
+    },
+    "setup.test_connect": {
+      "extractionState": "manual",
+      "comment": "setup — Test connection button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test & connect"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prova e collega"
+          }
+        }
+      }
+    },
+    "setup.quick_connect": {
+      "extractionState": "manual",
+      "comment": "setup — Jellyfin Quick Connect",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick Connect"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connessione rapida"
+          }
+        }
+      }
+    },
+    "setup.skip_for_now": {
+      "extractionState": "manual",
+      "comment": "setup — Skip optional setup step",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip for now"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salta per ora"
+          }
+        }
+      }
+    },
+    "setup.preparing_your_music_library": {
+      "extractionState": "manual",
+      "comment": "setup — Setup progress notification",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparing your music library"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparazione della tua libreria musicale"
+          }
+        }
+      }
+    },
+    "setup.allow_local_network_access": {
+      "extractionState": "manual",
+      "comment": "setup — iOS Local Network permission step",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow Local Network access"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti l'accesso alla rete locale"
+          }
+        }
+      }
+    },
+    "setup.choose_your_music_server": {
+      "extractionState": "manual",
+      "comment": "setup — Setup step",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose your music server"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli il tuo server musicale"
+          }
+        }
+      }
+    },
+    "setup.connect_audiomuse_ai": {
+      "extractionState": "manual",
+      "comment": "setup — Setup step",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect AudioMuse-AI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collega AudioMuse-AI"
+          }
+        }
+      }
+    },
+    "setup.connect_your_music_server": {
+      "extractionState": "manual",
+      "comment": "setup — Setup step",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect your music server"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collega il tuo server musicale"
+          }
+        }
+      }
+    },
+    "setup.enter_its_address": {
+      "extractionState": "manual",
+      "comment": "setup — Address instruction",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter its address"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserisci il suo indirizzo"
+          }
+        }
+      }
+    },
+    "setup.demo_mode": {
+      "extractionState": "manual",
+      "comment": "setup — Explore without a server",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo Mode"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modalità demo"
+          }
+        }
+      }
+    },
+    "setup.no_server_yet_demo_mode_lets_y": {
+      "extractionState": "manual",
+      "comment": "setup — Demo Mode hint",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No server yet? Demo Mode lets you look around first."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niente server? Con la modalità demo puoi prima dare un'occhiata in giro."
+          }
+        }
+      }
+    },
+    "setup.sync_status": {
+      "extractionState": "manual",
+      "comment": "setup — Sync status screen",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync status"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stato di sincronizzazione"
+          }
+        }
+      }
+    },
+    "setup.sync_now": {
+      "extractionState": "manual",
+      "comment": "setup — Sync action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync now"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizza ora"
+          }
+        }
+      }
+    },
+    "setup.syncing": {
+      "extractionState": "manual",
+      "comment": "setup — Sync progress",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Syncing…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizzazione…"
+          }
+        }
+      }
+    },
+    "setup.import_listening_history": {
+      "extractionState": "manual",
+      "comment": "setup — Optional setup step",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import listening history"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importa la cronologia di ascolto"
+          }
+        }
+      }
+    },
+    "setup.discovery_ai": {
+      "extractionState": "manual",
+      "comment": "setup — Setup step for AI and suggestions",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discovery & AI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discovery e AI"
+          }
+        }
+      }
+    },
+    "setup.a_short_guide_shows_you_around": {
+      "extractionState": "manual",
+      "comment": "setup — First-run guide text",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A short guide shows you around while the sound analysis syncs"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una breve guida ti mostra le cose mentre l'analisi sonora si sincronizza"
+          }
+        }
+      }
+    },
+    "setup.tap_continue_while_setup_runs": {
+      "extractionState": "manual",
+      "comment": "setup — Setup hint",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap Continue while setup runs to start browsing"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tocca «Continua» mentre la configurazione è in corso per iniziare a esplorare"
+          }
+        }
+      }
+    },
+    "settings.about_help": {
+      "extractionState": "manual",
+      "comment": "settings — Settings section",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About & help"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informazioni e aiuto"
+          }
+        }
+      }
+    },
+    "settings.export_diagnostic_log": {
+      "extractionState": "manual",
+      "comment": "settings — Diagnostics action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export diagnostic log"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esporta log diagnostico"
+          }
+        }
+      }
+    },
+    "settings.libraries": {
+      "extractionState": "manual",
+      "comment": "settings — Settings section",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libraries"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Librerie"
+          }
+        }
+      }
+    },
+    "settings.exclude_from_keep_playing": {
+      "extractionState": "manual",
+      "comment": "settings — Pick-exclusion setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exclude from Keep playing"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escludi da Keep Playing"
+          }
+        }
+      }
+    },
+    "settings.songs_lumae_never_picks_on_its": {
+      "extractionState": "manual",
+      "comment": "settings — Pick-exclusion explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Songs Lumae never picks on its own"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brani che Lumae non sceglie mai da solo"
+          }
+        }
+      }
+    },
+    "settings.downloads": {
+      "extractionState": "manual",
+      "comment": "settings — Settings section",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloads"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download"
+          }
+        }
+      }
+    },
+    "settings.manage_downloads": {
+      "extractionState": "manual",
+      "comment": "settings — Downloads management",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manage downloads"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestisci i download"
+          }
+        }
+      }
+    },
+    "settings.download_over_wi_fi_only": {
+      "extractionState": "manual",
+      "comment": "settings — Download option",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download over Wi-Fi only"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scarica solo via Wi-Fi"
+          }
+        }
+      }
+    },
+    "settings.download_quality": {
+      "extractionState": "manual",
+      "comment": "settings — Download quality setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download quality"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qualità di download"
+          }
+        }
+      }
+    },
+    "settings.original": {
+      "extractionState": "manual",
+      "comment": "settings — Original quality option",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Originale"
+          }
+        }
+      }
+    },
+    "settings.full_library_mirror": {
+      "extractionState": "manual",
+      "comment": "settings — Offline mirror setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full library mirror"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia completa della libreria"
+          }
+        }
+      }
+    },
+    "settings.storage_location": {
+      "extractionState": "manual",
+      "comment": "settings — Downloads storage (Android; also iOS label)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storage location"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posizione di archiviazione"
+          }
+        }
+      }
+    },
+    "settings.playback": {
+      "extractionState": "manual",
+      "comment": "settings — Settings section",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Playback"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riproduzione"
+          }
+        }
+      }
+    },
+    "settings.buffer_ahead": {
+      "extractionState": "manual",
+      "comment": "settings — Pre-buffer next songs setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buffer ahead"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buffer anticipato"
+          }
+        }
+      }
+    },
+    "settings.offline_mode": {
+      "extractionState": "manual",
+      "comment": "settings — Offline mode tile",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline mode"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modalità offline"
+          }
+        }
+      }
+    },
+    "settings.auto": {
+      "extractionState": "manual",
+      "comment": "settings — Automatic offline mode",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatico"
+          }
+        }
+      }
+    },
+    "settings.on": {
+      "extractionState": "manual",
+      "comment": "settings — Toggle on state",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attivato"
+          }
+        }
+      }
+    },
+    "settings.off": {
+      "extractionState": "manual",
+      "comment": "settings — Toggle off state",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disattivato"
+          }
+        }
+      }
+    },
+    "settings.sound": {
+      "extractionState": "manual",
+      "comment": "settings — Settings section (Apple uses 'Audio')",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio"
+          }
+        }
+      }
+    },
+    "settings.smoothfade": {
+      "extractionState": "manual",
+      "comment": "settings — Brand crossfade name kept",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SmoothFade"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SmoothFade"
+          }
+        }
+      }
+    },
+    "settings.ease_loud_starts": {
+      "extractionState": "manual",
+      "comment": "settings — Loud-start easing setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ease loud starts"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attenua gli inizi forti"
+          }
+        }
+      }
+    },
+    "settings.a_loud_song_comes_in_gently_af": {
+      "extractionState": "manual",
+      "comment": "settings — Ease loud starts explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A loud song comes in gently after a quiet ending"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un brano forte entra dolcemente dopo una conclusione tranquilla"
+          }
+        }
+      }
+    },
+    "settings.parametric_eq": {
+      "extractionState": "manual",
+      "comment": "settings — Equalizer setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parametric EQ"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EQ parametrico"
+          }
+        }
+      }
+    },
+    "settings.volume": {
+      "extractionState": "manual",
+      "comment": "settings — Volume setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volume"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volume"
+          }
+        }
+      }
+    },
+    "settings.car_speakers": {
+      "extractionState": "manual",
+      "comment": "settings — Settings section",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Car & speakers"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto e diffusori"
+          }
+        }
+      }
+    },
+    "settings.network_speakers": {
+      "extractionState": "manual",
+      "comment": "settings — Speaker discovery setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network speakers"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diffusori di rete"
+          }
+        }
+      }
+    },
+    "settings.favorite_speakers": {
+      "extractionState": "manual",
+      "comment": "settings — Favorite speakers setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorite speakers"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diffusori preferiti"
+          }
+        }
+      }
+    },
+    "settings.play_on": {
+      "extractionState": "manual",
+      "comment": "settings — Casting/output picker",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play on"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riproduci su"
+          }
+        }
+      }
+    },
+    "settings.find_speakers": {
+      "extractionState": "manual",
+      "comment": "settings — Speaker discovery button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find speakers"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trova diffusori"
+          }
+        }
+      }
+    },
+    "settings.stealth_mode": {
+      "extractionState": "manual",
+      "comment": "settings — Private listening mode",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stealth mode"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modalità invisibile"
+          }
+        }
+      }
+    },
+    "settings.stealth": {
+      "extractionState": "manual",
+      "comment": "settings — Stealth short label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stealth"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invisibile"
+          }
+        }
+      }
+    },
+    "settings.keeps_a_listen_out_of_your_his": {
+      "extractionState": "manual",
+      "comment": "settings — Stealth explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps a listen out of your history, taste and scrobbles"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiene un ascolto fuori da cronologia, gusti e scrobble"
+          }
+        }
+      }
+    },
+    "settings.last_fm": {
+      "extractionState": "manual",
+      "comment": "settings — Scrobbling service name (proper noun)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last.fm"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last.fm"
+          }
+        }
+      }
+    },
+    "settings.banned_from_last_fm_scrobbling": {
+      "extractionState": "manual",
+      "comment": "settings — Scrobble state",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Banned from Last.fm scrobbling?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bandito dagli scrobble Last.fm?"
+          }
+        }
+      }
+    },
+    "settings.koito": {
+      "extractionState": "manual",
+      "comment": "settings — Listening-history service (proper noun)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koito"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koito"
+          }
+        }
+      }
+    },
+    "undertone.undertone": {
+      "extractionState": "manual",
+      "comment": "undertone — Focus/study/sleep music (brand name kept)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undertone"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undertone"
+          }
+        }
+      }
+    },
+    "undertone.focus_study_and_sleep_music_ke": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus, study and sleep music kept apart from your library"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Musica per concentrazione, studio e sonno, separata dalla tua libreria"
+          }
+        }
+      }
+    },
+    "undertone.presets": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone presets",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presets"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset"
+          }
+        }
+      }
+    },
+    "undertone.new_preset": {
+      "extractionState": "manual",
+      "comment": "undertone — New preset action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New preset"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuovo preset"
+          }
+        }
+      }
+    },
+    "undertone.this_evening": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone evening heading",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This evening"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stasera"
+          }
+        }
+      }
+    },
+    "undertone.off_the_record": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone off-the-record tagline",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off the record"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuori registro"
+          }
+        }
+      }
+    },
+    "undertone.timer": {
+      "extractionState": "manual",
+      "comment": "undertone — Session timer",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timer"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timer"
+          }
+        }
+      }
+    },
+    "undertone.alarm": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone alarm",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alarm"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sveglia"
+          }
+        }
+      }
+    },
+    "undertone.work": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone category",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Work"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavoro"
+          }
+        }
+      }
+    },
+    "undertone.sleep": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone category",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sleep"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonno"
+          }
+        }
+      }
+    },
+    "undertone.nap": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone category",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nap"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pisolino"
+          }
+        }
+      }
+    },
+    "undertone.study": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone category",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Study"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Studio"
+          }
+        }
+      }
+    },
+    "undertone.focus": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone category",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concentrazione"
+          }
+        }
+      }
+    },
+    "undertone.when_the_time_is_up": {
+      "extractionState": "manual",
+      "comment": "undertone — Timer end behavior",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When the time is up"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allo scadere del tempo"
+          }
+        }
+      }
+    },
+    "undertone.fades_out_or_finishes_the_trac": {
+      "extractionState": "manual",
+      "comment": "undertone — Timer explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fades out or finishes the track when the time is up"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sfuma o termina il brano allo scadere del tempo"
+          }
+        }
+      }
+    },
+    "undertone.use_undertone": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone enable setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Undertone"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa Undertone"
+          }
+        }
+      }
+    },
+    "undertone.how_to_prepare_your_music": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone in-app guide",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to prepare your music"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come preparare la tua musica"
+          }
+        }
+      }
+    },
+    "undertone.export_undertone_file": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone export",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Undertone file"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esporta file Undertone"
+          }
+        }
+      }
+    },
+    "undertone.read_the_library_again": {
+      "extractionState": "manual",
+      "comment": "undertone — Re-scan library action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the library again"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rileggi la libreria"
+          }
+        }
+      }
+    },
+    "undertone.spreadsheet_template": {
+      "extractionState": "manual",
+      "comment": "undertone — CSV template action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spreadsheet template"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modello foglio di calcolo"
+          }
+        }
+      }
+    },
+    "undertone.loops_seamlessly": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone track field",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loops seamlessly"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loop continuo"
+          }
+        }
+      }
+    },
+    "radio.lumae_radio": {
+      "extractionState": "manual",
+      "comment": "radio — Radio product name (proper noun)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae Radio"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae Radio"
+          }
+        }
+      }
+    },
+    "radio.set_up_lumae_radio_in_settings": {
+      "extractionState": "manual",
+      "comment": "radio — Radio empty state",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set up Lumae Radio in Settings."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configura Lumae Radio nelle Impostazioni."
+          }
+        }
+      }
+    },
+    "radio.station": {
+      "extractionState": "manual",
+      "comment": "radio — Radio station",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Station"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stazione"
+          }
+        }
+      }
+    },
+    "radio.ban": {
+      "extractionState": "manual",
+      "comment": "radio — Ban a song/station",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ban"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bandisci"
+          }
+        }
+      }
+    },
+    "radio.the_radio_keeps_its_saved_sche": {
+      "extractionState": "manual",
+      "comment": "radio — Radio schedules note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The radio keeps its saved schedules."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La radio conserva le sue programmazioni salvate."
+          }
+        }
+      }
+    },
+    "radio.the_radio_downloads_it_then_st": {
+      "extractionState": "manual",
+      "comment": "radio — Radio update note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The radio downloads it, then stops for a minute or two while it installs, and starts again by itself."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La radio lo scarica, si ferma per un minuto o due durante l'installazione e poi riparte da sola."
+          }
+        }
+      }
+    },
+    "radio.add_your_lumae_radio_by_its_ad": {
+      "extractionState": "manual",
+      "comment": "radio — Radio remote setup",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add your Lumae Radio by its address"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi la tua Lumae Radio con il suo indirizzo"
+          }
+        }
+      }
+    },
+    "ios-native.lumae_needs_access_to_your_loc": {
+      "extractionState": "manual",
+      "comment": "ios-native — NSLocalNetworkUsageDescription",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae needs access to your local network to find and connect to your music server."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae ha bisogno dell'accesso alla rete locale per trovare e collegarsi al tuo server musicale."
+          }
+        }
+      }
+    },
+    "ios-native.lumae_uses_the_microphone_only": {
+      "extractionState": "manual",
+      "comment": "ios-native — NSMicrophoneUsageDescription",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae uses the microphone only to find a song playing nearby, and the recording is never saved."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae usa il microfono solo per trovare un brano che sta suonando nelle vicinanze; la registrazione non viene mai salvata."
+          }
+        }
+      }
+    },
+    "ios-native.lumae_shows_what_s_playing_and": {
+      "extractionState": "manual",
+      "comment": "ios-native — Native controls permission/usage string",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae shows what's playing and lets you control playback from the widgets and CarPlay."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae mostra ciò che sta suonando e ti permette di controllare la riproduzione da widget e CarPlay."
+          }
+        }
+      }
+    },
+    "ios-native.play_pause": {
+      "extractionState": "manual",
+      "comment": "ios-native — Widget & CarPlay control",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play/Pause"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riproduci/Pausa"
+          }
+        }
+      }
+    },
+    "ios-native.next_track": {
+      "extractionState": "manual",
+      "comment": "ios-native — CarPlay/widget label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next track"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brano successivo"
+          }
+        }
+      }
+    },
+    "ios-native.previous_track": {
+      "extractionState": "manual",
+      "comment": "ios-native — CarPlay/widget label",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous track"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brano precedente"
+          }
+        }
+      }
+    },
+    "ios-native.now_playing": {
+      "extractionState": "manual",
+      "comment": "ios-native — CarPlay / widget title",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Now Playing"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In riproduzione"
+          }
+        }
+      }
+    },
+    "ios-native.lumae_radio_widget": {
+      "extractionState": "manual",
+      "comment": "ios-native — Home-screen widget name",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae Radio widget"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widget Lumae Radio"
+          }
+        }
+      }
+    },
+    "ios-native.what_the_radio_is_playing": {
+      "extractionState": "manual",
+      "comment": "ios-native — Widget description",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What the radio is playing"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ciò che la radio sta suonando"
+          }
+        }
+      }
+    },
+    "ios-native.what_s_new_in_lumae": {
+      "extractionState": "manual",
+      "comment": "ios-native — Changelog/notification title",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What's new in Lumae"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novità di Lumae"
+          }
+        }
+      }
+    },
+    "ios-native.update_ready": {
+      "extractionState": "manual",
+      "comment": "ios-native — OTA update notification",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update ready"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiornamento pronto"
+          }
+        }
+      }
+    },
+    "ios-native.playback_carries_on_until_it_i": {
+      "extractionState": "manual",
+      "comment": "ios-native — OTA update note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Playback carries on until it installs."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La riproduzione continua finché non viene installato."
+          }
+        }
+      }
+    },
+    "ios-native.your_music_library_is_ready": {
+      "extractionState": "manual",
+      "comment": "ios-native — Setup-complete notification",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your music library is ready"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tua libreria musicale è pronta"
+          }
+        }
+      }
+    },
+    "ios-native.sync_complete": {
+      "extractionState": "manual",
+      "comment": "ios-native — Sync notification",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync complete"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizzazione completata"
+          }
+        }
+      }
+    },
+    "ios-native.open_lumae": {
+      "extractionState": "manual",
+      "comment": "ios-native — Notification action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Lumae"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri Lumae"
+          }
+        }
+      }
+    },
+    "messages.your_library_is_ready_to_brows": {
+      "extractionState": "manual",
+      "comment": "messages — Setup completion text",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your library is ready to browse as it arrives."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tua libreria è pronta da esplorare man mano che arriva."
+          }
+        }
+      }
+    },
+    "messages.lumae_checks_both_servers_befo": {
+      "extractionState": "manual",
+      "comment": "messages — Setup safety note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae checks both servers before it changes anything on your phone."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae controlla entrambi i server prima di cambiare qualsiasi cosa sul tuo telefono."
+          }
+        }
+      }
+    },
+    "messages.nothing_on_this_phone_changes": {
+      "extractionState": "manual",
+      "comment": "messages — Sync safety note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing on this phone changes meanwhile."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nel frattempo non cambia nulla su questo telefono."
+          }
+        }
+      }
+    },
+    "messages.your_details_are_safe_on_this": {
+      "extractionState": "manual",
+      "comment": "messages — Sync error reassurance",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your details are safe on this phone, and Lumae tries again at the next sync."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I tuoi dati sono al sicuro su questo telefono e Lumae riprova alla prossima sincronizzazione."
+          }
+        }
+      }
+    },
+    "messages.streaming_and_sync_resume_when": {
+      "extractionState": "manual",
+      "comment": "messages — Reconnect note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Streaming and sync resume when it's done; downloads still play."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Streaming e sincronizzazione riprendono alla fine; i download continuano a funzionare nel frattempo."
+          }
+        }
+      }
+    },
+    "messages.update_jellyfin_downloads_stil": {
+      "extractionState": "manual",
+      "comment": "messages — Server update prompt",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Jellyfin; downloads still play meanwhile."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiorna Jellyfin; nel frattempo i download continuano a funzionare."
+          }
+        }
+      }
+    },
+    "messages.this_audiomuse_ai_uses_an_olde": {
+      "extractionState": "manual",
+      "comment": "messages — Version warning",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This AudioMuse-AI uses an older sync format, so sonic analysis waits until AudioMuse-AI is updated."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questa AudioMuse-AI usa un formato di sincronizzazione più vecchio: l'analisi sonora attende l'aggiornamento di AudioMuse-AI."
+          }
+        }
+      }
+    },
+    "messages.sonic_analysis_follows_by_itse": {
+      "extractionState": "manual",
+      "comment": "messages — Sync progress note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonic analysis follows by itself once AudioMuse-AI has finished checking it."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'analisi sonora arriva da sola appena AudioMuse-AI ha finito di controllarla."
+          }
+        }
+      }
+    },
+    "messages.sonic_analysis_is_still_being": {
+      "extractionState": "manual",
+      "comment": "messages — Sync progress note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonic analysis is still being prepared and syncs by itself in the background."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'analisi sonora è ancora in preparazione e si sincronizza da sola in background."
+          }
+        }
+      }
+    },
+    "messages.only_songs_audiomuse_ai_has_an": {
+      "extractionState": "manual",
+      "comment": "messages — Recording search note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only songs AudioMuse-AI has analyzed can be found by recording."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo i brani analizzati da AudioMuse-AI si possono trovare per registrazione."
+          }
+        }
+      }
+    },
+    "messages.check_that_this_account_can_op": {
+      "extractionState": "manual",
+      "comment": "messages — Sign-in error hint",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check that this account can open your libraries."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifica che questo account possa aprire le tue librerie."
+          }
+        }
+      }
+    },
+    "messages.at_least_one_jellyfin_library": {
+      "extractionState": "manual",
+      "comment": "messages — Jellyfin setup error",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At least one Jellyfin library is required for source verification."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serve almeno una libreria Jellyfin per la verifica della sorgente."
+          }
+        }
+      }
+    },
+    "messages.set_up_a_music_server_before_a": {
+      "extractionState": "manual",
+      "comment": "messages — Setup ordering error",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set up a music server before adding a second address."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imposta prima un server musicale, poi aggiungi un secondo indirizzo."
+          }
+        }
+      }
+    },
+    "messages.lumae_is_checking_your_jellyfi": {
+      "extractionState": "manual",
+      "comment": "messages — Server check progress",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae is checking your Jellyfin server."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae sta controllando il tuo server Jellyfin."
+          }
+        }
+      }
+    },
+    "messages.the_selected_audiomuse_ai_musi": {
+      "extractionState": "manual",
+      "comment": "messages — Server unavailable error",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The selected AudioMuse-AI music server is no longer available."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il server musicale AudioMuse-AI selezionato non è più disponibile."
+          }
+        }
+      }
+    },
+    "messages.your_earlier_history_is_intact": {
+      "extractionState": "manual",
+      "comment": "messages — Import recovery note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your earlier history is intact; try importing the file again to finish."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tua cronologia precedente è intatta: prova a importare di nuovo il file per terminare."
+          }
+        }
+      }
+    },
+    "messages.plays_lumae_sent_to_koito_are": {
+      "extractionState": "manual",
+      "comment": "messages — Import note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plays Lumae sent to Koito are skipped, so nothing is counted twice."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gli ascolti che Lumae ha inviato a Koito vengono saltati, così nulla viene contato due volte."
+          }
+        }
+      }
+    },
+    "messages.while_this_is_off_nothing_is_s": {
+      "extractionState": "manual",
+      "comment": "messages — Ratings sync explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "While this is off, nothing is sent or picked up, and ratings you change are sent when you turn it back on."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mentre è disattivato non viene inviato né ricevuto nulla; le valutazioni modificate vengono inviate quando lo riattivi."
+          }
+        }
+      }
+    },
+    "messages.keep_listening_and_new_ones_ar": {
+      "extractionState": "manual",
+      "comment": "messages — Pulse rest-day note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep listening, and new ones arrive tomorrow."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continua ad ascoltare: domani ne arrivano di nuovi."
+          }
+        }
+      }
+    },
+    "messages.evens_out_songs_at_a_comfortab": {
+      "extractionState": "manual",
+      "comment": "messages — Loudness explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evens out songs at a comfortable listening level."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pareggia i brani a un livello di ascolto confortevole."
+          }
+        }
+      }
+    },
+    "messages.touch_and_hold_then_drag_to_re": {
+      "extractionState": "manual",
+      "comment": "messages — Reorder hint",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touch and hold, then drag to reorder."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tieni premuto e trascina per riordinare."
+          }
+        }
+      }
+    },
+    "messages.touch_an_hour_to_play_what_it": {
+      "extractionState": "manual",
+      "comment": "messages — Week-hours hint",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touch an hour to play what it usually sounds like."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tocca un'ora per ascoltare com'era di solito."
+          }
+        }
+      }
+    },
+    "messages.the_sound_rises_over_30_second": {
+      "extractionState": "manual",
+      "comment": "messages — Alarm behavior note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The sound rises over 30 seconds. Snooze is 9 minutes."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il suono sale in 30 secondi. La pausa è di 9 minuti."
+          }
+        }
+      }
+    },
+    "messages.it_becomes_a_new_preset_save_t": {
+      "extractionState": "manual",
+      "comment": "messages — EQ preset note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It becomes a new preset; save the EQ to keep it."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diventa un nuovo preset: salva l'EQ per conservarlo."
+          }
+        }
+      }
+    },
+    "messages.the_model_stays_loaded_for_30": {
+      "extractionState": "manual",
+      "comment": "messages — On-device AI note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The model stays loaded for 30 minutes after use."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il modello resta caricato per 30 minuti dopo l'uso."
+          }
+        }
+      }
+    },
+    "messages.if_the_model_was_still_loading": {
+      "extractionState": "manual",
+      "comment": "messages — AI loading hint",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If the model was still loading, try again."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se il modello si stava ancora caricando, riprova."
+          }
+        }
+      }
+    },
+    "messages.its_model_and_configuration_de": {
+      "extractionState": "manual",
+      "comment": "messages — AI privacy note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its model and configuration decide whether they go anywhere else."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modello e configurazione decidono se i dati vengono inviati altrove."
+          }
+        }
+      }
+    },
+    "messages.save_it_as_a_vibe_and_come_bac": {
+      "extractionState": "manual",
+      "comment": "messages — Vibe saving note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save it as a vibe and come back to it anytime; with Lumae Analysis, your vibes follow you to your other phones."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvala come vibe e ritrovala quando vuoi: con Lumae Analysis le tue vibe ti seguono sugli altri telefoni."
+          }
+        }
+      }
+    },
+    "messages.open_the_queue_mix_music_you_c": {
+      "extractionState": "manual",
+      "comment": "messages — Vibe hub explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open the queue, mix music you choose in Palette Builder, or start from your last 90 days with Sonic Fingerprint."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri la coda, mescola musica a tua scelta con Palette Builder, o parti dagli ultimi 90 giorni con Sonic Fingerprint."
+          }
+        }
+      }
+    },
+    "messages.about_mood_compass_turns_words": {
+      "extractionState": "manual",
+      "comment": "messages — Vibe about text",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About Mood Compass turns words into a vibe. Palette Builder starts from music you choose, Sonic Fingerprint from your last 90 days. Everything you save is in Saved Vibes."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La sezione «Informazioni» spiega Mood Compass (parole → vibe), Palette Builder (musica a tua scelta) e Sonic Fingerprint (ultimi 90 giorni). Tutto ciò che salvi sta in Vibe salvate."
+          }
+        }
+      }
+    },
+    "messages.the_chain_builds_from_whatever": {
+      "extractionState": "manual",
+      "comment": "messages — Rabbit Hole note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The chain builds from whatever you pick."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La catena si costruisce da ciò che scegli."
+          }
+        }
+      }
+    },
+    "messages.preview_every_recommendation_b": {
+      "extractionState": "manual",
+      "comment": "messages — AI DJ note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preview every recommendation before choosing what to add."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anteprima di ogni raccomandazione prima di scegliere cosa aggiungere."
+          }
+        }
+      }
+    },
+    "messages.mood_compass_vibe_named_is_dup": {
+      "extractionState": "manual",
+      "comment": "messages — Duplicate vibe warning (%@ = name)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mood Compass vibe named \"%@\" is duplicated"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una vibe Mood Compass chiamata «%@» esiste già"
+          }
+        }
+      }
+    },
+    "messages.output_gain_must_be_from_0_thr": {
+      "extractionState": "manual",
+      "comment": "messages — EQ gain confirmation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output gain must be from 0 through +12 dB louder. Save it anyway?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il guadagno di uscita deve essere da 0 a +12 dB più alto. Salvare comunque?"
+          }
+        }
+      }
+    },
+    "messages.a_preset_can_have_up_to_10_fil": {
+      "extractionState": "manual",
+      "comment": "messages — EQ import limit note (source truncated in bundle)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A preset can have up to 10 filters; Lumae takes up to 10 or more to import"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un preset può avere fino a 10 filtri; Lumae ne importa fino a 10 o più"
+          }
+        }
+      }
+    },
+    "messages.downloads_are_already_using_th": {
+      "extractionState": "manual",
+      "comment": "messages — Storage note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloads are already using this storage location."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I download stanno già usando questa posizione di archiviazione."
+          }
+        }
+      }
+    },
+    "messages.sd_card_storage_isn_t_availabl": {
+      "extractionState": "manual",
+      "comment": "messages — Android-only storage note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SD card storage isn't available in this version of Lumae."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'archiviazione su scheda SD non è disponibile in questa versione di Lumae."
+          }
+        }
+      }
+    },
+    "messages.a_sonos_relay_works_with_navid": {
+      "extractionState": "manual",
+      "comment": "messages — Speaker relay note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Sonos relay works with Navidrome only."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un relay Sonos funziona solo con Navidrome."
+          }
+        }
+      }
+    },
+    "messages.change_it_on_your_phone_and_th": {
+      "extractionState": "manual",
+      "comment": "messages — Radio sync note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change it on your phone and the station follows; what you change here goes back to your phone."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiala dal telefono e la stazione la segue; ciò che cambi qui torna sul telefono."
+          }
+        }
+      }
+    },
+    "messages.the_server_didn_t_answer_like": {
+      "extractionState": "manual",
+      "comment": "messages — Server probe error",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The server didn't answer like Jellyfin 12."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il server non ha risposto come Jellyfin 12."
+          }
+        }
+      }
+    },
+    "messages.to_forget_it_choose_a_library": {
+      "extractionState": "manual",
+      "comment": "messages — Forget-library hint",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To forget it, choose a library on your music server first."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per rimuoverla, scegli prima una libreria sul tuo server musicale."
+          }
+        }
+      }
+    },
+    "messages.sync_audiomuse_ai_before_impor": {
+      "extractionState": "manual",
+      "comment": "messages — Import ordering hint",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync AudioMuse-AI before importing shared vibes."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizza AudioMuse-AI prima di importare vibe condivise."
+          }
+        }
+      }
+    },
+    "messages.albums_from_the_same_year_keep": {
+      "extractionState": "manual",
+      "comment": "messages — Shelf ordering note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albums from the same year keep the order you drag them in."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gli album dello stesso anno mantengono l'ordine in cui li trascini."
+          }
+        }
+      }
+    },
+    "messages.lumae_suggests_albums_that_sit": {
+      "extractionState": "manual",
+      "comment": "messages — Similar albums empty state (bundle: 'Lumae suggests albums that sit close to the ones you play most and the ones you gave five stars...' — reworded from two bundle fragments)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae suggests albums that sit close to the ones you play most and the ones you gave five stars. Play an album a few times and this page fills in."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumae suggerisce album vicini a quelli che ascolti di più e a quelli a cui hai dato cinque stelle. Ascolta un album qualche volta e questa pagina si riempie."
+          }
+        }
+      }
+    },
+    "messages.add_to_album_shelf": {
+      "extractionState": "manual",
+      "comment": "messages — Add-to-shelf action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add to Album Shelf"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi allo scaffale degli album"
+          }
+        }
+      }
+    },
+    "messages.remove_from_shelf": {
+      "extractionState": "manual",
+      "comment": "messages — Remove-from-shelf action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove from shelf"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimuovi dallo scaffale"
+          }
+        }
+      }
+    },
+    "messages.offline_lists_search_suggestio": {
+      "extractionState": "manual",
+      "comment": "messages — Offline mode explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline, lists, search, suggestions and the Vibe tools show only songs on this phone, and plays and ratings wait to reach your server."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline, liste, ricerca, suggerimenti e strumenti Vibe mostrano solo i brani su questo telefono; ascolti e valutazioni attendono di raggiungere il server."
+          }
+        }
+      }
+    },
+    "messages.what_you_keep_offline_yourself": {
+      "extractionState": "manual",
+      "comment": "messages — Smart downloads promise",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you keep offline yourself is never removed."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ciò che tieni offline tu non viene mai rimosso."
+          }
+        }
+      }
+    },
+    "messages.buffer_ahead_downloads_the_nex": {
+      "extractionState": "manual",
+      "comment": "messages — Buffer ahead explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buffer ahead downloads the next songs in the queue while you stream, so a tunnel or a dead spot doesn't stop the music."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il buffer anticipato scarica i brani successivi della coda durante lo streaming, così tunnel e zone senza copertura non fermano la musica."
+          }
+        }
+      }
+    },
+    "settings.this_phone": {
+      "extractionState": "manual",
+      "comment": "settings — Play-on target: phone output",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This phone"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questo telefono"
+          }
+        }
+      }
+    },
+    "settings.this_iphone": {
+      "extractionState": "manual",
+      "comment": "settings — Play-on target: iPhone output",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This iPhone"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questo iPhone"
+          }
+        }
+      }
+    },
+    "ios-native.continue_journey": {
+      "extractionState": "manual",
+      "comment": "ios-native — CarPlay/Android Auto continue",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue journey"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continua il viaggio"
+          }
+        }
+      }
+    },
+    "ios-native.up_next": {
+      "extractionState": "manual",
+      "comment": "ios-native — CarPlay Up Next button",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up Next"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prossimi"
+          }
+        }
+      }
+    },
+    "settings.resume_last_queue": {
+      "extractionState": "manual",
+      "comment": "settings — Playback resume setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume last queue"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riprendi l'ultima coda"
+          }
+        }
+      }
+    },
+    "settings.party_mode": {
+      "extractionState": "manual",
+      "comment": "settings — Fast crossfade mode",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Party mode"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modalità festa"
+          }
+        }
+      }
+    },
+    "settings.loudness_normalization": {
+      "extractionState": "manual",
+      "comment": "settings — Loudness leveling setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loudness normalization"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normalizzazione del volume"
+          }
+        }
+      }
+    },
+    "settings.quiet": {
+      "extractionState": "manual",
+      "comment": "settings — Loudness level preset",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quiet"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Piano"
+          }
+        }
+      }
+    },
+    "settings.normal": {
+      "extractionState": "manual",
+      "comment": "settings — Loudness level preset",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normale"
+          }
+        }
+      }
+    },
+    "settings.loud": {
+      "extractionState": "manual",
+      "comment": "settings — Loudness level preset",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loud"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forte"
+          }
+        }
+      }
+    },
+    "settings.album_loudness": {
+      "extractionState": "manual",
+      "comment": "settings — Whole-album balance setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Album loudness"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volume album"
+          }
+        }
+      }
+    },
+    "settings.track": {
+      "extractionState": "manual",
+      "comment": "settings — Per-track loudness option",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Track"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brano"
+          }
+        }
+      }
+    },
+    "settings.album": {
+      "extractionState": "manual",
+      "comment": "settings — Per-album loudness option",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Album"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Album"
+          }
+        }
+      }
+    },
+    "settings.taste_discovery": {
+      "extractionState": "manual",
+      "comment": "settings — Settings section",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taste & discovery"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gusti e scoperta"
+          }
+        }
+      }
+    },
+    "settings.ai_discovery": {
+      "extractionState": "manual",
+      "comment": "settings — AI service setup section",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI Discovery"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scoperta AI"
+          }
+        }
+      }
+    },
+    "settings.share_music_details": {
+      "extractionState": "manual",
+      "comment": "settings — AI titles permission setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share music details"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condividi i dettagli musicali"
+          }
+        }
+      }
+    },
+    "settings.discovery_sources": {
+      "extractionState": "manual",
+      "comment": "settings — Discovery sources setting",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discovery sources"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonti di scoperta"
+          }
+        }
+      }
+    },
+    "discover.quick_picks": {
+      "extractionState": "manual",
+      "comment": "discover — AI chat mode",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick picks"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scelte rapide"
+          }
+        }
+      }
+    },
+    "discover.build_the_mix": {
+      "extractionState": "manual",
+      "comment": "discover — AI DJ build action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build the mix"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea il mix"
+          }
+        }
+      }
+    },
+    "discover.lock_in": {
+      "extractionState": "manual",
+      "comment": "discover — AI DJ lock a song",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lock in"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocca"
+          }
+        }
+      }
+    },
+    "discover.more_like_this": {
+      "extractionState": "manual",
+      "comment": "discover — AI DJ steer action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More like this"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altro così"
+          }
+        }
+      }
+    },
+    "discover.play_the_set": {
+      "extractionState": "manual",
+      "comment": "discover — AI DJ start action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play the set"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riproduci la scaletta"
+          }
+        }
+      }
+    },
+    "discover.talk_to_the_dj": {
+      "extractionState": "manual",
+      "comment": "discover — AI DJ mid-set chat",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Talk to the DJ"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parla con il DJ"
+          }
+        }
+      }
+    },
+    "settings.servers_accounts": {
+      "extractionState": "manual",
+      "comment": "settings — Settings section",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servers & accounts"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server e account"
+          }
+        }
+      }
+    },
+    "settings.server_health": {
+      "extractionState": "manual",
+      "comment": "settings — Sync status row",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server health"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stato del server"
+          }
+        }
+      }
+    },
+    "settings.sync_health": {
+      "extractionState": "manual",
+      "comment": "settings — Sync status row",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync health"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stato di sincronizzazione"
+          }
+        }
+      }
+    },
+    "settings.diagnostics": {
+      "extractionState": "manual",
+      "comment": "settings — Settings subsection",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostics"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostica"
+          }
+        }
+      }
+    },
+    "settings.what_s_new": {
+      "extractionState": "manual",
+      "comment": "settings — Changelog entry point",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What's new"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novità"
+          }
+        }
+      }
+    },
+    "settings.version": {
+      "extractionState": "manual",
+      "comment": "settings — Version row",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versione"
+          }
+        }
+      }
+    },
+    "settings.report_an_issue": {
+      "extractionState": "manual",
+      "comment": "settings — Help action",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report an issue"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segnala un problema"
+          }
+        }
+      }
+    },
+    "discover.switch_from_quick_picks_to_ai": {
+      "extractionState": "manual",
+      "comment": "discover — AI DJ explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch from Quick picks to AI DJ for a whole set."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passa dalle scelte rapide all'AI DJ per una scaletta completa."
+          }
+        }
+      }
+    },
+    "discover.describe_a_moment_and_get_pick": {
+      "extractionState": "manual",
+      "comment": "discover — Discuss with AI explanation fragment",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "describe a moment and get picks from your library"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "descrivi un momento e ricevi scelte dalla tua libreria"
+          }
+        }
+      }
+    },
+    "messages.smaller_fixes_arrive_by_themse": {
+      "extractionState": "manual",
+      "comment": "messages — OTA updates explanation",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smaller fixes arrive by themselves: open Lumae, leave it open for about 20 seconds, then close and reopen it."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le correzioni più piccole arrivano da sole: apri Lumae, lascialo aperto per circa 20 secondi, poi chiudilo e riaprilo."
+          }
+        }
+      }
+    },
+    "messages.settings_travel_with_your_phon": {
+      "extractionState": "manual",
+      "comment": "messages — Backup/restore note (Android wording adapted)",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings travel with your phone's own backup, but sign-ins never do: after a restore, sign in again in Settings → Servers & accounts."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le impostazioni viaggiano con il backup del telefono, gli accessi mai: dopo un ripristino, accedi di nuovo in Impostazioni → Server e account."
+          }
+        }
+      }
+    },
+    "undertone.in_sessions_of_its_own_off_the": {
+      "extractionState": "manual",
+      "comment": "undertone — Undertone privacy note",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "in sessions of its own, off the record, and never mixes into your listening"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "in sessioni proprie, fuori registro, e non si mescola mai ai tuoi ascolti"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

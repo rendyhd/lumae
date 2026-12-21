@@ -1,0 +1,1112 @@
+/* common.home (common): Home */
+"common.home" = "Home";
+
+/* common.discover (common): Discover */
+"common.discover" = "Scopri";
+
+/* common.vibe (common): Vibe */
+"common.vibe" = "Vibe";
+
+/* common.library (common): Library */
+"common.library" = "Libreria";
+
+/* common.search (common): Search */
+"common.search" = "Cerca";
+
+/* common.settings (common): Settings */
+"common.settings" = "Impostazioni";
+
+/* common.play (common): Play */
+"common.play" = "Riproduci";
+
+/* common.pause (common): Pause */
+"common.pause" = "Pausa";
+
+/* common.next (common): Next */
+"common.next" = "Successiva";
+
+/* common.previous (common): Previous */
+"common.previous" = "Precedente";
+
+/* common.cancel (common): Cancel */
+"common.cancel" = "Annulla";
+
+/* common.save (common): Save */
+"common.save" = "Salva";
+
+/* common.done (common): Done */
+"common.done" = "Fatto";
+
+/* common.delete (common): Delete */
+"common.delete" = "Elimina";
+
+/* common.remove (common): Remove */
+"common.remove" = "Rimuovi";
+
+/* common.add (common): Add */
+"common.add" = "Aggiungi";
+
+/* common.edit (common): Edit */
+"common.edit" = "Modifica";
+
+/* common.undo (common): Undo */
+"common.undo" = "Annulla";
+
+/* common.retry (common): Retry */
+"common.retry" = "Riprova";
+
+/* common.continue (common): Continue */
+"common.continue" = "Continua";
+
+/* common.back (common): Back */
+"common.back" = "Indietro";
+
+/* common.close (common): Close */
+"common.close" = "Chiudi";
+
+/* common.share (common): Share */
+"common.share" = "Condividi";
+
+/* common.import (common): Import */
+"common.import" = "Importa";
+
+/* common.export (common): Export */
+"common.export" = "Esporta";
+
+/* common.download (common): Download */
+"common.download" = "Scarica";
+
+/* common.downloading (common): Downloading */
+"common.downloading" = "Download in corso";
+
+/* common.downloaded (common): Downloaded */
+"common.downloaded" = "Scaricato";
+
+/* common.favorites (common): Favorites */
+"common.favorites" = "Preferiti";
+
+/* common.albums (common): Albums */
+"common.albums" = "Album";
+
+/* common.artists (common): Artists */
+"common.artists" = "Artisti";
+
+/* common.tracks (common): Tracks */
+"common.tracks" = "Brani";
+
+/* common.playlists (common): Playlists */
+"common.playlists" = "Playlist";
+
+/* common.collections (common): Collections */
+"common.collections" = "Collezioni";
+
+/* common.ratings (common): Ratings */
+"common.ratings" = "Valutazioni";
+
+/* common.queue (common): Queue */
+"common.queue" = "Coda";
+
+/* common.lyrics (common): Lyrics */
+"common.lyrics" = "Testo";
+
+/* common.shuffle (common): Shuffle */
+"common.shuffle" = "Riproduci in ordine casuale";
+
+/* common.repeat (common): Repeat */
+"common.repeat" = "Ripeti";
+
+/* common.try_again (common): Try again */
+"common.try_again" = "Riprova";
+
+/* common.not_now (common): Not now */
+"common.not_now" = "Non ora";
+
+/* common.see_all (common): See all */
+"common.see_all" = "Vedi tutto";
+
+/* common.loading (common): Loading… */
+"common.loading" = "Caricamento…";
+
+/* common.skip (common): Skip */
+"common.skip" = "Salta";
+
+/* common.customize (common): Customize */
+"common.customize" = "Personalizza";
+
+/* common.sort (common): Sort */
+"common.sort" = "Ordina";
+
+/* common.filter (common): Filter */
+"common.filter" = "Filtra";
+
+/* common.view (common): View */
+"common.view" = "Vedi";
+
+/* common.tools (common): Tools */
+"common.tools" = "Strumenti";
+
+/* common.offline (common): Offline */
+"common.offline" = "Offline";
+
+/* home.good_morning (home): Good morning */
+"home.good_morning" = "Buongiorno";
+
+/* home.good_afternoon (home): Good afternoon */
+"home.good_afternoon" = "Buon pomeriggio";
+
+/* home.good_evening (home): Good evening */
+"home.good_evening" = "Buonasera";
+
+/* home.the_pulse (home): The Pulse */
+"home.the_pulse" = "The Pulse";
+
+/* home.skip (home): Skip */
+"home.skip" = "Salta";
+
+/* home.quick_vibe (home): Quick Vibe */
+"home.quick_vibe" = "Quick Vibe";
+
+/* home.instant_play (home): Instant Play */
+"home.instant_play" = "Instant Play";
+
+/* home.comfort_mixes (home): Comfort mixes */
+"home.comfort_mixes" = "Mix confortevoli";
+
+/* home.suggested_vibes (home): Suggested vibes */
+"home.suggested_vibes" = "Vibe suggerite";
+
+/* home.shift_the_vibe (home): SHIFT THE VIBE */
+"home.shift_the_vibe" = "CAMBIA LA VIBE";
+
+/* home.calm (home): Calm */
+"home.calm" = "Calmo";
+
+/* home.mellow (home): Mellow */
+"home.mellow" = "Morbido";
+
+/* home.active (home): Active */
+"home.active" = "Attivo";
+
+/* home.high (home): High */
+"home.high" = "Alto";
+
+/* home.picks_the_next_stretch_of_musi (home): Picks the next stretch of music. The track playing now keeps going. */
+"home.picks_the_next_stretch_of_musi" = "Sceglie il prossimo tratto di musica. Il brano in riproduzione continua.";
+
+/* home.search_tracks_albums_artists_p (home): Search tracks, albums, artists, playlists… */
+"home.search_tracks_albums_artists_p" = "Cerca brani, album, artisti, playlist…";
+
+/* home.your_twelve_favorites_one_tap (home): Your twelve favorites one tap away */
+"home.your_twelve_favorites_one_tap" = "I tuoi dodici preferiti a un tocco";
+
+/* home.nothing_here_yet_customize_add (home): Nothing here yet. Customize adds the albums, playlists and vibes you start most. */
+"home.nothing_here_yet_customize_add" = "Ancora niente qui. Con «Personalizza» aggiungi gli album,  le playlist e le vibe che avvii più spesso.";
+
+/* home.star_a_saved_vibe_to_keep_it_h (home): Star a saved vibe to keep it here. */
+"home.star_a_saved_vibe_to_keep_it_h" = "Metti una stellina a una vibe salvata per tenerla qui.";
+
+/* home.recently_played (home): Recently played */
+"home.recently_played" = "Ascoltati di recente";
+
+/* home.library_up_to_date (home): Library up to date */
+"home.library_up_to_date" = "Libreria aggiornata";
+
+/* home.welcome_back (home): Welcome back */
+"home.welcome_back" = "Bentornato";
+
+/* home.rediscover_the_music_you_alrea (home): Rediscover the music you already own */
+"home.rediscover_the_music_you_alrea" = "Riscopri la musica che hai già";
+
+/* discover.find_the_next_thing (discover): FIND THE NEXT THING */
+"discover.find_the_next_thing" = "TROVA LA PROSSIMA COSA";
+
+/* discover.discover (discover): Discover. */
+"discover.discover" = "Scopri.";
+
+/* discover.discuss_with_ai (discover): DISCUSS WITH AI */
+"discover.discuss_with_ai" = "PARLA CON L'AI";
+
+/* discover.tell_me_what_you_want_to_hear (discover): Tell me what you want to hear… */
+"discover.tell_me_what_you_want_to_hear" = "Dimmi cosa vuoi ascoltare…";
+
+/* discover.tell_me_what_you_want_to_hear_2 (discover): Tell me what you want to hear */
+"discover.tell_me_what_you_want_to_hear_2" = "Dimmi cosa vuoi ascoltare";
+
+/* discover.describe_a_mood_a_moment_or_a (discover): Describe a mood, a moment or a song, and Lumae finds what fits. */
+"discover.describe_a_mood_a_moment_or_a" = "Descrivi un'atmosfera,  un momento o un brano e Lumae trova ciò che si adatta.";
+
+/* discover.keep_the_conversation_going (discover): Keep the conversation going… */
+"discover.keep_the_conversation_going" = "Continua la conversazione…";
+
+/* discover.want_list (discover): Want List */
+"discover.want_list" = "Lista dei desideri";
+
+/* discover.wander (discover): Wander */
+"discover.wander" = "Esplora";
+
+/* discover.walk_outward_from_any_track (discover): Walk outward from any track */
+"discover.walk_outward_from_any_track" = "Allontanati a passi da qualsiasi brano";
+
+/* discover.sonic_bridge (discover): Sonic Bridge */
+"discover.sonic_bridge" = "Ponte Sonico";
+
+/* discover.get_from_one_track_to_another (discover): Get from one track to another */
+"discover.get_from_one_track_to_another" = "Passa da un brano all'altro";
+
+/* discover.memory_lane (discover): Memory Lane */
+"discover.memory_lane" = "Memory Lane";
+
+/* discover.rediscover_your_forgotten_obse (discover): Rediscover your forgotten obsessions */
+"discover.rediscover_your_forgotten_obse" = "Riscopri le tue ossessioni dimenticate";
+
+/* discover.rabbit_hole (discover): Rabbit Hole */
+"discover.rabbit_hole" = "Rabbit Hole";
+
+/* discover.build_a_playlist_one_song_at_a (discover): Build a playlist one song at a time */
+"discover.build_a_playlist_one_song_at_a" = "Costruisci una playlist un brano alla volta";
+
+/* discover.journeys (discover): Journeys */
+"discover.journeys" = "Viaggi";
+
+/* discover.keep_your_place_across_days (discover): Keep your place across days */
+"discover.keep_your_place_across_days" = "Mantieni il filo tra un giorno e l'altro";
+
+/* discover.search_by_recording (discover): Search by Recording */
+"discover.search_by_recording" = "Cerca per registrazione";
+
+/* discover.search_the_words (discover): Search the words */
+"discover.search_the_words" = "Cerca nelle parole";
+
+/* discover.find_a_song_by_a_line_you_reme (discover): Find a song by a line you remember */
+"discover.find_a_song_by_a_line_you_reme" = "Trova un brano da un verso che ricordi";
+
+/* discover.ai_dj (discover): AI DJ */
+"discover.ai_dj" = "AI DJ";
+
+/* discover.deep_listen (discover): Deep Listen */
+"discover.deep_listen" = "Ascolto profondo";
+
+/* vibe.build_feel (vibe): Build & feel. */
+"vibe.build_feel" = "Crea e senti.";
+
+/* vibe.favorites (vibe): Favorites */
+"vibe.favorites" = "Preferiti";
+
+/* vibe.mood_compass (vibe): Mood Compass */
+"vibe.mood_compass" = "Mood Compass";
+
+/* vibe.describe_a_vibe_in_words (vibe): Describe a vibe in words */
+"vibe.describe_a_vibe_in_words" = "Descrivi una vibe a parole";
+
+/* vibe.palette_builder (vibe): Palette Builder */
+"vibe.palette_builder" = "Palette Builder";
+
+/* vibe.mix_up_to_10_tracks_albums_pla (vibe): Mix up to 10 tracks, albums & playlists */
+"vibe.mix_up_to_10_tracks_albums_pla" = "Mescola fino a 10 brani, album e playlist";
+
+/* vibe.dna_vibe (vibe): DNA Vibe */
+"vibe.dna_vibe" = "DNA Vibe";
+
+/* vibe.shape_a_vibe_by_sonic_dna (vibe): Shape a vibe by Sonic DNA */
+"vibe.shape_a_vibe_by_sonic_dna" = "Crea una vibe con la Sonic DNA";
+
+/* vibe.sonic_fingerprint (vibe): Sonic Fingerprint */
+"vibe.sonic_fingerprint" = "Sonic Fingerprint";
+
+/* vibe.the_shape_of_your_last_90_days (vibe): The shape of your last 90 days */
+"vibe.the_shape_of_your_last_90_days" = "La forma dei tuoi ultimi 90 giorni";
+
+/* vibe.vibe_alchemy (vibe): Vibe Alchemy */
+"vibe.vibe_alchemy" = "Vibe Alchemy";
+
+/* vibe.saved_vibes (vibe): Saved Vibes */
+"vibe.saved_vibes" = "Vibe salvate";
+
+/* vibe.import (vibe): Import */
+"vibe.import" = "Importa";
+
+/* vibe.describe_the_vibe (vibe): Describe the vibe. */
+"vibe.describe_the_vibe" = "Descrivi la vibe.";
+
+/* vibe.a_rock_workout_or_melancholy_j (vibe): a rock workout, or melancholy jazz… */
+"vibe.a_rock_workout_or_melancholy_j" = "un allenamento rock, o jazz malinconico…";
+
+/* vibe.try (vibe): TRY: */
+"vibe.try" = "PROVA:";
+
+/* vibe.rock_workout (vibe): rock workout */
+"vibe.rock_workout" = "allenamento rock";
+
+/* vibe.melancholy_jazz (vibe): melancholy jazz */
+"vibe.melancholy_jazz" = "jazz malinconico";
+
+/* vibe.deep_focus (vibe): deep focus */
+"vibe.deep_focus" = "concentrazione profonda";
+
+/* vibe.long_drive (vibe): long drive */
+"vibe.long_drive" = "lungo viaggio";
+
+/* vibe.meaning (vibe): Meaning */
+"vibe.meaning" = "Significato";
+
+/* vibe.also_match_what_the_words_are (vibe): Also match what the words are about, picked out by your AI */
+"vibe.also_match_what_the_words_are" = "Abbina anche ciò di cui parlano le parole, scelto dalla tua AI";
+
+/* vibe.save_as_vibe (vibe): Save as vibe */
+"vibe.save_as_vibe" = "Salva come vibe";
+
+/* vibe.play_queue (vibe): Play queue */
+"vibe.play_queue" = "Riproduci la coda";
+
+/* vibe.compass (vibe): COMPASS */
+"vibe.compass" = "BUSSOLA";
+
+/* vibe.palette (vibe): PALETTE */
+"vibe.palette" = "PALETTE";
+
+/* vibe.dna (vibe): DNA */
+"vibe.dna" = "DNA";
+
+/* vibe.1_word (vibe): 1 WORD */
+"vibe.1_word" = "1 PAROLA";
+
+/* vibe.1_item (vibe): 1 ITEM */
+"vibe.1_item" = "1 ELEMENTO";
+
+/* vibe.10_dna_sliders (vibe): 10 DNA SLIDERS */
+"vibe.10_dna_sliders" = "10 CURSORI DNA";
+
+/* nowplaying.sonic_dna (nowplaying): Sonic DNA */
+"nowplaying.sonic_dna" = "Sonic DNA";
+
+/* nowplaying.see_the_song_s_ten_traits (nowplaying): See the song's ten traits */
+"nowplaying.see_the_song_s_ten_traits" = "Vedi le dieci caratteristiche del brano";
+
+/* nowplaying.approve (nowplaying): Approve */
+"nowplaying.approve" = "Approva";
+
+/* nowplaying.reject (nowplaying): Reject */
+"nowplaying.reject" = "Rifiuta";
+
+/* nowplaying.save_as_palette (nowplaying): Save as Palette */
+"nowplaying.save_as_palette" = "Salva come Palette";
+
+/* nowplaying.playing (nowplaying): Playing */
+"nowplaying.playing" = "In riproduzione";
+
+/* nowplaying.played (nowplaying): played */
+"nowplaying.played" = "già ascoltati";
+
+/* nowplaying.next (nowplaying): next */
+"nowplaying.next" = "successivi";
+
+/* nowplaying.the_journey (nowplaying): The journey. */
+"nowplaying.the_journey" = "Il viaggio.";
+
+/* nowplaying.queue_sonic_path (nowplaying): QUEUE - SONIC PATH */
+"nowplaying.queue_sonic_path" = "CODA - PERCORSO SONORO";
+
+/* nowplaying.steer (nowplaying): STEER */
+"nowplaying.steer" = "STIERA";
+
+/* nowplaying.find_more_music (nowplaying): Find more music */
+"nowplaying.find_more_music" = "Trova altra musica";
+
+/* nowplaying.similar_further_rediscover_alb (nowplaying): Similar, further, rediscover, album */
+"nowplaying.similar_further_rediscover_alb" = "Simili, più in là, riscopri, album";
+
+/* nowplaying.similar_songs (nowplaying): Similar songs */
+"nowplaying.similar_songs" = "Brani simili";
+
+/* nowplaying.go_further (nowplaying): Go further */
+"nowplaying.go_further" = "Vai oltre";
+
+/* nowplaying.rediscover (nowplaying): Rediscover */
+"nowplaying.rediscover" = "Riscopri";
+
+/* nowplaying.related_album (nowplaying): Related album */
+"nowplaying.related_album" = "Album correlato";
+
+/* nowplaying.brighter (nowplaying): Brighter */
+"nowplaying.brighter" = "Più luminoso";
+
+/* nowplaying.darker (nowplaying): Darker */
+"nowplaying.darker" = "Più scuro";
+
+/* nowplaying.calmer (nowplaying): Calmer */
+"nowplaying.calmer" = "Più calmo";
+
+/* nowplaying.intense (nowplaying): Intense */
+"nowplaying.intense" = "Intenso";
+
+/* nowplaying.keep_going_when_it_ends (nowplaying): Keep going when it ends */
+"nowplaying.keep_going_when_it_ends" = "Continua quando finisce";
+
+/* nowplaying.add_more_songs_when_the_queue (nowplaying): Add more songs when the queue runs low */
+"nowplaying.add_more_songs_when_the_queue" = "Aggiungi altri brani quando la coda si assottiglia";
+
+/* nowplaying.now (nowplaying): Now */
+"nowplaying.now" = "Ora";
+
+/* nowplaying.up_next (nowplaying): Up next */
+"nowplaying.up_next" = "Prossimi";
+
+/* discover.something_warm_and_acoustic_bu (discover): Something warm and acoustic, but not sleepy */
+"discover.something_warm_and_acoustic_bu" = "Qualcosa di caldo e acustico, ma non soporifero";
+
+/* library.album_shelf (library): Album Shelf */
+"library.album_shelf" = "Album Shelf";
+
+/* library.beyond_your_shelf (library): Beyond your shelf */
+"library.beyond_your_shelf" = "Oltre il tuo scaffale";
+
+/* library.artist_shelf (library): Artist Shelf */
+"library.artist_shelf" = "Artist Shelf";
+
+/* library.albums_you_own_but_forgot (library): Albums you own but forgot */
+"library.albums_you_own_but_forgot" = "Album che hai ma avevi dimenticato";
+
+/* library.smart_playlists (library): Smart playlists */
+"library.smart_playlists" = "Playlist intelligenti";
+
+/* library.smart_downloads (library): Smart downloads */
+"library.smart_downloads" = "Download intelligenti";
+
+/* library.collections (library): Collections */
+"library.collections" = "Collezioni";
+
+/* library.collection_order (library): Collection order */
+"library.collection_order" = "Ordine collezione";
+
+/* library.add_albums_or_tracks (library): Add albums or tracks */
+"library.add_albums_or_tracks" = "Aggiungi album o brani";
+
+/* library.keep_playing (library): Keep playing */
+"library.keep_playing" = "Keep Playing";
+
+/* library.journey (library): Journey */
+"library.journey" = "Viaggio";
+
+/* library.sonic_extend (library): Sonic Extend */
+"library.sonic_extend" = "Sonic Extend";
+
+/* library.extend_with_ai (library): Extend with AI */
+"library.extend_with_ai" = "Estendi con l'AI";
+
+/* library.view (library): VIEW */
+"library.view" = "VISTA";
+
+/* library.your_year_in_stripes (library): Your year in stripes */
+"library.your_year_in_stripes" = "Il tuo anno a strisce";
+
+/* library.your_year_in_music (library): Your year in music */
+"library.your_year_in_music" = "Il tuo anno in musica";
+
+/* library.recaps (library): Recaps */
+"library.recaps" = "Riepiloghi";
+
+/* library.history (library): History */
+"library.history" = "Cronologia";
+
+/* library.recently_added (library): Recently added */
+"library.recently_added" = "Aggiunti di recente";
+
+/* library.top_artists (library): Top artists */
+"library.top_artists" = "Artisti principali";
+
+/* library.made_for_you (library): Made for you */
+"library.made_for_you" = "Creato per te";
+
+/* library.similar_artists (library): Similar artists */
+"library.similar_artists" = "Artisti simili";
+
+/* library.credits (library): Credits */
+"library.credits" = "Crediti";
+
+/* library.show_credits (library): Show credits */
+"library.show_credits" = "Mostra crediti";
+
+/* library.no_albums_in_this_playlist_on (library): No albums in this playlist on this phone yet. */
+"library.no_albums_in_this_playlist_on" = "Nessun album di questa playlist è ancora su questo telefono.";
+
+/* library.add_music_to_this_collection_o (library): Add music to this collection on your phone. */
+"library.add_music_to_this_collection_o" = "Aggiungi musica a questa collezione dal telefono.";
+
+/* search.search_by_meaning (search): Search by meaning */
+"search.search_by_meaning" = "Cerca per significato";
+
+/* search.search_by_a_line_you_remember (search): Search by a line you remember */
+"search.search_by_a_line_you_remember" = "Cerca con un verso che ricordi";
+
+/* search.clear_recent_searches (search): Clear recent searches */
+"search.clear_recent_searches" = "Cancella le ricerche recenti";
+
+/* search.recent_searches (search): Recent searches */
+"search.recent_searches" = "Ricerche recenti";
+
+/* search.no_results_found (search): No results found */
+"search.no_results_found" = "Nessun risultato";
+
+/* search.search_didn_t_finish_scanning (search): Search didn't finish scanning. Nothing was synced. */
+"search.search_didn_t_finish_scanning" = "La ricerca non ha completato la scansione. Nulla è stato sincronizzato.";
+
+/* search.only_songs_audiomuse_ai_has_an (search): Only songs AudioMuse-AI has analyzed can be found. */
+"search.only_songs_audiomuse_ai_has_an" = "Si possono trovare solo i brani analizzati da AudioMuse-AI.";
+
+/* search.it_may_be_too_quiet_record_aga (search): It may be too quiet. Record again closer to the music. */
+"search.it_may_be_too_quiet_record_aga" = "Potrebbe essere troppo piano. Registra di nuovo, più vicino alla musica.";
+
+/* search.find_a_song_playing_nearby (search): Find a song playing nearby */
+"search.find_a_song_playing_nearby" = "Trova un brano che sta suonando nelle vicinanze";
+
+/* setup.start_setup (setup): Start setup */
+"setup.start_setup" = "Inizia la configurazione";
+
+/* setup.username_password (setup): Username & password */
+"setup.username_password" = "Nome utente e password";
+
+/* setup.password (setup): Password */
+"setup.password" = "Password";
+
+/* setup.api_token (setup): API token */
+"setup.api_token" = "Token API";
+
+/* setup.test_connect (setup): Test & connect */
+"setup.test_connect" = "Prova e collega";
+
+/* setup.quick_connect (setup): Quick Connect */
+"setup.quick_connect" = "Connessione rapida";
+
+/* setup.skip_for_now (setup): Skip for now */
+"setup.skip_for_now" = "Salta per ora";
+
+/* setup.preparing_your_music_library (setup): Preparing your music library */
+"setup.preparing_your_music_library" = "Preparazione della tua libreria musicale";
+
+/* setup.allow_local_network_access (setup): Allow Local Network access */
+"setup.allow_local_network_access" = "Consenti l'accesso alla rete locale";
+
+/* setup.choose_your_music_server (setup): Choose your music server */
+"setup.choose_your_music_server" = "Scegli il tuo server musicale";
+
+/* setup.connect_audiomuse_ai (setup): Connect AudioMuse-AI */
+"setup.connect_audiomuse_ai" = "Collega AudioMuse-AI";
+
+/* setup.connect_your_music_server (setup): Connect your music server */
+"setup.connect_your_music_server" = "Collega il tuo server musicale";
+
+/* setup.enter_its_address (setup): Enter its address */
+"setup.enter_its_address" = "Inserisci il suo indirizzo";
+
+/* setup.demo_mode (setup): Demo Mode */
+"setup.demo_mode" = "Modalità demo";
+
+/* setup.no_server_yet_demo_mode_lets_y (setup): No server yet? Demo Mode lets you look around first. */
+"setup.no_server_yet_demo_mode_lets_y" = "Niente server? Con la modalità demo puoi prima dare un'occhiata in giro.";
+
+/* setup.sync_status (setup): Sync status */
+"setup.sync_status" = "Stato di sincronizzazione";
+
+/* setup.sync_now (setup): Sync now */
+"setup.sync_now" = "Sincronizza ora";
+
+/* setup.syncing (setup): Syncing… */
+"setup.syncing" = "Sincronizzazione…";
+
+/* setup.import_listening_history (setup): Import listening history */
+"setup.import_listening_history" = "Importa la cronologia di ascolto";
+
+/* setup.discovery_ai (setup): Discovery & AI */
+"setup.discovery_ai" = "Discovery e AI";
+
+/* setup.a_short_guide_shows_you_around (setup): A short guide shows you around while the sound analysis syncs */
+"setup.a_short_guide_shows_you_around" = "Una breve guida ti mostra le cose mentre l'analisi sonora si sincronizza";
+
+/* setup.tap_continue_while_setup_runs (setup): Tap Continue while setup runs to start browsing */
+"setup.tap_continue_while_setup_runs" = "Tocca «Continua» mentre la configurazione è in corso per iniziare a esplorare";
+
+/* settings.about_help (settings): About & help */
+"settings.about_help" = "Informazioni e aiuto";
+
+/* settings.export_diagnostic_log (settings): Export diagnostic log */
+"settings.export_diagnostic_log" = "Esporta log diagnostico";
+
+/* settings.libraries (settings): Libraries */
+"settings.libraries" = "Librerie";
+
+/* settings.exclude_from_keep_playing (settings): Exclude from Keep playing */
+"settings.exclude_from_keep_playing" = "Escludi da Keep Playing";
+
+/* settings.songs_lumae_never_picks_on_its (settings): Songs Lumae never picks on its own */
+"settings.songs_lumae_never_picks_on_its" = "Brani che Lumae non sceglie mai da solo";
+
+/* settings.downloads (settings): Downloads */
+"settings.downloads" = "Download";
+
+/* settings.manage_downloads (settings): Manage downloads */
+"settings.manage_downloads" = "Gestisci i download";
+
+/* settings.download_over_wi_fi_only (settings): Download over Wi-Fi only */
+"settings.download_over_wi_fi_only" = "Scarica solo via Wi-Fi";
+
+/* settings.download_quality (settings): Download quality */
+"settings.download_quality" = "Qualità di download";
+
+/* settings.original (settings): Original */
+"settings.original" = "Originale";
+
+/* settings.full_library_mirror (settings): Full library mirror */
+"settings.full_library_mirror" = "Copia completa della libreria";
+
+/* settings.storage_location (settings): Storage location */
+"settings.storage_location" = "Posizione di archiviazione";
+
+/* settings.playback (settings): Playback */
+"settings.playback" = "Riproduzione";
+
+/* settings.buffer_ahead (settings): Buffer ahead */
+"settings.buffer_ahead" = "Buffer anticipato";
+
+/* settings.offline_mode (settings): Offline mode */
+"settings.offline_mode" = "Modalità offline";
+
+/* settings.auto (settings): Auto */
+"settings.auto" = "Automatico";
+
+/* settings.on (settings): On */
+"settings.on" = "Attivato";
+
+/* settings.off (settings): Off */
+"settings.off" = "Disattivato";
+
+/* settings.sound (settings): Sound */
+"settings.sound" = "Audio";
+
+/* settings.smoothfade (settings): SmoothFade */
+"settings.smoothfade" = "SmoothFade";
+
+/* settings.ease_loud_starts (settings): Ease loud starts */
+"settings.ease_loud_starts" = "Attenua gli inizi forti";
+
+/* settings.a_loud_song_comes_in_gently_af (settings): A loud song comes in gently after a quiet ending */
+"settings.a_loud_song_comes_in_gently_af" = "Un brano forte entra dolcemente dopo una conclusione tranquilla";
+
+/* settings.parametric_eq (settings): Parametric EQ */
+"settings.parametric_eq" = "EQ parametrico";
+
+/* settings.volume (settings): Volume */
+"settings.volume" = "Volume";
+
+/* settings.car_speakers (settings): Car & speakers */
+"settings.car_speakers" = "Auto e diffusori";
+
+/* settings.network_speakers (settings): Network speakers */
+"settings.network_speakers" = "Diffusori di rete";
+
+/* settings.favorite_speakers (settings): Favorite speakers */
+"settings.favorite_speakers" = "Diffusori preferiti";
+
+/* settings.play_on (settings): Play on */
+"settings.play_on" = "Riproduci su";
+
+/* settings.find_speakers (settings): Find speakers */
+"settings.find_speakers" = "Trova diffusori";
+
+/* settings.stealth_mode (settings): Stealth mode */
+"settings.stealth_mode" = "Modalità invisibile";
+
+/* settings.stealth (settings): Stealth */
+"settings.stealth" = "Invisibile";
+
+/* settings.keeps_a_listen_out_of_your_his (settings): Keeps a listen out of your history, taste and scrobbles */
+"settings.keeps_a_listen_out_of_your_his" = "Tiene un ascolto fuori da cronologia, gusti e scrobble";
+
+/* settings.last_fm (settings): Last.fm */
+"settings.last_fm" = "Last.fm";
+
+/* settings.banned_from_last_fm_scrobbling (settings): Banned from Last.fm scrobbling? */
+"settings.banned_from_last_fm_scrobbling" = "Bandito dagli scrobble Last.fm?";
+
+/* settings.koito (settings): Koito */
+"settings.koito" = "Koito";
+
+/* undertone.undertone (undertone): Undertone */
+"undertone.undertone" = "Undertone";
+
+/* undertone.focus_study_and_sleep_music_ke (undertone): Focus, study and sleep music kept apart from your library */
+"undertone.focus_study_and_sleep_music_ke" = "Musica per concentrazione, studio e sonno, separata dalla tua libreria";
+
+/* undertone.presets (undertone): Presets */
+"undertone.presets" = "Preset";
+
+/* undertone.new_preset (undertone): New preset */
+"undertone.new_preset" = "Nuovo preset";
+
+/* undertone.this_evening (undertone): This evening */
+"undertone.this_evening" = "Stasera";
+
+/* undertone.off_the_record (undertone): Off the record */
+"undertone.off_the_record" = "Fuori registro";
+
+/* undertone.timer (undertone): Timer */
+"undertone.timer" = "Timer";
+
+/* undertone.alarm (undertone): Alarm */
+"undertone.alarm" = "Sveglia";
+
+/* undertone.work (undertone): Work */
+"undertone.work" = "Lavoro";
+
+/* undertone.sleep (undertone): Sleep */
+"undertone.sleep" = "Sonno";
+
+/* undertone.nap (undertone): Nap */
+"undertone.nap" = "Pisolino";
+
+/* undertone.study (undertone): Study */
+"undertone.study" = "Studio";
+
+/* undertone.focus (undertone): Focus */
+"undertone.focus" = "Concentrazione";
+
+/* undertone.when_the_time_is_up (undertone): When the time is up */
+"undertone.when_the_time_is_up" = "Allo scadere del tempo";
+
+/* undertone.fades_out_or_finishes_the_trac (undertone): Fades out or finishes the track when the time is up */
+"undertone.fades_out_or_finishes_the_trac" = "Sfuma o termina il brano allo scadere del tempo";
+
+/* undertone.use_undertone (undertone): Use Undertone */
+"undertone.use_undertone" = "Usa Undertone";
+
+/* undertone.how_to_prepare_your_music (undertone): How to prepare your music */
+"undertone.how_to_prepare_your_music" = "Come preparare la tua musica";
+
+/* undertone.export_undertone_file (undertone): Export Undertone file */
+"undertone.export_undertone_file" = "Esporta file Undertone";
+
+/* undertone.read_the_library_again (undertone): Read the library again */
+"undertone.read_the_library_again" = "Rileggi la libreria";
+
+/* undertone.spreadsheet_template (undertone): Spreadsheet template */
+"undertone.spreadsheet_template" = "Modello foglio di calcolo";
+
+/* undertone.loops_seamlessly (undertone): Loops seamlessly */
+"undertone.loops_seamlessly" = "Loop continuo";
+
+/* radio.lumae_radio (radio): Lumae Radio */
+"radio.lumae_radio" = "Lumae Radio";
+
+/* radio.set_up_lumae_radio_in_settings (radio): Set up Lumae Radio in Settings. */
+"radio.set_up_lumae_radio_in_settings" = "Configura Lumae Radio nelle Impostazioni.";
+
+/* radio.station (radio): Station */
+"radio.station" = "Stazione";
+
+/* radio.ban (radio): Ban */
+"radio.ban" = "Bandisci";
+
+/* radio.the_radio_keeps_its_saved_sche (radio): The radio keeps its saved schedules. */
+"radio.the_radio_keeps_its_saved_sche" = "La radio conserva le sue programmazioni salvate.";
+
+/* radio.the_radio_downloads_it_then_st (radio): The radio downloads it, then stops for a minute or two while it installs, and starts again by itself. */
+"radio.the_radio_downloads_it_then_st" = "La radio lo scarica, si ferma per un minuto o due durante l'installazione e poi riparte da sola.";
+
+/* radio.add_your_lumae_radio_by_its_ad (radio): Add your Lumae Radio by its address */
+"radio.add_your_lumae_radio_by_its_ad" = "Aggiungi la tua Lumae Radio con il suo indirizzo";
+
+/* ios-native.lumae_needs_access_to_your_loc (ios-native): Lumae needs access to your local network to find and connect to your music server. */
+"ios-native.lumae_needs_access_to_your_loc" = "Lumae ha bisogno dell'accesso alla rete locale per trovare e collegarsi al tuo server musicale.";
+
+/* ios-native.lumae_uses_the_microphone_only (ios-native): Lumae uses the microphone only to find a song playing nearby, and the recording is never saved. */
+"ios-native.lumae_uses_the_microphone_only" = "Lumae usa il microfono solo per trovare un brano che sta suonando nelle vicinanze; la registrazione non viene mai salvata.";
+
+/* ios-native.lumae_shows_what_s_playing_and (ios-native): Lumae shows what's playing and lets you control playback from the widgets and CarPlay. */
+"ios-native.lumae_shows_what_s_playing_and" = "Lumae mostra ciò che sta suonando e ti permette di controllare la riproduzione da widget e CarPlay.";
+
+/* ios-native.play_pause (ios-native): Play/Pause */
+"ios-native.play_pause" = "Riproduci/Pausa";
+
+/* ios-native.next_track (ios-native): Next track */
+"ios-native.next_track" = "Brano successivo";
+
+/* ios-native.previous_track (ios-native): Previous track */
+"ios-native.previous_track" = "Brano precedente";
+
+/* ios-native.now_playing (ios-native): Now Playing */
+"ios-native.now_playing" = "In riproduzione";
+
+/* ios-native.lumae_radio_widget (ios-native): Lumae Radio widget */
+"ios-native.lumae_radio_widget" = "Widget Lumae Radio";
+
+/* ios-native.what_the_radio_is_playing (ios-native): What the radio is playing */
+"ios-native.what_the_radio_is_playing" = "Ciò che la radio sta suonando";
+
+/* ios-native.what_s_new_in_lumae (ios-native): What's new in Lumae */
+"ios-native.what_s_new_in_lumae" = "Novità di Lumae";
+
+/* ios-native.update_ready (ios-native): Update ready */
+"ios-native.update_ready" = "Aggiornamento pronto";
+
+/* ios-native.playback_carries_on_until_it_i (ios-native): Playback carries on until it installs. */
+"ios-native.playback_carries_on_until_it_i" = "La riproduzione continua finché non viene installato.";
+
+/* ios-native.your_music_library_is_ready (ios-native): Your music library is ready */
+"ios-native.your_music_library_is_ready" = "La tua libreria musicale è pronta";
+
+/* ios-native.sync_complete (ios-native): Sync complete */
+"ios-native.sync_complete" = "Sincronizzazione completata";
+
+/* ios-native.open_lumae (ios-native): Open Lumae */
+"ios-native.open_lumae" = "Apri Lumae";
+
+/* messages.your_library_is_ready_to_brows (messages): Your library is ready to browse as it arrives. */
+"messages.your_library_is_ready_to_brows" = "La tua libreria è pronta da esplorare man mano che arriva.";
+
+/* messages.lumae_checks_both_servers_befo (messages): Lumae checks both servers before it changes anything on your phone. */
+"messages.lumae_checks_both_servers_befo" = "Lumae controlla entrambi i server prima di cambiare qualsiasi cosa sul tuo telefono.";
+
+/* messages.nothing_on_this_phone_changes (messages): Nothing on this phone changes meanwhile. */
+"messages.nothing_on_this_phone_changes" = "Nel frattempo non cambia nulla su questo telefono.";
+
+/* messages.your_details_are_safe_on_this (messages): Your details are safe on this phone, and Lumae tries again at the next sync. */
+"messages.your_details_are_safe_on_this" = "I tuoi dati sono al sicuro su questo telefono e Lumae riprova alla prossima sincronizzazione.";
+
+/* messages.streaming_and_sync_resume_when (messages): Streaming and sync resume when it's done; downloads still play. */
+"messages.streaming_and_sync_resume_when" = "Streaming e sincronizzazione riprendono alla fine; i download continuano a funzionare nel frattempo.";
+
+/* messages.update_jellyfin_downloads_stil (messages): Update Jellyfin; downloads still play meanwhile. */
+"messages.update_jellyfin_downloads_stil" = "Aggiorna Jellyfin; nel frattempo i download continuano a funzionare.";
+
+/* messages.this_audiomuse_ai_uses_an_olde (messages): This AudioMuse-AI uses an older sync format, so sonic analysis waits until AudioMuse-AI is updated. */
+"messages.this_audiomuse_ai_uses_an_olde" = "Questa AudioMuse-AI usa un formato di sincronizzazione più vecchio: l'analisi sonora attende l'aggiornamento di AudioMuse-AI.";
+
+/* messages.sonic_analysis_follows_by_itse (messages): Sonic analysis follows by itself once AudioMuse-AI has finished checking it. */
+"messages.sonic_analysis_follows_by_itse" = "L'analisi sonora arriva da sola appena AudioMuse-AI ha finito di controllarla.";
+
+/* messages.sonic_analysis_is_still_being (messages): Sonic analysis is still being prepared and syncs by itself in the background. */
+"messages.sonic_analysis_is_still_being" = "L'analisi sonora è ancora in preparazione e si sincronizza da sola in background.";
+
+/* messages.only_songs_audiomuse_ai_has_an (messages): Only songs AudioMuse-AI has analyzed can be found by recording. */
+"messages.only_songs_audiomuse_ai_has_an" = "Solo i brani analizzati da AudioMuse-AI si possono trovare per registrazione.";
+
+/* messages.check_that_this_account_can_op (messages): Check that this account can open your libraries. */
+"messages.check_that_this_account_can_op" = "Verifica che questo account possa aprire le tue librerie.";
+
+/* messages.at_least_one_jellyfin_library (messages): At least one Jellyfin library is required for source verification. */
+"messages.at_least_one_jellyfin_library" = "Serve almeno una libreria Jellyfin per la verifica della sorgente.";
+
+/* messages.set_up_a_music_server_before_a (messages): Set up a music server before adding a second address. */
+"messages.set_up_a_music_server_before_a" = "Imposta prima un server musicale, poi aggiungi un secondo indirizzo.";
+
+/* messages.lumae_is_checking_your_jellyfi (messages): Lumae is checking your Jellyfin server. */
+"messages.lumae_is_checking_your_jellyfi" = "Lumae sta controllando il tuo server Jellyfin.";
+
+/* messages.the_selected_audiomuse_ai_musi (messages): The selected AudioMuse-AI music server is no longer available. */
+"messages.the_selected_audiomuse_ai_musi" = "Il server musicale AudioMuse-AI selezionato non è più disponibile.";
+
+/* messages.your_earlier_history_is_intact (messages): Your earlier history is intact; try importing the file again to finish. */
+"messages.your_earlier_history_is_intact" = "La tua cronologia precedente è intatta: prova a importare di nuovo il file per terminare.";
+
+/* messages.plays_lumae_sent_to_koito_are (messages): Plays Lumae sent to Koito are skipped, so nothing is counted twice. */
+"messages.plays_lumae_sent_to_koito_are" = "Gli ascolti che Lumae ha inviato a Koito vengono saltati, così nulla viene contato due volte.";
+
+/* messages.while_this_is_off_nothing_is_s (messages): While this is off, nothing is sent or picked up, and ratings you change are sent when you turn it back on. */
+"messages.while_this_is_off_nothing_is_s" = "Mentre è disattivato non viene inviato né ricevuto nulla; le valutazioni modificate vengono inviate quando lo riattivi.";
+
+/* messages.keep_listening_and_new_ones_ar (messages): Keep listening, and new ones arrive tomorrow. */
+"messages.keep_listening_and_new_ones_ar" = "Continua ad ascoltare: domani ne arrivano di nuovi.";
+
+/* messages.evens_out_songs_at_a_comfortab (messages): Evens out songs at a comfortable listening level. */
+"messages.evens_out_songs_at_a_comfortab" = "Pareggia i brani a un livello di ascolto confortevole.";
+
+/* messages.touch_and_hold_then_drag_to_re (messages): Touch and hold, then drag to reorder. */
+"messages.touch_and_hold_then_drag_to_re" = "Tieni premuto e trascina per riordinare.";
+
+/* messages.touch_an_hour_to_play_what_it (messages): Touch an hour to play what it usually sounds like. */
+"messages.touch_an_hour_to_play_what_it" = "Tocca un'ora per ascoltare com'era di solito.";
+
+/* messages.the_sound_rises_over_30_second (messages): The sound rises over 30 seconds. Snooze is 9 minutes. */
+"messages.the_sound_rises_over_30_second" = "Il suono sale in 30 secondi. La pausa è di 9 minuti.";
+
+/* messages.it_becomes_a_new_preset_save_t (messages): It becomes a new preset; save the EQ to keep it. */
+"messages.it_becomes_a_new_preset_save_t" = "Diventa un nuovo preset: salva l'EQ per conservarlo.";
+
+/* messages.the_model_stays_loaded_for_30 (messages): The model stays loaded for 30 minutes after use. */
+"messages.the_model_stays_loaded_for_30" = "Il modello resta caricato per 30 minuti dopo l'uso.";
+
+/* messages.if_the_model_was_still_loading (messages): If the model was still loading, try again. */
+"messages.if_the_model_was_still_loading" = "Se il modello si stava ancora caricando, riprova.";
+
+/* messages.its_model_and_configuration_de (messages): Its model and configuration decide whether they go anywhere else. */
+"messages.its_model_and_configuration_de" = "Modello e configurazione decidono se i dati vengono inviati altrove.";
+
+/* messages.save_it_as_a_vibe_and_come_bac (messages): Save it as a vibe and come back to it anytime; with Lumae Analysis, your vibes follow you to your other phones. */
+"messages.save_it_as_a_vibe_and_come_bac" = "Salvala come vibe e ritrovala quando vuoi: con Lumae Analysis le tue vibe ti seguono sugli altri telefoni.";
+
+/* messages.open_the_queue_mix_music_you_c (messages): Open the queue, mix music you choose in Palette Builder, or start from your last 90 days with Sonic Fingerprint. */
+"messages.open_the_queue_mix_music_you_c" = "Apri la coda, mescola musica a tua scelta con Palette Builder, o parti dagli ultimi 90 giorni con Sonic Fingerprint.";
+
+/* messages.about_mood_compass_turns_words (messages): About Mood Compass turns words into a vibe. Palette Builder starts from music you choose, Sonic Fingerprint from your last 90 days. Everything you save is in Saved Vibes. */
+"messages.about_mood_compass_turns_words" = "La sezione «Informazioni» spiega Mood Compass (parole → vibe), Palette Builder (musica a tua scelta) e Sonic Fingerprint (ultimi 90 giorni). Tutto ciò che salvi sta in Vibe salvate.";
+
+/* messages.the_chain_builds_from_whatever (messages): The chain builds from whatever you pick. */
+"messages.the_chain_builds_from_whatever" = "La catena si costruisce da ciò che scegli.";
+
+/* messages.preview_every_recommendation_b (messages): Preview every recommendation before choosing what to add. */
+"messages.preview_every_recommendation_b" = "Anteprima di ogni raccomandazione prima di scegliere cosa aggiungere.";
+
+/* messages.mood_compass_vibe_named_is_dup (messages): Mood Compass vibe named "%@" is duplicated */
+"messages.mood_compass_vibe_named_is_dup" = "Una vibe Mood Compass chiamata «%@» esiste già";
+
+/* messages.output_gain_must_be_from_0_thr (messages): Output gain must be from 0 through +12 dB louder. Save it anyway? */
+"messages.output_gain_must_be_from_0_thr" = "Il guadagno di uscita deve essere da 0 a +12 dB più alto. Salvare comunque?";
+
+/* messages.a_preset_can_have_up_to_10_fil (messages): A preset can have up to 10 filters; Lumae takes up to 10 or more to import */
+"messages.a_preset_can_have_up_to_10_fil" = "Un preset può avere fino a 10 filtri; Lumae ne importa fino a 10 o più";
+
+/* messages.downloads_are_already_using_th (messages): Downloads are already using this storage location. */
+"messages.downloads_are_already_using_th" = "I download stanno già usando questa posizione di archiviazione.";
+
+/* messages.sd_card_storage_isn_t_availabl (messages): SD card storage isn't available in this version of Lumae. */
+"messages.sd_card_storage_isn_t_availabl" = "L'archiviazione su scheda SD non è disponibile in questa versione di Lumae.";
+
+/* messages.a_sonos_relay_works_with_navid (messages): A Sonos relay works with Navidrome only. */
+"messages.a_sonos_relay_works_with_navid" = "Un relay Sonos funziona solo con Navidrome.";
+
+/* messages.change_it_on_your_phone_and_th (messages): Change it on your phone and the station follows; what you change here goes back to your phone. */
+"messages.change_it_on_your_phone_and_th" = "Cambiala dal telefono e la stazione la segue; ciò che cambi qui torna sul telefono.";
+
+/* messages.the_server_didn_t_answer_like (messages): The server didn't answer like Jellyfin 12. */
+"messages.the_server_didn_t_answer_like" = "Il server non ha risposto come Jellyfin 12.";
+
+/* messages.to_forget_it_choose_a_library (messages): To forget it, choose a library on your music server first. */
+"messages.to_forget_it_choose_a_library" = "Per rimuoverla, scegli prima una libreria sul tuo server musicale.";
+
+/* messages.sync_audiomuse_ai_before_impor (messages): Sync AudioMuse-AI before importing shared vibes. */
+"messages.sync_audiomuse_ai_before_impor" = "Sincronizza AudioMuse-AI prima di importare vibe condivise.";
+
+/* messages.albums_from_the_same_year_keep (messages): Albums from the same year keep the order you drag them in. */
+"messages.albums_from_the_same_year_keep" = "Gli album dello stesso anno mantengono l'ordine in cui li trascini.";
+
+/* messages.lumae_suggests_albums_that_sit (messages): Lumae suggests albums that sit close to the ones you play most and the ones you gave five stars. Play an album a few times and this page fills in. */
+"messages.lumae_suggests_albums_that_sit" = "Lumae suggerisce album vicini a quelli che ascolti di più e a quelli a cui hai dato cinque stelle. Ascolta un album qualche volta e questa pagina si riempie.";
+
+/* messages.add_to_album_shelf (messages): Add to Album Shelf */
+"messages.add_to_album_shelf" = "Aggiungi allo scaffale degli album";
+
+/* messages.remove_from_shelf (messages): Remove from shelf */
+"messages.remove_from_shelf" = "Rimuovi dallo scaffale";
+
+/* messages.offline_lists_search_suggestio (messages): Offline, lists, search, suggestions and the Vibe tools show only songs on this phone, and plays and ratings wait to reach your server. */
+"messages.offline_lists_search_suggestio" = "Offline, liste, ricerca, suggerimenti e strumenti Vibe mostrano solo i brani su questo telefono; ascolti e valutazioni attendono di raggiungere il server.";
+
+/* messages.what_you_keep_offline_yourself (messages): What you keep offline yourself is never removed. */
+"messages.what_you_keep_offline_yourself" = "Ciò che tieni offline tu non viene mai rimosso.";
+
+/* messages.buffer_ahead_downloads_the_nex (messages): Buffer ahead downloads the next songs in the queue while you stream, so a tunnel or a dead spot doesn't stop the music. */
+"messages.buffer_ahead_downloads_the_nex" = "Il buffer anticipato scarica i brani successivi della coda durante lo streaming, così tunnel e zone senza copertura non fermano la musica.";
+
+/* settings.this_phone (settings): This phone */
+"settings.this_phone" = "Questo telefono";
+
+/* settings.this_iphone (settings): This iPhone */
+"settings.this_iphone" = "Questo iPhone";
+
+/* ios-native.continue_journey (ios-native): Continue journey */
+"ios-native.continue_journey" = "Continua il viaggio";
+
+/* ios-native.up_next (ios-native): Up Next */
+"ios-native.up_next" = "Prossimi";
+
+/* settings.resume_last_queue (settings): Resume last queue */
+"settings.resume_last_queue" = "Riprendi l'ultima coda";
+
+/* settings.party_mode (settings): Party mode */
+"settings.party_mode" = "Modalità festa";
+
+/* settings.loudness_normalization (settings): Loudness normalization */
+"settings.loudness_normalization" = "Normalizzazione del volume";
+
+/* settings.quiet (settings): Quiet */
+"settings.quiet" = "Piano";
+
+/* settings.normal (settings): Normal */
+"settings.normal" = "Normale";
+
+/* settings.loud (settings): Loud */
+"settings.loud" = "Forte";
+
+/* settings.album_loudness (settings): Album loudness */
+"settings.album_loudness" = "Volume album";
+
+/* settings.track (settings): Track */
+"settings.track" = "Brano";
+
+/* settings.album (settings): Album */
+"settings.album" = "Album";
+
+/* settings.taste_discovery (settings): Taste & discovery */
+"settings.taste_discovery" = "Gusti e scoperta";
+
+/* settings.ai_discovery (settings): AI Discovery */
+"settings.ai_discovery" = "Scoperta AI";
+
+/* settings.share_music_details (settings): Share music details */
+"settings.share_music_details" = "Condividi i dettagli musicali";
+
+/* settings.discovery_sources (settings): Discovery sources */
+"settings.discovery_sources" = "Fonti di scoperta";
+
+/* discover.quick_picks (discover): Quick picks */
+"discover.quick_picks" = "Scelte rapide";
+
+/* discover.build_the_mix (discover): Build the mix */
+"discover.build_the_mix" = "Crea il mix";
+
+/* discover.lock_in (discover): Lock in */
+"discover.lock_in" = "Blocca";
+
+/* discover.more_like_this (discover): More like this */
+"discover.more_like_this" = "Altro così";
+
+/* discover.play_the_set (discover): Play the set */
+"discover.play_the_set" = "Riproduci la scaletta";
+
+/* discover.talk_to_the_dj (discover): Talk to the DJ */
+"discover.talk_to_the_dj" = "Parla con il DJ";
+
+/* settings.servers_accounts (settings): Servers & accounts */
+"settings.servers_accounts" = "Server e account";
+
+/* settings.server_health (settings): Server health */
+"settings.server_health" = "Stato del server";
+
+/* settings.sync_health (settings): Sync health */
+"settings.sync_health" = "Stato di sincronizzazione";
+
+/* settings.diagnostics (settings): Diagnostics */
+"settings.diagnostics" = "Diagnostica";
+
+/* settings.what_s_new (settings): What's new */
+"settings.what_s_new" = "Novità";
+
+/* settings.version (settings): Version */
+"settings.version" = "Versione";
+
+/* settings.report_an_issue (settings): Report an issue */
+"settings.report_an_issue" = "Segnala un problema";
+
+/* discover.switch_from_quick_picks_to_ai (discover): Switch from Quick picks to AI DJ for a whole set. */
+"discover.switch_from_quick_picks_to_ai" = "Passa dalle scelte rapide all'AI DJ per una scaletta completa.";
+
+/* discover.describe_a_moment_and_get_pick (discover): describe a moment and get picks from your library */
+"discover.describe_a_moment_and_get_pick" = "descrivi un momento e ricevi scelte dalla tua libreria";
+
+/* messages.smaller_fixes_arrive_by_themse (messages): Smaller fixes arrive by themselves: open Lumae, leave it open for about 20 seconds, then close and reopen it. */
+"messages.smaller_fixes_arrive_by_themse" = "Le correzioni più piccole arrivano da sole: apri Lumae, lascialo aperto per circa 20 secondi, poi chiudilo e riaprilo.";
+
+/* messages.settings_travel_with_your_phon (messages): Settings travel with your phone's own backup, but sign-ins never do: after a restore, sign in again in Settings → Servers & accounts. */
+"messages.settings_travel_with_your_phon" = "Le impostazioni viaggiano con il backup del telefono, gli accessi mai: dopo un ripristino, accedi di nuovo in Impostazioni → Server e account.";
+
+/* undertone.in_sessions_of_its_own_off_the (undertone): in sessions of its own, off the record, and never mixes into your listening */
+"undertone.in_sessions_of_its_own_off_the" = "in sessioni proprie, fuori registro, e non si mescola mai ai tuoi ascolti";
