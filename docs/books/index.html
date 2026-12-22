@@ -88,13 +88,13 @@
             on the phone the moment it moves, and the same sentence waits for you whether you listen or read.
           </p>
           <div class="p-actions">
-            <a class="p-btn" href="#status">Try it on Android</a>
+            <a class="p-btn" href="#status">Join the test</a>
             <a class="p-link" href="#listen-read">See how it works</a>
           </div>
         </div>
         <p class="p-needs">
-          Lumae Books is in testing: you can install it on Android now, and the iPhone test isn't open yet. It plays the
-          books on your own <a href="https://www.audiobookshelf.org">Audiobookshelf</a> or
+          Lumae Books is in testing, and you can join on Android or iPhone. It plays the books on your own
+          <a href="https://www.audiobookshelf.org">Audiobookshelf</a> or
           <a href="https://github.com/grimmory-tools/grimmory">Grimmory</a> server, or in a folder on your phone.
           <a href="#need">What you need</a>
         </p>
@@ -605,31 +605,82 @@
             </dd>
           </div>
         </dl>
-        <div class="p-split p-status" id="status">
-          <h3 class="p-setup-title">Lumae Books is in testing.</h3>
-          <div>
-            <p class="p-text">
-              On Android, install the test build from
-              <a href="https://github.com/rendyhd/lumaebooks/releases/latest">GitHub</a>, or
-              <a
-                href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lumae.books%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frendyhd%2Flumaebooks%22%2C%22author%22%3A%22rendyhd%22%2C%22name%22%3A%22Lumae%20Books%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22lumae-books-.*-universal%5C%5C%5C%5C.apk%5C%22%7D%22%7D"
-                >add it to Obtainium</a
-              >
-              to get each new build. It's the APK Google Play makes, signed with Google Play's key, so once Lumae Books is on
-              Google Play, the store updates it and keeps your books, places and settings.
-            </p>
-            <p class="p-text">
-              The iPhone test isn't open yet. When Lumae Books is in the App Store and on Google Play, it'll be here and in
-              <a href="../changelog/">What's new</a>.
-            </p>
-            <p class="p-actions">
-              <a class="p-btn" href="https://github.com/rendyhd/lumaebooks/releases/latest">Get the Android APK</a>
-              <a class="p-link" href="https://github.com/rendyhd/lumaebooks/issues">Report an issue</a>
-            </p>
-            <p class="p-note">
-              It's a separate app from Lumae Music, with its own library. You don't need one for the other.
-            </p>
-          </div>
+      </section>
+
+      <!-- Join the test: Google Play's closed test, or TestFlight -->
+      <section class="wrap p-sec" id="status" aria-labelledby="status-title">
+        <h2 id="status-title" class="p-mid">Join the test.</h2>
+        <p class="p-sub p-text">
+          Lumae Books isn't in the App Store or open to everyone on Google Play yet. When it is, it'll be here and in
+          <a href="../changelog/">What's new</a>.
+        </p>
+        <div class="p-setup" id="android">
+          <h3 class="p-setup-title">On Android</h3>
+          <ol class="p-steps" role="list">
+            <li>
+              <h4>Join the group</h4>
+              <p class="p-text">
+                Open the <a href="https://groups.google.com/g/lumae-books-beta">lumae-books-beta group</a> and tap
+                <strong>Join group</strong>. Use the Google account you use for Google Play on your phone. If it says you
+                don't have permission, sign in first.
+              </p>
+            </li>
+            <li>
+              <h4>Become a tester</h4>
+              <p class="p-text">
+                With the same account, open
+                <a href="https://play.google.com/apps/testing/com.lumae.books">the test on Google Play</a> and tap
+                <strong>Become a tester</strong>.
+              </p>
+            </li>
+            <li>
+              <h4>Install</h4>
+              <p>
+                Follow the link to Google Play on that page. If Google Play can't find Lumae Books yet, try again a little
+                later.
+              </p>
+            </li>
+          </ol>
+          <p class="p-note p-text">
+            Please stay in the test for at least 14 days: Google asks for that before Lumae Books can open to everyone. The
+            group shows me the email address you join with, and hides it from other members.
+            <a href="privacy/">Privacy</a>
+          </p>
+          <p class="p-note p-text">
+            Without Google Play, install the APK from
+            <a href="https://github.com/rendyhd/lumaebooks/releases/latest">GitHub</a>, or
+            <a
+              href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.lumae.books%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Frendyhd%2Flumaebooks%22%2C%22author%22%3A%22rendyhd%22%2C%22name%22%3A%22Lumae%20Books%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22lumae-books-.*-universal%5C%5C%5C%5C.apk%5C%22%7D%22%7D"
+              >add it to Obtainium</a
+            >
+            to get new builds as they're posted there. It's signed with Google Play's key, so you can switch to Google Play
+            later and keep your books, places and settings.
+          </p>
+        </div>
+        <div class="p-setup" id="iphone">
+          <h3 class="p-setup-title">On iPhone</h3>
+          <ol class="p-steps" role="list">
+            <li>
+              <h4>Get TestFlight</h4>
+              <p class="p-text">
+                Install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a>, Apple's app for test
+                builds, from the App Store.
+              </p>
+            </li>
+            <li>
+              <h4>Join and install</h4>
+              <p class="p-text">
+                On your iPhone, open <a href="https://testflight.apple.com/join/e2qkCZV2">the Lumae Books test</a>, tap
+                <strong>Accept</strong>, then <strong>Install</strong>. New builds arrive through TestFlight.
+              </p>
+            </li>
+          </ol>
+        </div>
+        <div class="p-release">
+          <p>Something wrong or missing? Tell me on GitHub.</p>
+          <p class="p-actions">
+            <a class="p-btn" href="https://github.com/rendyhd/lumaebooks/issues">Report an issue</a>
+          </p>
         </div>
       </section>
 
