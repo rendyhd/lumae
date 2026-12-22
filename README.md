@@ -188,8 +188,12 @@ Tip: if artists show album covers instead of photos, add `deezer` to Navidrome's
 **Behind a reverse proxy?** If AudioMuse-AI sits behind a proxy with its own
 sign-in (Traefik forward auth, Authelia, Authentik and the like), let these paths
 through without that sign-in. AudioMuse-AI still checks Lumae's own login on each
-of them. A blocked path answers with the proxy's sign-in page, and Lumae says
-"Couldn't ask AudioMuse-AI".
+of them. A blocked path answers with the proxy's sign-in page or an error such as
+404. Lumae then says "Couldn't ask AudioMuse-AI", "Lumae Analysis didn't answer"
+or, in older versions, "Can't check your Navidrome server".
+
+Navidrome behind such a proxy needs `/rest/*` let through. In Lumae, enter its
+plain address, without `/rest`.
 
 | Path | Method | Used for |
 | --- | --- | --- |
@@ -197,11 +201,12 @@ of them. A blocked path answers with the proxy's sign-in page, and Lumae says
 | `/api/sync` | GET | Syncing the sound analysis |
 | `/api/models` | GET | Which analyses AudioMuse-AI has run (lyrics, neural fingerprints) |
 | `/api/version` | GET | AudioMuse-AI's version, for Search by Recording |
+| `/api/clap/search` | POST | Finding songs by how they sound, in Mood Compass |
 | `/api/lyrics/search/text` | POST | Search by meaning: Mood Compass, Discover chat and Search |
 | `/api/lyrics/warmup` | POST | Loading the lyrics model before a meaning search |
 | `/api/recording_search/search` | POST | Search by Recording |
 | `/api/recording_search/warmup` | POST | Loading the recording model before a search |
-| `/plugins/lumae_analysis/api/*` | GET, POST | Lumae Analysis: catalog, profiles, collections, covers, shelves, Vibes and journeys |
+| `/plugins/lumae_analysis/api/*` | GET, POST, PATCH, PUT, DELETE | Lumae Analysis: catalog, profiles, collections, covers, shelves, Vibes and journeys |
 
 **Updating Lumae:** the App Store and Google Play update it like any other app,
 and Obtainium picks up each new APK. Smaller fixes arrive by themselves: open
