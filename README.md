@@ -206,6 +206,8 @@ plain address, without `/rest`.
 | `/api/lyrics/warmup` | POST | Loading the lyrics model before a meaning search |
 | `/api/recording_search/search` | POST | Search by Recording |
 | `/api/recording_search/warmup` | POST | Loading the recording model before a search |
+| `/api/recording_search/smart_fade` | POST | Smart Fade, in a coming version of Lumae: the order of the songs |
+| `/api/recording_search/transition` | GET | Smart Fade, in a coming version of Lumae: the mix between two songs |
 | `/plugins/lumae_analysis/api/*` | GET, POST, PATCH, PUT, DELETE | Lumae Analysis: catalog, profiles, collections, covers, shelves, Vibes and journeys |
 
 **Updating Lumae:** the App Store and Google Play update it like any other app,
