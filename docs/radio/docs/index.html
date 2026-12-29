@@ -88,7 +88,7 @@
         <header class="wrap doc-head">
           <p class="kicker kicker--teal">Lumae Radio guide</p>
           <h1>Install, set up and connect your radio</h1>
-          <p class="doc-meta">For Lumae Radio 0.7.0 · Updated December 11, 2026</p>
+          <p class="doc-meta">For Lumae Radio 0.8.0 · Updated December 29, 2026</p>
         </header>
         <div class="wrap doc">
           <nav class="doc-toc" data-toc aria-label="On this page">
@@ -132,10 +132,10 @@
             <h2 id="install">Install on the Pi</h2>
             <div class="release-card">
               <div class="release-head">
-                <p class="release-name">Lumae Radio <span class="release-id">0.7.0</span></p>
-                <p class="release-meta">December 11, 2026 · Raspberry Pi (64-bit) · 45 MB</p>
+                <p class="release-name">Lumae Radio <span class="release-id">0.8.0</span></p>
+                <p class="release-meta">December 29, 2026 · Raspberry Pi (64-bit) · 46 MB</p>
               </div>
-              <a class="btn btn--primary btn--small" href="https://github.com/rendyhd/lumae/releases/tag/radio-v0.7.0">Files on GitHub</a>
+              <a class="btn btn--primary btn--small" href="https://github.com/rendyhd/lumae/releases/tag/radio-v0.8.0">Files on GitHub</a>
             </div>
             <p>
               The radio installs over SSH. The files come from GitHub; the checks below come from this page, so a changed
@@ -159,8 +159,8 @@ sudo apt-get install -y --no-install-recommends python3 openssl ca-certificates 
               <li>
                 <h3>Download</h3>
                 <pre class="cmd"><code>mkdir -p ~/lumae-radio &amp;&amp; cd ~/lumae-radio
-r=lumae-radio-0.7.0-linux-arm64
-url=https://github.com/rendyhd/lumae/releases/download/radio-v0.7.0
+r=lumae-radio-0.8.0-linux-arm64
+url=https://github.com/rendyhd/lumae/releases/download/radio-v0.8.0
 for f in $r.tar.gz $r.manifest.json $r.manifest.sig $r.install.py release-key.pem; do
   curl -fLO "$url/$f"
 done</code></pre>
@@ -170,7 +170,7 @@ done</code></pre>
                 <p>Both lines must say <code>OK</code>. If either doesn't, stop and don't install.</p>
                 <pre class="cmd"><code>sha256sum -c &lt;&lt;'EOF'
 cccccba7914ad03c6f70c6e7c9a8daf350c3230717ac47fe589a8f90ca1d2ee4  release-key.pem
-5ce5749f02ec3689102496970c8acfa46cb67b13db5b5b2ad9623f3b071fe9ad  lumae-radio-0.7.0-linux-arm64.install.py
+b01f224f53aef6ad180c360df7dc7e7d7ae9baa0b6e146f7522828f4ec7230c6  lumae-radio-0.8.0-linux-arm64.install.py
 EOF</code></pre>
                 <p>Then keep the key where the installer looks for it. Every release is signed with it.</p>
                 <pre class="cmd"><code>sudo install -d -o root -g root -m 755 /etc/lumae-radio
@@ -206,8 +206,8 @@ sudo python3 -I -B $r.install.py $args --install</code></pre>
               <div class="req">
                 <dt>Archive</dt>
                 <dd>
-                  SHA-256 of <code>lumae-radio-0.7.0-linux-arm64.tar.gz</code>:
-                  <code class="hash">67be95c5469011e38dae6db459fc36caa1ecc1ec33c8fc18cb29d47c638d0deb</code>. The installer
+                  SHA-256 of <code>lumae-radio-0.8.0-linux-arm64.tar.gz</code>:
+                  <code class="hash">1b08e20329ceebcadaff320a04c4321015c89e4d4d97cb3e435119b0d76e921a</code>. The installer
                   checks it against the signed manifest itself.
                 </dd>
               </div>
@@ -251,8 +251,8 @@ sudo python3 -I -B $r.install.py $args --install</code></pre>
               From 0.5.1 the radio updates itself. Once a day it looks on GitHub for a newer release signed with the same key,
               and installs it when nothing is playing, or at night. It stops for a minute or two while it updates. If the new
               release doesn't start, keeps stopping or loses the sound, the radio goes back to the release it had and doesn't
-              install that one by itself again. On the radio's web page, Settings → Preferences →
-              <strong>Install updates automatically</strong> turns this off, and the Updates card has
+              install that one by itself again. On the radio's web page, Settings → This radio →
+              <strong>Install updates by itself</strong> turns this off, and the Updates card has
               <strong>Check for updates</strong> and <strong>Install update</strong>.
             </p>
             <p>
@@ -272,7 +272,7 @@ sudo python3 -I -B $r.install.py $args --install</code></pre>
             <h3>1. Make a key</h3>
             <p>
               In Lumae, open the radio's remote → ⋯ → The radio → Access → <strong>+ New key</strong> (or, on the radio's web
-              page, API access → Create a key). Tick <strong>Read</strong> and <strong>Control playback</strong>, and
+              page, Settings → Who can use it → Create a key). Tick <strong>Read</strong> and <strong>Control playback</strong>, and
               <strong>Stations</strong> too if you want Favor, Less, Rest and Ban. Copy the key, which starts with
               <code>lrk.</code>: the radio shows it only once. Home Assistant never uses the radio's password.
             </p>

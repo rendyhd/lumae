@@ -82,7 +82,7 @@
         <header class="wrap doc-head">
           <p class="kicker">Changelog</p>
           <h1>What’s new in Lumae</h1>
-          <p class="doc-meta">Updated December 11, 2026 · <a href="feed.xml">Atom feed</a></p>
+          <p class="doc-meta">Updated December 29, 2026 · <a href="feed.xml">Atom feed</a></p>
         </header>
         <div class="wrap doc">
           <nav class="doc-toc doc-toc--nested" data-toc aria-label="On this page">
@@ -118,6 +118,7 @@
                 <li>
                   <a href="#lumae-radio">Lumae Radio</a>
                   <ol role="list">
+                    <li><a href="#radio-0-8-0">0.8.0</a></li>
                     <li><a href="#radio-0-7-0">0.7.0</a></li>
                     <li><a href="#radio-0-6-18">0.6.18</a></li>
                     <li><a href="#radio-0-6-17">0.6.17</a></li>
@@ -583,6 +584,24 @@
             </section>
             <h2 id="lumae-radio">Lumae Radio</h2>
             <p>Radios on 0.5.1 or later update themselves within a day. The <a href="../radio/docs/#upgrade" rel="noopener">Lumae Radio guide</a> shows how to upgrade by hand.</p>
+            <section class="change" aria-labelledby="radio-0-8-0">
+              <header class="change-head">
+                <h3 id="radio-0-8-0">0.8.0</h3>
+                <p class="change-meta"><time datetime="2026-12-29">December 29, 2026</time> · <a href="https://github.com/rendyhd/lumae/releases/tag/radio-v0.8.0" rel="noopener">Files on GitHub</a></p>
+              </header>
+              <ul>
+              <li><strong>The music plays on while the memory card is busy.</strong> A library sync could keep the card busy for so long that the radio stopped in the middle of a song. It now keeps playing for up to 30 seconds without the card, and a sync writes more gently. The automatic sync waits until the radio has been off for two minutes, or a day at most; Sync now starts right away.</li>
+              <li><strong>A new station starts sooner.</strong> The station you’re listening to plays on until the next one has its first song ready, and every station keeps a few opening songs on the radio. While it starts, the radio says what it is doing.</li>
+              <li><strong>A new web page.</strong> Listen, Stations, Schedule and Settings, in dark and light. One tap on a station plays it, with Undo. Each station has its own covers and says in a sentence what it sounds like.</li>
+              <li><strong>Stations in plain words.</strong> A station opens as short sentences: what it sounds like, how it moves through the day, when it starts and how often songs repeat. The energy of the day is a line you drag.</li>
+              <li><strong>The week at a glance.</strong> Schedule shows when the radio plays as seven lines of 24 hours.</li>
+              <li><strong>Settings save themselves.</strong> Each one is saved as you change it, and you can change the sound output without stopping the station first: it stops, switches and plays on there.</li>
+              <li><strong>Name your radio.</strong> The name shows on its web page and in its browser tab.</li>
+              <li><strong>It tells you when the music stopped.</strong> Settings → This radio → Radio health says how often the music stopped by itself in the last 30 days, and when and why the last time.</li>
+              <li><strong>Easier to read and to use without a mouse.</strong> Stronger contrast, and the whole page works with a keyboard and a screen reader.</li>
+              </ul>
+              <p>The Lumae app gets matching radio screens in a later update. Until then its remote works as before.</p>
+            </section>
             <section class="change" aria-labelledby="radio-0-7-0">
               <header class="change-head">
                 <h3 id="radio-0-7-0">0.7.0</h3>

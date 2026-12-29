@@ -5,9 +5,28 @@
   <id>https://lumaemusic.app/changelog/</id>
   <link rel="self" type="application/atom+xml" href="https://lumaemusic.app/changelog/feed.xml" />
   <link rel="alternate" type="text/html" href="https://lumaemusic.app/changelog/" />
-  <updated>2026-12-11T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Lumae</name></author>
   <icon>https://lumaemusic.app/assets/img/brand/favicon-32.png</icon>
+  <entry>
+    <title>Lumae Radio · 0.8.0</title>
+    <id>https://lumaemusic.app/changelog/#radio-0-8-0</id>
+    <link rel="alternate" type="text/html" href="https://lumaemusic.app/changelog/#radio-0-8-0" />
+    <updated>2026-12-29T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;December 29, 2026 · &lt;a href=&quot;https://github.com/rendyhd/lumae/releases/tag/radio-v0.8.0&quot; rel=&quot;noopener&quot;&gt;Files on GitHub&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The music plays on while the memory card is busy.&lt;/strong&gt; A library sync could keep the card busy for so long that the radio stopped in the middle of a song. It now keeps playing for up to 30 seconds without the card, and a sync writes more gently. The automatic sync waits until the radio has been off for two minutes, or a day at most; Sync now starts right away.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A new station starts sooner.&lt;/strong&gt; The station you’re listening to plays on until the next one has its first song ready, and every station keeps a few opening songs on the radio. While it starts, the radio says what it is doing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A new web page.&lt;/strong&gt; Listen, Stations, Schedule and Settings, in dark and light. One tap on a station plays it, with Undo. Each station has its own covers and says in a sentence what it sounds like.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Stations in plain words.&lt;/strong&gt; A station opens as short sentences: what it sounds like, how it moves through the day, when it starts and how often songs repeat. The energy of the day is a line you drag.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The week at a glance.&lt;/strong&gt; Schedule shows when the radio plays as seven lines of 24 hours.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Settings save themselves.&lt;/strong&gt; Each one is saved as you change it, and you can change the sound output without stopping the station first: it stops, switches and plays on there.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Name your radio.&lt;/strong&gt; The name shows on its web page and in its browser tab.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It tells you when the music stopped.&lt;/strong&gt; Settings → This radio → Radio health says how often the music stopped by itself in the last 30 days, and when and why the last time.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Easier to read and to use without a mouse.&lt;/strong&gt; Stronger contrast, and the whole page works with a keyboard and a screen reader.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The Lumae app gets matching radio screens in a later update. Until then its remote works as before.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Lumae Radio · 0.7.0</title>
     <id>https://lumaemusic.app/changelog/#radio-0-7-0</id>

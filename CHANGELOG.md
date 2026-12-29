@@ -411,6 +411,22 @@ Android got these with 1.0.0 (38).
 
 Radios on 0.5.1 or later update themselves within a day. The [Lumae Radio guide](https://lumaemusic.app/radio/docs/#upgrade) shows how to upgrade by hand.
 
+### 0.8.0 {#radio-0-8-0}
+
+> December 29, 2026 · [Files on GitHub](https://github.com/rendyhd/lumae/releases/tag/radio-v0.8.0)
+
+- **The music plays on while the memory card is busy.** A library sync could keep the card busy for so long that the radio stopped in the middle of a song. It now keeps playing for up to 30 seconds without the card, and a sync writes more gently. The automatic sync waits until the radio has been off for two minutes, or a day at most; Sync now starts right away.
+- **A new station starts sooner.** The station you're listening to plays on until the next one has its first song ready, and every station keeps a few opening songs on the radio. While it starts, the radio says what it is doing.
+- **A new web page.** Listen, Stations, Schedule and Settings, in dark and light. One tap on a station plays it, with Undo. Each station has its own covers and says in a sentence what it sounds like.
+- **Stations in plain words.** A station opens as short sentences: what it sounds like, how it moves through the day, when it starts and how often songs repeat. The energy of the day is a line you drag.
+- **The week at a glance.** Schedule shows when the radio plays as seven lines of 24 hours.
+- **Settings save themselves.** Each one is saved as you change it, and you can change the sound output without stopping the station first: it stops, switches and plays on there.
+- **Name your radio.** The name shows on its web page and in its browser tab.
+- **It tells you when the music stopped.** Settings → This radio → Radio health says how often the music stopped by itself in the last 30 days, and when and why the last time.
+- **Easier to read and to use without a mouse.** Stronger contrast, and the whole page works with a keyboard and a screen reader.
+
+The Lumae app gets matching radio screens in a later update. Until then its remote works as before.
+
 ### 0.7.0 {#radio-0-7-0}
 
 > December 11, 2026 · [Files on GitHub](https://github.com/rendyhd/lumae/releases/tag/radio-v0.7.0)
