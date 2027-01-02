@@ -236,9 +236,9 @@ Tell me what Lumae recommended that felt surprisingly right, and what felt
 repetitive, slow or confusing.
 
 For problems, include your phone, your music server, AudioMuse-AI and Lumae
-Analysis versions, your library's rough size, and what you were doing. In the app, **Library ≡ → Settings → About & help → Export diagnostic log**
-saves a log with names, sign-ins
-and addresses removed; please email it rather than posting it in a public issue.
+Analysis versions, your library's rough size, and what you were doing. In the app,
+open Library, tap the gear, then **About & help → Export diagnostic log**. It saves a log with
+names, sign-ins and addresses removed; please email it rather than posting it in a public issue.
 
 **[Get it on the App Store](https://apps.apple.com/us/app/lumae-music/id6781763855)** ·
 **[Android](https://lumaemusic.app/download/#android)** ·
