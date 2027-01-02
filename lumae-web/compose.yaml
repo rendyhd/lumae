@@ -4,7 +4,6 @@
 #
 #   cp .env.example .env                       # then set PUBLIC_ORIGIN and TRUSTED_PROXIES
 #   mkdir -p secrets && openssl rand -hex 32 > secrets/lumae_web_key
-#   sudo chown 10001 secrets/lumae_web_key && sudo chmod 400 secrets/lumae_web_key
 #   docker compose up -d
 #   docker compose logs lumae-web              # the setupCode for the first sign-in
 #
@@ -13,8 +12,33 @@
 name: ${COMPOSE_PROJECT_NAME:-lumae-web}
 
 services:
+  # Runs once before Lumae Web, and again with every `docker compose up -d`: gives the key file to
+  # the container's user (uid 10001), readable by that user only, and exits. It has no network and
+  # may change a file's owner and mode, nothing else. A key file it can't change is left as it is.
+  key-access:
+    image: ${LUMAE_WEB_IMAGE:-ghcr.io/rendyhd/lumae-web:0.1.3}
+    user: '0:0'
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    cap_add: [CHOWN, FOWNER]
+    security_opt: ['no-new-privileges:true']
+    restart: 'no'
+    healthcheck: {disable: true}
+    entrypoint:
+      - node
+      - -e
+      - "const fs=require('fs');try{if(fs.statSync('/key').isFile()){fs.chownSync('/key',10001,10001);fs.chmodSync('/key',0o400)}}catch(e){console.error('Could not hand over the key file: '+e.code)}"
+    tmpfs: [/data]
+    volumes:
+      - type: bind
+        source: ${LUMAE_WEB_KEY_PATH:-./secrets/lumae_web_key}
+        target: /key
+
   lumae-web:
-    image: ${LUMAE_WEB_IMAGE:-ghcr.io/rendyhd/lumae-web:0.1.2}
+    depends_on:
+      key-access: {condition: service_completed_successfully}
+    image: ${LUMAE_WEB_IMAGE:-ghcr.io/rendyhd/lumae-web:0.1.3}
     read_only: true
     tmpfs:
       - /tmp:size=64m,mode=1777
@@ -72,5 +96,5 @@ volumes:
 
 secrets:
   lumae_web_key:
-    # Must be readable by the container's user (uid 10001).
+    # key-access (above) makes it readable by the container's user (uid 10001).
     file: ${LUMAE_WEB_KEY_PATH:-./secrets/lumae_web_key}
