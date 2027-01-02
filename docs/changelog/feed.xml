@@ -5,9 +5,23 @@
   <id>https://lumaemusic.app/changelog/</id>
   <link rel="self" type="application/atom+xml" href="https://lumaemusic.app/changelog/feed.xml" />
   <link rel="alternate" type="text/html" href="https://lumaemusic.app/changelog/" />
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <author><name>Lumae</name></author>
   <icon>https://lumaemusic.app/assets/img/brand/favicon-32.png</icon>
+  <entry>
+    <title>Lumae Radio · 0.8.2</title>
+    <id>https://lumaemusic.app/changelog/#radio-0-8-2</id>
+    <link rel="alternate" type="text/html" href="https://lumaemusic.app/changelog/#radio-0-8-2" />
+    <updated>2027-01-02T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;January 2, 2027 · &lt;a href=&quot;https://github.com/rendyhd/lumae/releases/tag/radio-v0.8.2&quot; rel=&quot;noopener&quot;&gt;Files on GitHub&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;A radio on 0.8.0 updates itself. &lt;strong&gt;A radio on 0.7.0 or older can’t take this release by itself: upgrade it by hand once&lt;/strong&gt;, with the &lt;a href=&quot;https://lumaemusic.app/radio/docs/#upgrade&quot; rel=&quot;noopener&quot;&gt;guide’s upgrade command&lt;/a&gt;. Your stations, history and settings stay.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Changing station is quick on a Raspberry Pi too.&lt;/strong&gt; In 0.8.0 the radio often stopped the old station first and then needed 14 seconds or more. The station you’re listening to now plays on until the next one has its first song ready.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Skip, Stop and the volume work right away while a station loads.&lt;/strong&gt; After you switched a library on or off, they could wait for as long as 20 seconds.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A library sync writes far less to the memory card.&lt;/strong&gt; The radio now writes the songs that changed, not the whole library every time.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Party mode is hidden for now.&lt;/strong&gt; If it was on, the radio fades as it does without it.&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Lumae Music · December 30, 2026</title>
     <id>https://lumaemusic.app/changelog/#music-2026-12-30</id>

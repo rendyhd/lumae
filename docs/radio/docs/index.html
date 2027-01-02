@@ -88,7 +88,7 @@
         <header class="wrap doc-head">
           <p class="kicker kicker--teal">Lumae Radio guide</p>
           <h1>Install, set up and connect your radio</h1>
-          <p class="doc-meta">For Lumae Radio 0.8.0 · Updated December 29, 2026</p>
+          <p class="doc-meta">For Lumae Radio 0.8.2 · Updated January 2, 2027</p>
         </header>
         <div class="wrap doc">
           <nav class="doc-toc" data-toc aria-label="On this page">
@@ -132,10 +132,10 @@
             <h2 id="install">Install on the Pi</h2>
             <div class="release-card">
               <div class="release-head">
-                <p class="release-name">Lumae Radio <span class="release-id">0.8.0</span></p>
-                <p class="release-meta">December 29, 2026 · Raspberry Pi (64-bit) · 46 MB</p>
+                <p class="release-name">Lumae Radio <span class="release-id">0.8.2</span></p>
+                <p class="release-meta">January 2, 2027 · Raspberry Pi (64-bit) · 46 MB</p>
               </div>
-              <a class="btn btn--primary btn--small" href="https://github.com/rendyhd/lumae/releases/tag/radio-v0.8.0">Files on GitHub</a>
+              <a class="btn btn--primary btn--small" href="https://github.com/rendyhd/lumae/releases/tag/radio-v0.8.2">Files on GitHub</a>
             </div>
             <p>
               The radio installs over SSH. The files come from GitHub; the checks below come from this page, so a changed
@@ -159,8 +159,8 @@ sudo apt-get install -y --no-install-recommends python3 openssl ca-certificates 
               <li>
                 <h3>Download</h3>
                 <pre class="cmd"><code>mkdir -p ~/lumae-radio &amp;&amp; cd ~/lumae-radio
-r=lumae-radio-0.8.0-linux-arm64
-url=https://github.com/rendyhd/lumae/releases/download/radio-v0.8.0
+r=lumae-radio-0.8.2-linux-arm64
+url=https://github.com/rendyhd/lumae/releases/download/radio-v0.8.2
 for f in $r.tar.gz $r.manifest.json $r.manifest.sig $r.install.py release-key.pem; do
   curl -fLO "$url/$f"
 done</code></pre>
@@ -170,7 +170,7 @@ done</code></pre>
                 <p>Both lines must say <code>OK</code>. If either doesn't, stop and don't install.</p>
                 <pre class="cmd"><code>sha256sum -c &lt;&lt;'EOF'
 cccccba7914ad03c6f70c6e7c9a8daf350c3230717ac47fe589a8f90ca1d2ee4  release-key.pem
-b01f224f53aef6ad180c360df7dc7e7d7ae9baa0b6e146f7522828f4ec7230c6  lumae-radio-0.8.0-linux-arm64.install.py
+b01f224f53aef6ad180c360df7dc7e7d7ae9baa0b6e146f7522828f4ec7230c6  lumae-radio-0.8.2-linux-arm64.install.py
 EOF</code></pre>
                 <p>Then keep the key where the installer looks for it. Every release is signed with it.</p>
                 <pre class="cmd"><code>sudo install -d -o root -g root -m 755 /etc/lumae-radio
@@ -206,8 +206,8 @@ sudo python3 -I -B $r.install.py $args --install</code></pre>
               <div class="req">
                 <dt>Archive</dt>
                 <dd>
-                  SHA-256 of <code>lumae-radio-0.8.0-linux-arm64.tar.gz</code>:
-                  <code class="hash">1b08e20329ceebcadaff320a04c4321015c89e4d4d97cb3e435119b0d76e921a</code>. The installer
+                  SHA-256 of <code>lumae-radio-0.8.2-linux-arm64.tar.gz</code>:
+                  <code class="hash">426affaa324ee5cc9f2ba1b7e1415b951cfcc1c88c086048661f52ec65a17c6b</code>. The installer
                   checks it against the signed manifest itself.
                 </dd>
               </div>
@@ -256,7 +256,7 @@ sudo python3 -I -B $r.install.py $args --install</code></pre>
               <strong>Check for updates</strong> and <strong>Install update</strong>.
             </p>
             <p>
-              A radio on 0.5.0 or earlier doesn't have this yet: upgrade it by hand once. Download and check the new release as
+              A radio on 0.7.0 or earlier can't take this release by itself: upgrade it by hand once. Download and check the new release as
               above (the key stays where it is), then run the installed installer. Your stations, history and settings stay; the
               installer keeps a copy of the databases first.
             </p>

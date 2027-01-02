@@ -82,7 +82,7 @@
         <header class="wrap doc-head">
           <p class="kicker">Changelog</p>
           <h1>What’s new in Lumae</h1>
-          <p class="doc-meta">Updated December 30, 2026 · <a href="feed.xml">Atom feed</a></p>
+          <p class="doc-meta">Updated January 2, 2027 · <a href="feed.xml">Atom feed</a></p>
         </header>
         <div class="wrap doc">
           <nav class="doc-toc doc-toc--nested" data-toc aria-label="On this page">
@@ -122,6 +122,7 @@
                 <li>
                   <a href="#lumae-radio">Lumae Radio</a>
                   <ol role="list">
+                    <li><a href="#radio-0-8-2">0.8.2</a></li>
                     <li><a href="#radio-0-8-0">0.8.0</a></li>
                     <li><a href="#radio-0-7-0">0.7.0</a></li>
                     <li><a href="#radio-0-6-18">0.6.18</a></li>
@@ -695,7 +696,20 @@
               </ul>
             </section>
             <h2 id="lumae-radio">Lumae Radio</h2>
-            <p>Radios on 0.5.1 or later update themselves within a day. The <a href="../radio/docs/#upgrade" rel="noopener">Lumae Radio guide</a> shows how to upgrade by hand.</p>
+            <p>Radios on 0.8.0 or later update themselves within a day; an older one needs one upgrade by hand first. The <a href="../radio/docs/#upgrade" rel="noopener">Lumae Radio guide</a> shows how to upgrade by hand.</p>
+            <section class="change" aria-labelledby="radio-0-8-2">
+              <header class="change-head">
+                <h3 id="radio-0-8-2">0.8.2</h3>
+                <p class="change-meta"><time datetime="2027-01-02">January 2, 2027</time> · <a href="https://github.com/rendyhd/lumae/releases/tag/radio-v0.8.2" rel="noopener">Files on GitHub</a></p>
+              </header>
+              <p>A radio on 0.8.0 updates itself. <strong>A radio on 0.7.0 or older can’t take this release by itself: upgrade it by hand once</strong>, with the <a href="../radio/docs/#upgrade" rel="noopener">guide’s upgrade command</a>. Your stations, history and settings stay.</p>
+              <ul>
+              <li><strong>Changing station is quick on a Raspberry Pi too.</strong> In 0.8.0 the radio often stopped the old station first and then needed 14 seconds or more. The station you’re listening to now plays on until the next one has its first song ready.</li>
+              <li><strong>Skip, Stop and the volume work right away while a station loads.</strong> After you switched a library on or off, they could wait for as long as 20 seconds.</li>
+              <li><strong>A library sync writes far less to the memory card.</strong> The radio now writes the songs that changed, not the whole library every time.</li>
+              <li><strong>Party mode is hidden for now.</strong> If it was on, the radio fades as it does without it.</li>
+              </ul>
+            </section>
             <section class="change" aria-labelledby="radio-0-8-0">
               <header class="change-head">
                 <h3 id="radio-0-8-0">0.8.0</h3>

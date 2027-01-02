@@ -510,7 +510,18 @@ Android got these with 1.0.0 (38).
 
 ## Lumae Radio
 
-Radios on 0.5.1 or later update themselves within a day. The [Lumae Radio guide](https://lumaemusic.app/radio/docs/#upgrade) shows how to upgrade by hand.
+Radios on 0.8.0 or later update themselves within a day; an older one needs one upgrade by hand first. The [Lumae Radio guide](https://lumaemusic.app/radio/docs/#upgrade) shows how to upgrade by hand.
+
+### 0.8.2 {#radio-0-8-2}
+
+> January 2, 2027 · [Files on GitHub](https://github.com/rendyhd/lumae/releases/tag/radio-v0.8.2)
+
+A radio on 0.8.0 updates itself. **A radio on 0.7.0 or older can't take this release by itself: upgrade it by hand once**, with the [guide's upgrade command](https://lumaemusic.app/radio/docs/#upgrade). Your stations, history and settings stay.
+
+- **Changing station is quick on a Raspberry Pi too.** In 0.8.0 the radio often stopped the old station first and then needed 14 seconds or more. The station you're listening to now plays on until the next one has its first song ready.
+- **Skip, Stop and the volume work right away while a station loads.** After you switched a library on or off, they could wait for as long as 20 seconds.
+- **A library sync writes far less to the memory card.** The radio now writes the songs that changed, not the whole library every time.
+- **Party mode is hidden for now.** If it was on, the radio fades as it does without it.
 
 ### 0.8.0 {#radio-0-8-0}
 
