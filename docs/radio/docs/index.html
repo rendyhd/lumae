@@ -230,20 +230,22 @@ sudo python3 -I -B $r.install.py $args --install</code></pre>
                 phone approves its Quick Connect code.
               </li>
               <li>
-                <strong>Choose the sound output.</strong> Open the radio's remote (the radio button top right of Home), tap ⋯ →
-                The radio, and pick your DAC while the radio is stopped. Wait for “Audio output updated” before you press Play.
+                <strong>Choose the sound output.</strong> Open the radio's remote (the radio button top right of Home), tap the
+                settings button at its top right, then <strong>Plays through</strong>, and pick your DAC. Wait for “Done” under
+                “Switching the sound output” before you press Play.
               </li>
               <li>
-                <strong>Make a station.</strong> Switch station → New: start from one of your Vibes, the song your phone is
+                <strong>Make a station.</strong> On the remote, tap <strong>New station</strong>; once you have one, it's
+                <strong>All</strong> → <strong>+ New</strong>. Start from one of your Vibes, the song your phone is
                 playing, a playlist or collection, seeds from the radio's library, or a pasted Vibe code. Set the energy for the
                 day, save, and press Play once it's prepared.
               </li>
             </ol>
             <p>
               The remote button appears on Home whenever your phone is on the same network as the radio. A radio someone already
-              set up shows <strong>Sign in</strong> instead of Adopt: enter its password once. <strong>Show password</strong>
-              under ⋯ → The radio → Access also signs you in to the radio's own web page, at its web address, in a browser that
-              trusts the radio's certificate.
+              set up shows <strong>Sign in</strong> instead of Adopt: enter its password once. The password
+              itself is in the radio's settings → <strong>Radio password</strong>. It also signs you in to the radio's own web
+              page, at its web address, in a browser that trusts the radio's certificate.
             </p>
 
             <h2 id="upgrade">Upgrade</h2>
@@ -271,7 +273,7 @@ sudo python3 -I -B $r.install.py $args --install</code></pre>
             </p>
             <h3>1. Make a key</h3>
             <p>
-              In Lumae, open the radio's remote → ⋯ → The radio → Access → <strong>+ New key</strong> (or, on the radio's web
+              In Lumae, open the radio's remote → settings → Apps and browsers → <strong>+ New key</strong> (or, on the radio's web
               page, Settings → Who can use it → Create a key). Tick <strong>Read</strong> and <strong>Control playback</strong>, and
               <strong>Stations</strong> too if you want Favor, Less, Rest and Ban. Copy the key, which starts with
               <code>lrk.</code>: the radio shows it only once. Home Assistant never uses the radio's password.
@@ -289,8 +291,8 @@ sudo python3 -I -B $r.install.py $args --install</code></pre>
                 Add integration → Lumae Radio and enter its web address, such as <code>https://kitchen.local:8443</code>.
               </li>
               <li>
-                Check the identity Home Assistant shows (for example <code>3F:A1:07 … 52:9C</code>) against the one under Access
-                in the app, then paste the key.
+                Check the identity Home Assistant shows (for example <code>3F:A1:07 … 52:9C</code>) against the one in
+                the app, on the page where you made the key, then paste the key.
               </li>
             </ol>
             <p>
@@ -355,7 +357,7 @@ data:
               The radio speaks HTTPS only, on port 8443, and only to private network addresses: there is no port forwarding or
               cloud relay. It answers only to the names it was set up with (its <code>.local</code> name or the address the
               installer printed). Its certificate is its own, so pin it: save it once, check that its fingerprint matches the
-              identity under Access in the app, then pass it to every request.
+              radio's identity in the app (the radio's settings → Radio password), then pass it to every request.
             </p>
             <pre class="cmd"><code>RADIO=https://kitchen.local:8443
 openssl s_client -connect kitchen.local:8443 -servername kitchen.local &lt;/dev/null 2&gt;/dev/null \
@@ -365,7 +367,7 @@ openssl x509 -in radio.pem -noout -fingerprint -sha256</code></pre>
             <p>
               Make a key as for <a href="#home-assistant">Home Assistant</a> and send it as
               <code>Authorization: Bearer lrk.…</code>. A key can do only what its scopes allow, and no key can make other keys
-              or sign in browsers. Revoking one under Access stops it at once.
+              or sign in browsers. Revoking one, on the page where you made it, stops it at once.
             </p>
             <div class="table-wrap">
               <table>
